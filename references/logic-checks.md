@@ -2,11 +2,49 @@
 
 ## Matching a recording
 
-**Bass and kick.** Loop a representative phrase with a slide, a held note and a kick collision. Mark the start time, fundamental, pitch path, sustain, note ends, retriggers and gain dips. Separate the kick transient from the pitched body. Compare the bass alone, the kick alone and the pair together. Check mono compatibility, attack polarity and timing. A low-band statistic on the full mix includes the kick. It cannot prove the isolated 808 is identical.
+For isolating parts, synthetic replacements and sound design, use [Rebuilding a reference](recreation.md). The checks below cover transfer into Logic and verification of what plays.
 
-**Samples and synthesis.** For sample-based work, favor clean instrumental passages. Check tails for voices, tags and stray transients, especially after separation. If the source already contains a pitch glide, duck or attack, listen before adding a second one. When the brief calls for synth-only work, recreate the envelopes and motion in the instrument. Distinguish source-derived notes, synthesized layers and printed audio in the handoff.
+### MIDI import
 
-**Massive X or another synth.** Verify the actual Audio Unit is available. Set the pitch-bend range in the patch to match the MIDI data and reset the bend before unrelated notes. Test the first note from a cold start and listen for phase behavior, voice stealing and retrigger differences. Save the patch when portability matters. A preset name in the channel strip can change on reload. Audition the sound.
+Compare note starts, pitches, velocities, durations and bends by track and absolute tick. Account for different ticks per quarter. A reader that stops at the first wheel event can report missing notes on a perfectly playable lead. If counts disagree, inspect the mixed event stream, including controller resets near region ends. Simultaneous chord tones may appear in another order. Preserve the order of note-offs, retriggers and bends that affect the same attack.
+
+### Logic Sampler
+
+- For a multisample bank, keep a table of the root, playable key span, velocity bounds, file and duration for every zone. Give samples distinct filenames across banks. Check that embedded references and the exported bank both resolve to the intended audio after a move or reopen.
+- Test the actual MIDI pitch and velocity against the intended zones, including quiet hits and both sides of a switch. In a velocity-switched bank, use the fader or automation for level edits when changing velocity would select another articulation. Preserve intentional layers, round robins and key switches.
+- Check one-shot versus gated playback, polyphony, retriggers and choke groups. An audible release can extend well beyond the note rectangle. Solo fast repeats and listen for the previous tail underneath.
+
+For a single-layer map, run [check_zones.py](../scripts/check_zones.py) with Python 3 and `mido`. Supply a named MIDI export and a CSV with inclusive MIDI numbers. The required headers are `Name`, `First note`, `Last note`, `Low velocity` and `High velocity`. Extra columns are allowed.
+
+```csv
+Name,Root note,First note,Last note,Low velocity,High velocity,File
+Metal,46,46,48,1,79,Samples/Soft.wav
+Metal,46,46,48,80,127,Samples/Hard.wav
+```
+
+```sh
+python3 scripts/check_zones.py "All Parts.mid" "Sampler Zones.csv" --media-root "Bank"
+python3 scripts/check_zones.py "Drums.mid" "Sampler Zones.csv" --track "Metal"
+```
+
+`Name` must match a unique MIDI track name exactly. With `--media-root`, the checker also verifies that each `File` resolves to a file under that directory. It lists unmapped MIDI tracks separately. Use repeatable `--track` for a subset. Exit 1 means played velocities hit gaps or multiple zones. Exit 2 means invalid input, unmatched selected names or missing media. Unused zones are allowed.
+
+This checks the exported note-ons against the table. It cannot see region processing, channel filters, Sampler group conditions or the loaded patch. Verify native playback too.
+
+### Massive X and other Audio Units
+
+Check the instrument loads and makes sound from a cold start. Match bend range in the patch and MIDI, then test the first note, quick retriggers, held notes, overlaps and phrase boundaries. Save a named setting when portability matters. Audition the same short phrase before and after a fresh load.
+
+**When several patches show one name**, distinguish the track header, Logic's preset menu and the name inside the synth. In a tested Massive X setup, loading A, then B, then B again made the Audio Unit report the previous name on the first load of B. Logic's Save As corrected the menu until reopening. This can happen with distinct sounds intact.
+
+- Compare the synth's internal patch, oscillators, filters, envelopes, modulation, unison and bend range. Bounce the same MIDI through each instance, save, reopen and repeat. A matching label alone cannot prove correct recall.
+- If the sound changed, reload the intended setting on a copy and recheck. If only the host label differs, keep the verified patch and use clear track and preset filenames. Document the discrepancy. Avoid rewriting plug-in internals or changing global defaults to fix a cosmetic label.
+
+### Kontakt and sample libraries
+
+Check the actual instrument and its samples load. A library listing or saved Audio Unit state alone cannot confirm that the library is available. Audition the intended register and dynamics, then reload the saved setting in a fresh instance. Test the decay with the instrument's internal effects and session sends together. A long internal hall can mask the final echo.
+
+Listen for performance variation across repeated passes, especially on evolving pads. Keep a fixed print of an approved take when recall matters. List the required plug-in and library for the editable project. A separate audio project can preserve playback without bundling third-party libraries.
 
 ## Diagnosing a session
 
@@ -28,12 +66,15 @@ Run [check_bounce.py](../scripts/check_bounce.py) from the skill directory with 
 ```sh
 python3 scripts/check_bounce.py "Mix.wav" --at 14.222 --at 28.444
 python3 scripts/check_bounce.py "Reopened.wav" --compare "First bounce.wav"
+python3 scripts/check_bounce.py "Print.wav" --stems "Stems/"*.wav --at 32
 python3 scripts/check_bounce.py "Bass.wav" --compare "Reference bass.wav" --band 20 120 --start 12 --end 32
 ```
 
-The numbers above illustrate command syntax. Choose windows and frequency bands from the music. For constant tempo, a bar lasts `60 / BPM × numerator × 4 / denominator` seconds when BPM counts quarters. For a variable tempo, use the project's tempo map.
+Choose windows and bands from the music. A low-band measurement on the full mix includes both bass and kick. Solo them to check the bass sound itself.
 
-- Compare files of the same sample rate and channel count. Find corresponding attacks near both ends before measuring. Use `--offset N` when the reference has N extra frames at the front, or a negative value when the bounce starts earlier in its own timeline with extra lead-in. The reference index equals the bounce index plus N. A constant offset cannot fix drift. Check unmatched intros and tails separately.
+- Use `--stems` with full-length, time-aligned files at the mix gain. Keep the mix itself out of the stem glob. The checker adds samples at unity without pan, alignment, normalization or resampling. It rejects duplicate input files and mismatched lengths, rates or channel counts. For a comparable render, see [Printing a companion project](session-delivery.md#printing-a-companion-project).
+- With `--compare`, use files of the same sample rate and channel count. Find corresponding attacks near both ends before measuring. Use `--offset N` when the reference has N extra frames at the front, or a negative value when the bounce starts earlier in its own timeline with extra lead-in. The reference index equals the bounce index plus N. A constant offset cannot fix drift. Check unmatched intros and tails separately.
+- Check the measured frame range. An exact match applies to the unfiltered samples in that interval. Filter state can differ if the files have different audio before that interval. When samples differ, inspect both the first unequal frame and the largest sample difference. Measurements are diagnostic. Successful execution does not mean two mixes match.
 - Times are seconds in the first file. Each `--at` shows four 50 ms RMS windows before the join and eight after. An unexpected step is a listening cue. Check the isolated stem if a new attack masks the problem. A sudden stop can be intentional.
 - Full-scale counts cover individual channel samples. They flag possible clipping. The 4× oversampled peak is an estimate. For final loudness and true peak, use an appropriate meter. A quiet export can still contain distortion from an earlier stage.
 - The optional band uses a sixth-order Butterworth bandpass applied identically to each file. Similarity is a normalized dot product. Difference RMS measures direct subtraction with no alignment or gain adjustment. Exact matches yield minus infinity. Dither, unison, free-running oscillators and reverbs can leave a residual. Inspect it before deciding to change anything.

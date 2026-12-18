@@ -1,31 +1,32 @@
 ---
 name: logic-pro-production
-description: Build, recreate, revise or troubleshoot music in Logic Pro. Use for editable MIDI arrangements, reference matching, Logic Sampler or Massive X sound design, missing notes, abrupt releases, mix checks and native Logic bounces. Standalone lyrics, ABC transcription and music prompts are outside this workflow.
+description: Build, recreate, revise or troubleshoot music in Logic Pro. Use for editable MIDI arrangements, instrumental remakes, Logic Sampler, Massive X and Kontakt patches, missing notes, cut releases, stem comparisons and native Logic bounces. Standalone lyrics, ABC transcription and music prompts are outside this workflow.
 ---
 
 # Logic Pro production
 
-Start with the requested deliverable. For a recreation, establish what needs to match. For an original, borrow only the requested qualities and write fresh material. For a revision, preserve the approved balance, arrangement and edits outside the requested change. An inspiration prompt can describe elements the user specifically excludes. Follow the exclusion, including speech and vocal tags when the user wants no vocals.
+Start with the requested result. For a recreation, identify the musical details that need to match. For an original, write fresh material using only the requested qualities. For revisions, preserve approved sounds, balances and edits outside the change.
+
+Honor exclusions even when the inspiration prompt describes those elements. For instrumental requests, listen for spoken tags, breaths, chants and vocal delays. If the user later allows a synthetic substitute for one part, keep the other exclusions in force.
 
 ## Before arranging
 
-- Work from the latest saved session and check for unsaved work in Logic. Keep a recoverable copy before substantial edits. Preserve the reference and unrelated sessions. If the user pauses, stop after any expressly requested final step.
-- Listen across the intro, busiest section, breakdown and ending. Map the actual meter, tempo changes, tuning, pickups, first downbeat, breaks and decay. Verify the grid against early and late attacks. Track any difference between the file start and bar 1. Don't force a loose performance onto a fixed grid.
-- For a close recreation, test the hardest phrase early. Compare at matched loudness and listen to the difference. For bass, drums, sampling and synth patches, use [Sound and playback checks](references/logic-checks.md#matching-a-recording).
-- For a timestamped revision, locate it by ear and on the ruler. Check whether the user is reading musical time, elapsed time or timecode. Include the preceding notes and the next phrase in the audition.
+- Identify the latest session and check the current Logic document, playback and unsaved work. Preserve the reference and unrelated sessions. Keep a recoverable copy before substantial edits. If the user pauses, stop after any expressly requested final step.
+- Listen across the intro, busiest section, breakdown and ending. Map meter, tempo changes, tuning, pickups, breaks and decay. Check early and late attacks against the grid. Record the offset between file start and bar 1. Follow a loose performance with a tempo map when appropriate.
+- For close matches, test the hardest phrase first. Include its entrance and release. Save a level-matched preview as a baseline if the user likes it. Use [Rebuilding a reference](references/recreation.md) for isolating parts, shaping bass and bent leads, synthetic calls, pads and transitions.
+- For a timestamped revision, locate it by ear and on the ruler. Distinguish musical position, elapsed time and timecode. Include the preceding notes and next phrase.
 
-## Building an editable session
+## Build the session
 
-- Give independently editable parts their own named tracks. Keep MIDI, bends and automation editable where requested. Name regions by musical role and section. A printed effect return is fine when useful. Identify it clearly.
-- Load and test the actual patch. Check the lowest, highest, quietest and overlapping notes against the instrument's playable range and velocity zones. Use MIDI note numbers to resolve octave-label differences. Don't transpose the whole melody on a guess.
-- Let musical tails overlap section boundaries unless the arrangement calls for a choke. Listen through the join with cycle off. Solo the outgoing part if the next downbeat masks a cut. Check cymbals, pads, delays and the last chord individually.
-- For a bad transition, a buzzy low layer, or notes that change after import, use [the symptom guide](references/logic-checks.md#diagnosing-a-session). Fix the responsible track before touching the stereo bus.
-- Don't paste another song's tempo, key, instrument choices, cutoffs, mastering levels, or vocal policy into this one. Keep samples and patches specific to the current project unless the user requests reuse.
+- Give independently editable parts their own named tracks. Keep requested notes, bends and automation editable. Name regions by role and section. Mark section starts. Identify printed effects returns. Use the same names, order and colors for corresponding parts in companion projects.
+- Verify the actual instrument and library load. Test the lowest, highest, quietest and overlapping notes. Resolve octave labels with MIDI numbers before considering transposition. Use [Sampler and plug-in checks](references/logic-checks.md#matching-a-recording) for velocity switches, pitch bends, preset names or recall problems.
+- Let musical tails overlap boundaries unless the arrangement calls for a choke. Listen through joins with cycle off and solo the outgoing part if the next attack masks a cut. Check cymbals, pads, delays and the final chord individually.
+- Use [the symptom guide](references/logic-checks.md#diagnosing-a-session) to find the responsible track before touching the stereo bus. Choose the tempo, key, sounds, dynamics and vocal treatment for this song. Keep other projects’ samples and patches separate unless the user asks to reuse them.
 
-## Verify the saved result
+## Verify and hand off
 
-1. For a Logic delivery, confirm the intended project is active and playback is stopped before changing it. Check the patch names, routing, faders, mutes, cycle, start and end. Give the longest intended release room. Avoid changing hardware, monitoring or global preferences to solve a project problem.
-2. Bounce in Logic with the intended range, project sample rate, stereo routing and normalization off for diagnosis. Compare the dry mix or stems at equivalent gain. A master may intentionally be louder. If the result differs, export isolated tracks and check the first point of divergence.
-3. Listen to every reported problem spot in context. For a full arrangement, audition the whole render, including repeated passages, sparse bars and the final decay. Check for unwanted vocals, missing notes, abrupt cutoffs and clipping. Use the [read-only bounce checker](references/logic-checks.md#measuring-bounces) to locate suspicious changes.
-4. For a new or substantially rebuilt session, save, reopen and bounce again when feasible. Confirm the sounds, region playback, labels and media survive reload. Check for temporary paths and missing assets. Don't claim native verification from MIDI inspection, a parsed project, or an external render. If Logic is unavailable, finish the independent work and say what remains unverified.
-5. Update the deliverables affected by the edit. If providing a printed fallback, keep separate aligned tracks and compare their sum with the same unmastered mix. If supplying a listening master, state any intentional start offset. Leave the intended session stopped and ready to audition. Report what changed, what was actually checked, and any remaining limits.
+1. Confirm the intended project is active and stopped before making changes. Check names, routing, faders, mutes, solos, cycle, start and end. Allow room for the longest intended release. For scripted edits, colors or exports, follow [Logic session checks](references/session-delivery.md).
+2. Bounce in Logic at project rate over a known range, with normalization off. Compare at equivalent gain. If a part differs, export isolated tracks and locate the first discrepancy. The [read-only bounce checker](references/logic-checks.md#measuring-bounces) compares two files or sums aligned stems.
+3. Audition reported problems in context. For a full arrangement, listen through the whole render, including sparse sections, repeated hooks and final decay. Check for vocal leaks, missing notes, unwanted restarts and clipping.
+4. For a new or substantially rebuilt session, save, reopen and bounce again when feasible. Verify sounds, regions, labels and media after reload. A parser, MIDI file or external instrument render alone cannot establish native playback. If Logic is unavailable, finish independent work and state what remains unverified.
+5. Update all deliverables affected by the revision. Verify a printed fallback against its source tracks. Report what changed, what you verified, any intentional master gain or start offset, dependencies, source-derived material and remaining differences. Leave the intended project saved, stopped and ready to audition. Once the user takes over playback, leave Logic alone.
