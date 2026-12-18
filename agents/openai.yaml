@@ -1,0 +1,4 @@
+interface:
+  display_name: "Logic Pro Production"
+  short_description: "Build editable Logic sessions and verify playback"
+  default_prompt: "Use $logic-pro-production to arrange this track in Logic Pro and check the saved session against a fresh bounce."

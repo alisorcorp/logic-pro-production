@@ -1,0 +1,14 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+*.logicx/
+*.wav
+*.aif
+*.aiff
+*.mp3
+*.m4a
+*.mid
+*.midi
+*.aupreset
+*.exs
