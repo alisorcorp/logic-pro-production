@@ -1,6 +1,6 @@
 ---
 name: logic-pro-production
-description: Build, recreate, revise or troubleshoot music in Logic Pro. Use for editable MIDI arrangements, instrumental remakes, Logic Sampler, Massive X and Kontakt patches, missing notes, cut releases, stem comparisons and native Logic bounces. Standalone lyrics, ABC transcription and music prompts are outside this workflow.
+description: Build, recreate, revise or troubleshoot music in Logic Pro. Use for editable MIDI arrangements, instrumental remakes, Logic Sampler, Massive X, Pocket Strings, Kontakt and Olympus Choir patches, orchestral legato, wordless choir, missing notes, cut releases, stem alignment, native Logic bounces and mastering with Waves Abbey Road TG or Adaptive Limiter. Standalone lyrics, ABC transcription and music prompts are outside this workflow.
 ---
 
 # Logic Pro production
@@ -9,19 +9,25 @@ Start with the requested result. For a recreation, identify the musical details 
 
 Honor exclusions even when the inspiration prompt describes those elements. For instrumental requests, listen for spoken tags, breaths, chants and vocal delays. If the user later allows a synthetic substitute for one part, keep the other exclusions in force.
 
+When the user rules out sampling the song, use it for analysis only. Rebuild every layer, including consonants, transitions and reverb. Distinguish permission to use installed sample libraries from a request for synthesis only. Keep a source note for each sound.
+
 ## Before arranging
 
 - Identify the latest session and check the current Logic document, playback and unsaved work. Preserve the reference and unrelated sessions. Keep a recoverable copy before substantial edits. If the user pauses, stop after any expressly requested final step.
 - Listen across the intro, busiest section, breakdown and ending. Map meter, tempo changes, tuning, pickups, breaks and decay. Check early and late attacks against the grid. Record the offset between file start and bar 1. Follow a loose performance with a tempo map when appropriate.
 - For close matches, test the hardest phrase first. Include its entrance and release. Save a level-matched preview as a baseline if the user likes it. Use [Rebuilding a reference](references/recreation.md) for isolating parts, shaping bass and bent leads, synthetic calls, pads and transitions.
 - For a timestamped revision, locate it by ear and on the ruler. Distinguish musical position, elapsed time and timecode. Include the preceding notes and next phrase.
+- For a correction by ear, keep the approved example, write down the exact notes and timing, and change one variable per audition. Check the answer with neighboring parts and at every repeat before extending the edit.
 
 ## Build the session
 
 - Give independently editable parts their own named tracks. Keep requested notes, bends and automation editable. Name regions by role and section. Mark section starts. Identify printed effects returns. Use the same names, order and colors for corresponding parts in companion projects.
 - Verify the actual instrument and library load. Test the lowest, highest, quietest and overlapping notes. Resolve octave labels with MIDI numbers before considering transposition. Use [Sampler and plug-in checks](references/logic-checks.md#matching-a-recording) for velocity switches, pitch bends, preset names or recall problems.
+- For string handoffs, repeated bow attacks, a swell that dips, choir tuning or a thin flute, use [Orchestration by ear](references/orchestration.md). Try phrasing and voice leading before adding a slide. Use [the patch guide](references/patches.md) for the bundled sounds, their dependencies and the Olympus recipes.
 - Let musical tails overlap boundaries unless the arrangement calls for a choke. Listen through joins with cycle off and solo the outgoing part if the next attack masks a cut. Check cymbals, pads, delays and the final chord individually.
 - Use [the symptom guide](references/logic-checks.md#diagnosing-a-session) to find the responsible track before touching the stereo bus. Choose the tempo, key, sounds, dynamics and vocal treatment for this song. Keep other projects’ samples and patches separate unless the user asks to reuse them.
+
+For a targeted revision, trace doubles, automated controllers, printed reflections and companion audio. Preserve the approved take outside the repair. For Stereo Out settings, a loudness comparison or encoded peaks, follow [Mastering and playback checks](references/mastering.md).
 
 ## Verify and hand off
 

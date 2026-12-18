@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# /// script
+# requires-python = ">=3.10"
+# dependencies = ["numpy", "scipy", "soundfile"]
+# ///
 """Read-only bounce inspection. Times refer to the first file, in seconds."""
 import argparse
 from contextlib import ExitStack
@@ -27,6 +31,20 @@ def read(f, start, length):
     if len(data) != length or not np.isfinite(data).all():
         raise ValueError(f"Invalid samples or short read in {f.name} near frame {start}")
     return data
+
+
+def blocks(src, lo, hi):
+    """Read real context around each block to avoid spurious intersample peaks."""
+    block_size = 131072
+    for pos in range(lo, hi, block_size):
+        size = min(hi - pos, block_size)
+        left, right = min(40, pos), min(40, len(src) - pos - size)
+        buf = read(src, pos - left, left + size + right)
+        peak = 0.0
+        for column in buf.T:
+            over = signal.resample_poly(column, 4, 1, window=("kaiser", 10))
+            peak = max(peak, float(np.max(np.abs(over[left*4:(left+size)*4]))))
+        yield pos, buf[left:left + size], peak
 
 
 def read_sum(files, start, length):
@@ -118,20 +136,13 @@ def main():
         peak = tp = -1.0
         bits = {"PCM_U8": 8, "PCM_S8": 8, "PCM_16": 16, "PCM_24": 24, "PCM_32": 32}.get(src.subtype)
         full_positive = 1.0 - 2.0 ** (1 - bits) if bits else 1.0
-        block_size = 131072
-        for pos in range(lo, hi, block_size):
-            size = min(hi - pos, block_size)
-            # Use real context on each side to avoid artificial intersample peaks at block boundaries.
-            left, right = min(40, pos), min(40, len(src) - pos - size)
-            buf = read(src, pos - left, left + size + right)
-            x = buf[left:left + size]
+        for pos, x, block_peak in blocks(src, lo, hi):
+            size = len(x)
+            tp = max(tp, block_peak)
             idx, ch = np.unravel_index(np.argmax(np.abs(x)), x.shape)
             if abs(x[idx, ch]) > peak:
                 peak, peak_frame = abs(x[idx, ch]), pos + idx
             rails += int(np.count_nonzero((x >= full_positive) | (x <= -1)))
-            for column in buf.T:
-                over = signal.resample_poly(column, 4, 1, window=("kaiser", 10))
-                tp = max(tp, float(np.max(np.abs(over[left*4:(left+size)*4]))))
             parts = [x]
             if refs:
                 parts.append(read_sum(refs, pos + args.offset, size))

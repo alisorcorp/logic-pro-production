@@ -6,6 +6,21 @@
 - Confirm the active document by path, the transport is stopped and no unrelated dialog is waiting. Respect unsaved work. For scripted edits, address controls by role and label. Window positions, selection and menu availability can change when Logic loses focus. Reacquire the window after saves or layout changes. If a handle goes stale, check the saved result before repeating an action.
 - Work on a closed copy when using an external writer. Verify the result in Logic before replacing a working version. Avoid changing audio hardware, monitoring or global preferences. Record and restore temporary export and bounce settings. Use unique output names and check the destination before confirming.
 
+Read back plug-in names, bypass states and values after editing. An accessibility slider may move only one increment. Verify the number in the editor, close and reopen it, then check the saved state. Wait for a save or media copy to finish before issuing another command. Pause foreground control if the user starts working in Logic.
+
+## Preserving a local edit
+
+1. Mark the earliest pickup and latest affected decay, including sidechains, delays, automation and the shared hall. Keep an approved dry sum and a copy of the MIDI as a baseline.
+2. Compare MIDI in absolute ticks, including note-offs, controller values, wheel resets, tempo and notes held across the boundary. Two identical later regions can start with different inherited state. Test both continuous playback and a start near the edit.
+3. Reprint the affected tracks and the wet return with preroll and tail. Where possible, splice back to the approved take in a quiet, aligned section. A fresh pass through a randomized choir can change unrelated bars. On a printed hall, solo the return to check that the old notes are gone. For ongoing editing, mute the old return and feed a live hall instead.
+4. Check the untouched range in a **clean** render against its original. For example, bar 28 at 150 BPM in 3/4 with a 0.36 s lead-in starts at 32.76 s. For two matching file origins, run the following from the skill folder.
+
+```sh
+python3 scripts/check_bounce.py "Revised.wav" --compare "Approved.wav" --start 32.76
+```
+
+A sample match can be expected when reusing the same audio at unity. Different live performances, dither or a master processor with memory can leave a residual. Compare the unchanged MIDI and listen to the join as well. Rebuild any listening excerpts, track maps and mastered files affected by the edit.
+
 ## Making the arrangement readable
 
 Give musical families related colors and use an accent for a part the user may want to mute or audition. Keep track names informative without relying on color. Use section markers and region labels that distinguish repeated passages and alternate endings.
@@ -27,5 +42,11 @@ On reload, inspect visible track names and markers. A generated session can disp
 - **The printed take differs from its own sum.** Check range, trim, channel order, routing, pan, normalization, dither and quantization. Start at the first unequal frame, then inspect the largest residual. A tiny difference at the first sample can hide a later dropped attack.
 - **Only the fresh live bounce differs.** Compare separate passes of the affected instrument. Check per-note attack time, level, fundamental, bend path, stereo width and decay. Free-running voices, modulation, random samples or one-sample shifts can leave an audible difference signal. A whole-song score can hide a missing quiet part. Listen to the actual takes.
 - **The user wants a fixed sound.** Preserve an approved performance as aligned audio alongside editable parts. Keep duplicate versions from playing together. Explain which take the master uses, any lead-in and how the gain differs from the session.
+
+## Final transport and cleanup
+
+After saving, clear only temporary solos, mutes, cycle ranges, record enables and input monitoring. Check for an accidentally soloed effects return. Restore the intended selection and playhead. Verify that the last chord and hall finish before the end marker. For a mastered delivery, [verify the chain](mastering.md) separately from the clean sum.
+
+When asked to clear large backups, identify the working session and its companion by resolved path. Exclude both and their media, alternate takes the user wants, and any linked source a project still needs. Check dependencies before removing the identified backups. Never follow a directory symlink into another project. Recheck media after cleanup.
 
 Before saying “ready to play,” confirm the intended session is open, saved and stopped at its intended starting point with the expected mutes, solos and cycle state. Finish any foreground editing first.

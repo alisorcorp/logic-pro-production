@@ -1,0 +1,430 @@
+Name,Root note,First note,Last note,Low velocity,High velocity,File
+Bass Bows,36,26,37,1,96,Samples/PM Rosin 36 087.wav
+Bass Bows,36,26,37,97,116,Samples/PM Rosin 36 106.wav
+Bass Bows,36,26,37,117,127,Samples/PM Rosin 36 126.wav
+Bass Bows,38,38,38,1,83,Samples/PM Rosin 38 079.wav
+Bass Bows,38,38,38,84,91,Samples/PM Rosin 38 087.wav
+Bass Bows,38,38,38,92,98,Samples/PM Rosin 38 095.wav
+Bass Bows,38,38,38,99,106,Samples/PM Rosin 38 102.wav
+Bass Bows,38,38,38,107,114,Samples/PM Rosin 38 110.wav
+Bass Bows,38,38,38,115,122,Samples/PM Rosin 38 118.wav
+Bass Bows,38,38,38,123,127,Samples/PM Rosin 38 126.wav
+Bass Bows,39,39,39,1,107,Samples/PM Rosin 39 089.wav
+Bass Bows,39,39,39,108,127,Samples/PM Rosin 39 126.wav
+Bass Bows,40,40,40,1,96,Samples/PM Rosin 40 087.wav
+Bass Bows,40,40,40,97,116,Samples/PM Rosin 40 106.wav
+Bass Bows,40,40,40,117,127,Samples/PM Rosin 40 126.wav
+Bass Bows,41,41,42,1,96,Samples/PM Rosin 41 087.wav
+Bass Bows,41,41,42,97,116,Samples/PM Rosin 41 106.wav
+Bass Bows,41,41,42,117,127,Samples/PM Rosin 41 126.wav
+Bass Bows,43,43,44,1,92,Samples/PM Rosin 43 085.wav
+Bass Bows,43,43,44,93,105,Samples/PM Rosin 43 099.wav
+Bass Bows,43,43,44,106,119,Samples/PM Rosin 43 112.wav
+Bass Bows,43,43,44,120,127,Samples/PM Rosin 43 126.wav
+Bass Bows,45,45,45,1,96,Samples/PM Rosin 45 087.wav
+Bass Bows,45,45,45,97,116,Samples/PM Rosin 45 106.wav
+Bass Bows,45,45,45,117,127,Samples/PM Rosin 45 126.wav
+Bass Bows,46,46,55,1,96,Samples/PM Rosin 46 087.wav
+Bass Bows,46,46,55,97,116,Samples/PM Rosin 46 106.wav
+Bass Bows,46,46,55,117,127,Samples/PM Rosin 46 126.wav
+Bow Contact,36,30,37,1,107,Samples/PM Hair 36 089.wav
+Bow Contact,36,30,37,108,127,Samples/PM Hair 36 126.wav
+Bow Contact,38,38,38,1,92,Samples/PM Hair 38 085.wav
+Bow Contact,38,38,38,93,105,Samples/PM Hair 38 099.wav
+Bow Contact,38,38,38,106,119,Samples/PM Hair 38 112.wav
+Bow Contact,38,38,38,120,127,Samples/PM Hair 38 126.wav
+Bow Contact,39,39,39,1,127,Samples/PM Hair 39 110.wav
+Bow Contact,40,40,40,1,107,Samples/PM Hair 40 089.wav
+Bow Contact,40,40,40,108,127,Samples/PM Hair 40 126.wav
+Bow Contact,41,41,42,1,96,Samples/PM Hair 41 087.wav
+Bow Contact,41,41,42,97,116,Samples/PM Hair 41 106.wav
+Bow Contact,41,41,42,117,127,Samples/PM Hair 41 126.wav
+Bow Contact,43,43,44,1,96,Samples/PM Hair 43 087.wav
+Bow Contact,43,43,44,97,116,Samples/PM Hair 43 106.wav
+Bow Contact,43,43,44,117,127,Samples/PM Hair 43 126.wav
+Bow Contact,45,45,45,1,96,Samples/PM Hair 45 087.wav
+Bow Contact,45,45,45,97,116,Samples/PM Hair 45 106.wav
+Bow Contact,45,45,45,117,127,Samples/PM Hair 45 126.wav
+Bow Contact,46,46,46,1,88,Samples/PM Hair 46 083.wav
+Bow Contact,46,46,46,89,99,Samples/PM Hair 46 094.wav
+Bow Contact,46,46,46,100,109,Samples/PM Hair 46 104.wav
+Bow Contact,46,46,46,110,120,Samples/PM Hair 46 115.wav
+Bow Contact,46,46,46,121,127,Samples/PM Hair 46 126.wav
+Bow Contact,47,47,47,1,107,Samples/PM Hair 47 089.wav
+Bow Contact,47,47,47,108,127,Samples/PM Hair 47 126.wav
+Bow Contact,48,48,49,1,96,Samples/PM Hair 48 087.wav
+Bow Contact,48,48,49,97,116,Samples/PM Hair 48 106.wav
+Bow Contact,48,48,49,117,127,Samples/PM Hair 48 126.wav
+Bow Contact,50,50,50,1,88,Samples/PM Hair 50 083.wav
+Bow Contact,50,50,50,89,99,Samples/PM Hair 50 094.wav
+Bow Contact,50,50,50,100,109,Samples/PM Hair 50 104.wav
+Bow Contact,50,50,50,110,120,Samples/PM Hair 50 115.wav
+Bow Contact,50,50,50,121,127,Samples/PM Hair 50 126.wav
+Bow Contact,51,51,51,1,127,Samples/PM Hair 51 110.wav
+Bow Contact,52,52,52,1,96,Samples/PM Hair 52 087.wav
+Bow Contact,52,52,52,97,116,Samples/PM Hair 52 106.wav
+Bow Contact,52,52,52,117,127,Samples/PM Hair 52 126.wav
+Bow Contact,53,53,54,1,92,Samples/PM Hair 53 085.wav
+Bow Contact,53,53,54,93,105,Samples/PM Hair 53 099.wav
+Bow Contact,53,53,54,106,119,Samples/PM Hair 53 112.wav
+Bow Contact,53,53,54,120,127,Samples/PM Hair 53 126.wav
+Bow Contact,55,55,56,1,96,Samples/PM Hair 55 087.wav
+Bow Contact,55,55,56,97,116,Samples/PM Hair 55 106.wav
+Bow Contact,55,55,56,117,127,Samples/PM Hair 55 126.wav
+Bow Contact,57,57,57,1,96,Samples/PM Hair 57 087.wav
+Bow Contact,57,57,57,97,116,Samples/PM Hair 57 106.wav
+Bow Contact,57,57,57,117,127,Samples/PM Hair 57 126.wav
+Bow Contact,58,58,61,1,85,Samples/PM Hair 58 081.wav
+Bow Contact,58,58,61,86,94,Samples/PM Hair 58 090.wav
+Bow Contact,58,58,61,95,103,Samples/PM Hair 58 099.wav
+Bow Contact,58,58,61,104,112,Samples/PM Hair 58 108.wav
+Bow Contact,58,58,61,113,121,Samples/PM Hair 58 117.wav
+Bow Contact,58,58,61,122,127,Samples/PM Hair 58 126.wav
+Bow Contact,65,62,68,1,107,Samples/PM Hair 65 089.wav
+Bow Contact,65,62,68,108,127,Samples/PM Hair 65 126.wav
+Bow Contact,71,69,71,1,127,Samples/PM Hair 71 110.wav
+Bow Contact,72,72,73,1,107,Samples/PM Hair 72 089.wav
+Bow Contact,72,72,73,108,127,Samples/PM Hair 72 126.wav
+Bow Contact,74,74,74,1,107,Samples/PM Hair 74 089.wav
+Bow Contact,74,74,74,108,127,Samples/PM Hair 74 126.wav
+Bow Contact,75,75,75,1,127,Samples/PM Hair 75 110.wav
+Bow Contact,76,76,76,1,107,Samples/PM Hair 76 089.wav
+Bow Contact,76,76,76,108,127,Samples/PM Hair 76 126.wav
+Bow Contact,77,77,91,1,107,Samples/PM Hair 77 089.wav
+Bow Contact,77,77,91,108,127,Samples/PM Hair 77 126.wav
+Choir Diction,60,45,61,1,127,Samples/PM Diction l 60 110.wav
+Choir Diction,62,62,63,1,127,Samples/PM Diction v 62 110.wav
+Choir Diction,64,64,64,1,88,Samples/PM Diction v 64 083.wav
+Choir Diction,64,64,64,89,99,Samples/PM Diction l 64 094.wav
+Choir Diction,64,64,64,100,109,Samples/PM Diction h 64 104.wav
+Choir Diction,64,64,64,110,120,Samples/PM Diction d 64 115.wav
+Choir Diction,64,64,64,121,127,Samples/PM Diction s 64 126.wav
+Choir Diction,65,65,66,1,88,Samples/PM Diction l 65 083.wav
+Choir Diction,65,65,66,89,99,Samples/PM Diction h 65 094.wav
+Choir Diction,65,65,66,100,109,Samples/PM Diction d 65 104.wav
+Choir Diction,65,65,66,110,120,Samples/PM Diction v 65 115.wav
+Choir Diction,65,65,66,121,127,Samples/PM Diction s 65 126.wav
+Choir Diction,67,67,68,1,92,Samples/PM Diction l 67 085.wav
+Choir Diction,67,67,68,93,105,Samples/PM Diction h 67 099.wav
+Choir Diction,67,67,68,106,119,Samples/PM Diction s 67 112.wav
+Choir Diction,67,67,68,120,127,Samples/PM Diction d 67 126.wav
+Choir Diction,69,69,89,1,92,Samples/PM Diction v 69 085.wav
+Choir Diction,69,69,89,93,105,Samples/PM Diction d 69 099.wav
+Choir Diction,69,69,89,106,119,Samples/PM Diction h 69 112.wav
+Choir Diction,69,69,89,120,127,Samples/PM Diction s 69 126.wav
+Court Harp,43,33,44,1,96,Samples/PM Silk 43 087.wav
+Court Harp,43,33,44,97,116,Samples/PM Silk 43 106.wav
+Court Harp,43,33,44,117,127,Samples/PM Silk 43 126.wav
+Court Harp,45,45,45,1,127,Samples/PM Silk 45 110.wav
+Court Harp,46,46,47,1,96,Samples/PM Silk 46 087.wav
+Court Harp,46,46,47,97,116,Samples/PM Silk 46 106.wav
+Court Harp,46,46,47,117,127,Samples/PM Pearl 46 126.wav
+Court Harp,48,48,49,1,127,Samples/PM Pearl 48 110.wav
+Court Harp,50,50,50,1,83,Samples/PM Silk 50 079.wav
+Court Harp,50,50,50,84,91,Samples/PM Silk 50 087.wav
+Court Harp,50,50,50,92,98,Samples/PM Silk 50 095.wav
+Court Harp,50,50,50,99,106,Samples/PM Silk 50 102.wav
+Court Harp,50,50,50,107,114,Samples/PM Pearl 50 110.wav
+Court Harp,50,50,50,115,122,Samples/PM Pearl 50 118.wav
+Court Harp,50,50,50,123,127,Samples/PM Silk 50 126.wav
+Court Harp,51,51,51,1,107,Samples/PM Silk 51 089.wav
+Court Harp,51,51,51,108,127,Samples/PM Silk 51 126.wav
+Court Harp,52,52,52,1,107,Samples/PM Pearl 52 089.wav
+Court Harp,52,52,52,108,127,Samples/PM Silk 52 126.wav
+Court Harp,53,53,54,1,80,Samples/PM Silk 53 077.wav
+Court Harp,53,53,54,81,87,Samples/PM Silk 53 084.wav
+Court Harp,53,53,54,88,94,Samples/PM Silk 53 091.wav
+Court Harp,53,53,54,95,101,Samples/PM Silk 53 098.wav
+Court Harp,53,53,54,102,108,Samples/PM Silk 53 105.wav
+Court Harp,53,53,54,109,115,Samples/PM Pearl 53 112.wav
+Court Harp,53,53,54,116,122,Samples/PM Silk 53 119.wav
+Court Harp,53,53,54,123,127,Samples/PM Silk 53 126.wav
+Court Harp,55,55,56,1,96,Samples/PM Silk 55 087.wav
+Court Harp,55,55,56,97,116,Samples/PM Silk 55 106.wav
+Court Harp,55,55,56,117,127,Samples/PM Pearl 55 126.wav
+Court Harp,57,57,57,1,88,Samples/PM Pearl 57 083.wav
+Court Harp,57,57,57,89,99,Samples/PM Pearl 57 094.wav
+Court Harp,57,57,57,100,109,Samples/PM Silk 57 104.wav
+Court Harp,57,57,57,110,120,Samples/PM Silk 57 115.wav
+Court Harp,57,57,57,121,127,Samples/PM Silk 57 126.wav
+Court Harp,58,58,59,1,78,Samples/PM Silk 58 075.wav
+Court Harp,58,58,59,79,84,Samples/PM Silk 58 081.wav
+Court Harp,58,58,59,85,91,Samples/PM Silk 58 088.wav
+Court Harp,58,58,59,92,97,Samples/PM Silk 58 094.wav
+Court Harp,58,58,59,98,103,Samples/PM Silk 58 100.wav
+Court Harp,58,58,59,104,110,Samples/PM Silk 58 107.wav
+Court Harp,58,58,59,111,116,Samples/PM Pearl 58 113.wav
+Court Harp,58,58,59,117,123,Samples/PM Silk 58 120.wav
+Court Harp,58,58,59,124,127,Samples/PM Silk 58 126.wav
+Court Harp,60,60,60,1,88,Samples/PM Silk 60 083.wav
+Court Harp,60,60,60,89,99,Samples/PM Silk 60 094.wav
+Court Harp,60,60,60,100,109,Samples/PM Silk 60 104.wav
+Court Harp,60,60,60,110,120,Samples/PM Silk 60 115.wav
+Court Harp,60,60,60,121,127,Samples/PM Pearl 60 126.wav
+Court Harp,61,61,61,1,127,Samples/PM Silk 61 110.wav
+Court Harp,62,62,62,1,88,Samples/PM Pearl 62 083.wav
+Court Harp,62,62,62,89,99,Samples/PM Pearl 62 094.wav
+Court Harp,62,62,62,100,109,Samples/PM Silk 62 104.wav
+Court Harp,62,62,62,110,120,Samples/PM Silk 62 115.wav
+Court Harp,62,62,62,121,127,Samples/PM Silk 62 126.wav
+Court Harp,63,63,63,1,107,Samples/PM Silk 63 089.wav
+Court Harp,63,63,63,108,127,Samples/PM Silk 63 126.wav
+Court Harp,64,64,64,1,107,Samples/PM Pearl 64 089.wav
+Court Harp,64,64,64,108,127,Samples/PM Silk 64 126.wav
+Court Harp,65,65,66,1,88,Samples/PM Silk 65 083.wav
+Court Harp,65,65,66,89,99,Samples/PM Silk 65 094.wav
+Court Harp,65,65,66,100,109,Samples/PM Pearl 65 104.wav
+Court Harp,65,65,66,110,120,Samples/PM Pearl 65 115.wav
+Court Harp,65,65,66,121,127,Samples/PM Silk 65 126.wav
+Court Harp,67,67,68,1,107,Samples/PM Pearl 67 089.wav
+Court Harp,67,67,68,108,127,Samples/PM Silk 67 126.wav
+Court Harp,69,69,69,1,92,Samples/PM Pearl 69 085.wav
+Court Harp,69,69,69,93,105,Samples/PM Pearl 69 099.wav
+Court Harp,69,69,69,106,119,Samples/PM Silk 69 112.wav
+Court Harp,69,69,69,120,127,Samples/PM Silk 69 126.wav
+Court Harp,70,70,71,1,107,Samples/PM Pearl 70 089.wav
+Court Harp,70,70,71,108,127,Samples/PM Silk 70 126.wav
+Court Harp,72,72,73,1,127,Samples/PM Pearl 72 110.wav
+Court Harp,74,74,94,1,96,Samples/PM Pearl 74 087.wav
+Court Harp,74,74,94,97,116,Samples/PM Pearl 74 106.wav
+Court Harp,74,74,94,117,127,Samples/PM Silk 74 126.wav
+Cymbal Swells,55,55,55,1,85,Samples/PM Surge 55 081.wav
+Cymbal Swells,55,55,55,86,94,Samples/PM Surge 55 090.wav
+Cymbal Swells,55,55,55,95,103,Samples/PM Surge 55 099.wav
+Cymbal Swells,55,55,55,104,112,Samples/PM Surge 55 108.wav
+Cymbal Swells,55,55,55,113,121,Samples/PM Surge 55 117.wav
+Cymbal Swells,55,55,55,122,127,Samples/PM Surge 55 126.wav
+Deep Step,36,36,36,1,107,Samples/PM Double 36 089.wav
+Deep Step,36,36,36,108,127,Samples/PM Ground 36 126.wav
+Distant Thunder,32,32,32,1,88,Samples/PM Vault 32 083.wav
+Distant Thunder,32,32,32,89,99,Samples/PM Vault 32 094.wav
+Distant Thunder,32,32,32,100,109,Samples/PM Vault 32 104.wav
+Distant Thunder,32,32,32,110,120,Samples/PM Vault 32 115.wav
+Distant Thunder,32,32,32,121,127,Samples/PM Vault 32 126.wav
+Frame Drums,45,45,45,1,127,Samples/PM Skin ton 45 110.wav
+Frame Drums,47,47,47,1,127,Samples/PM Skin tek 47 110.wav
+Frame Drums,50,50,50,1,127,Samples/PM Skin tak 50 110.wav
+Frame Drums,54,54,54,1,127,Samples/PM Skin ting 54 110.wav
+Glass Harmonics,70,50,71,1,127,Samples/PM Ice Thread 70 107.wav
+Glass Harmonics,72,72,73,1,104,Samples/PM Ice Thread 72 093.wav
+Glass Harmonics,72,72,73,105,127,Samples/PM Ice Thread 72 116.wav
+Glass Harmonics,74,74,74,1,100,Samples/PM Ice Thread 74 088.wav
+Glass Harmonics,74,74,74,101,127,Samples/PM Ice Thread 74 112.wav
+Glass Harmonics,75,75,75,1,127,Samples/PM Ice Thread 75 104.wav
+Glass Harmonics,76,76,76,1,127,Samples/PM Ice Thread 76 103.wav
+Glass Harmonics,77,77,78,1,127,Samples/PM Spun 77 110.wav
+Glass Harmonics,79,79,80,1,58,Samples/PM Ice Thread 79 053.wav
+Glass Harmonics,79,79,80,59,75,Samples/PM Ice Thread 79 064.wav
+Glass Harmonics,79,79,80,76,96,Samples/PM Spun 79 087.wav
+Glass Harmonics,79,79,80,97,116,Samples/PM Spun 79 106.wav
+Glass Harmonics,79,79,80,117,127,Samples/PM Spun 79 126.wav
+Glass Harmonics,81,81,81,1,96,Samples/PM Spun 81 087.wav
+Glass Harmonics,81,81,81,97,116,Samples/PM Spun 81 106.wav
+Glass Harmonics,81,81,81,117,127,Samples/PM Spun 81 126.wav
+Glass Harmonics,82,82,83,1,127,Samples/PM Spun 82 126.wav
+Glass Harmonics,84,84,85,1,107,Samples/PM Spun 84 089.wav
+Glass Harmonics,84,84,85,108,127,Samples/PM Spun 84 126.wav
+Glass Harmonics,86,86,106,1,107,Samples/PM Spun 86 089.wav
+Glass Harmonics,86,86,106,108,127,Samples/PM Spun 86 126.wav
+Gran Cassa,36,36,36,1,127,Samples/PM Felt 36 110.wav
+Gran Cassa,38,38,38,1,127,Samples/PM Felt 38 110.wav
+Gran Cassa,41,41,41,1,127,Samples/PM Felt 41 110.wav
+Hollow Wood,37,37,37,1,78,Samples/PM Heartwood 37 075.wav
+Hollow Wood,37,37,37,79,84,Samples/PM Heartwood 37 081.wav
+Hollow Wood,37,37,37,85,91,Samples/PM Heartwood 37 088.wav
+Hollow Wood,37,37,37,92,97,Samples/PM Heartwood 37 094.wav
+Hollow Wood,37,37,37,98,103,Samples/PM Heartwood 37 100.wav
+Hollow Wood,37,37,37,104,110,Samples/PM Heartwood 37 107.wav
+Hollow Wood,37,37,37,111,116,Samples/PM Heartwood 37 113.wav
+Hollow Wood,37,37,37,117,123,Samples/PM Heartwood 37 120.wav
+Hollow Wood,37,37,37,124,127,Samples/PM Heartwood 37 126.wav
+Seed Shaker,70,70,70,1,26,Samples/PM Seeds 70 025.wav
+Seed Shaker,70,70,70,27,29,Samples/PM Seeds 70 028.wav
+Seed Shaker,70,70,70,30,31,Samples/PM Seeds 70 030.wav
+Seed Shaker,70,70,70,32,34,Samples/PM Rattan 70 033.wav
+Seed Shaker,70,70,70,35,37,Samples/PM Rattan 70 036.wav
+Seed Shaker,70,70,70,38,39,Samples/PM Rattan 70 038.wav
+Seed Shaker,70,70,70,40,42,Samples/PM Seeds 70 041.wav
+Seed Shaker,70,70,70,43,45,Samples/PM Seeds 70 044.wav
+Seed Shaker,70,70,70,46,47,Samples/PM Rattan 70 046.wav
+Seed Shaker,70,70,70,48,50,Samples/PM Seeds 70 049.wav
+Seed Shaker,70,70,70,51,53,Samples/PM Seeds 70 052.wav
+Seed Shaker,70,70,70,54,55,Samples/PM Seeds 70 054.wav
+Seed Shaker,70,70,70,56,58,Samples/PM Rattan 70 057.wav
+Seed Shaker,70,70,70,59,61,Samples/PM Rattan 70 060.wav
+Seed Shaker,70,70,70,62,63,Samples/PM Seeds 70 062.wav
+Seed Shaker,70,70,70,64,66,Samples/PM Seeds 70 065.wav
+Seed Shaker,70,70,70,67,69,Samples/PM Seeds 70 068.wav
+Seed Shaker,70,70,70,70,71,Samples/PM Seeds 70 070.wav
+Seed Shaker,70,70,70,72,74,Samples/PM Seeds 70 073.wav
+Seed Shaker,70,70,70,75,77,Samples/PM Seeds 70 076.wav
+Seed Shaker,70,70,70,78,79,Samples/PM Seeds 70 078.wav
+Seed Shaker,70,70,70,80,82,Samples/PM Seeds 70 081.wav
+Seed Shaker,70,70,70,83,84,Samples/PM Seeds 70 083.wav
+Seed Shaker,70,70,70,85,87,Samples/PM Seeds 70 086.wav
+Seed Shaker,70,70,70,88,90,Samples/PM Seeds 70 089.wav
+Seed Shaker,70,70,70,91,92,Samples/PM Seeds 70 091.wav
+Seed Shaker,70,70,70,93,95,Samples/PM Seeds 70 094.wav
+Seed Shaker,70,70,70,96,98,Samples/PM Seeds 70 097.wav
+Seed Shaker,70,70,70,99,100,Samples/PM Seeds 70 099.wav
+Seed Shaker,70,70,70,101,103,Samples/PM Seeds 70 102.wav
+Seed Shaker,70,70,70,104,106,Samples/PM Seeds 70 105.wav
+Seed Shaker,70,70,70,107,108,Samples/PM Seeds 70 107.wav
+Seed Shaker,70,70,70,109,111,Samples/PM Seeds 70 110.wav
+Seed Shaker,70,70,70,112,114,Samples/PM Seeds 70 113.wav
+Seed Shaker,70,70,70,115,116,Samples/PM Seeds 70 115.wav
+Seed Shaker,70,70,70,117,119,Samples/PM Seeds 70 118.wav
+Seed Shaker,70,70,70,120,122,Samples/PM Seeds 70 121.wav
+Seed Shaker,70,70,70,123,124,Samples/PM Seeds 70 123.wav
+Seed Shaker,70,70,70,125,127,Samples/PM Seeds 70 126.wav
+Silken Air,43,35,44,1,127,Samples/PM Aura 43 110.wav
+Silken Air,45,45,45,1,127,Samples/PM Aura 45 110.wav
+Silken Air,46,46,47,1,107,Samples/PM Aura 46 089.wav
+Silken Air,46,46,47,108,127,Samples/PM Aura 46 126.wav
+Silken Air,48,48,49,1,127,Samples/PM Aura 48 110.wav
+Silken Air,50,50,51,1,96,Samples/PM Aura 50 087.wav
+Silken Air,50,50,51,97,116,Samples/PM Aura 50 106.wav
+Silken Air,50,50,51,117,127,Samples/PM Aura 50 126.wav
+Silken Air,52,52,52,1,127,Samples/PM Aura 52 110.wav
+Silken Air,53,53,54,1,96,Samples/PM Aura 53 087.wav
+Silken Air,53,53,54,97,116,Samples/PM Aura 53 106.wav
+Silken Air,53,53,54,117,127,Samples/PM Aura 53 126.wav
+Silken Air,55,55,56,1,107,Samples/PM Aura 55 089.wav
+Silken Air,55,55,56,108,127,Samples/PM Aura 55 126.wav
+Silken Air,57,57,57,1,96,Samples/PM Aura 57 087.wav
+Silken Air,57,57,57,97,116,Samples/PM Aura 57 106.wav
+Silken Air,57,57,57,117,127,Samples/PM Aura 57 126.wav
+Silken Air,58,58,59,1,107,Samples/PM Aura 58 089.wav
+Silken Air,58,58,59,108,127,Samples/PM Aura 58 126.wav
+Silken Air,60,60,61,1,107,Samples/PM Aura 60 089.wav
+Silken Air,60,60,61,108,127,Samples/PM Aura 60 126.wav
+Silken Air,62,62,63,1,92,Samples/PM Aura 62 085.wav
+Silken Air,62,62,63,93,105,Samples/PM Aura 62 099.wav
+Silken Air,62,62,63,106,119,Samples/PM Aura 62 112.wav
+Silken Air,62,62,63,120,127,Samples/PM Aura 62 126.wav
+Silken Air,64,64,64,1,127,Samples/PM Aura 64 110.wav
+Silken Air,65,65,66,1,96,Samples/PM Aura 65 087.wav
+Silken Air,65,65,66,97,116,Samples/PM Aura 65 106.wav
+Silken Air,65,65,66,117,127,Samples/PM Aura 65 126.wav
+Silken Air,67,67,68,1,127,Samples/PM Aura 67 110.wav
+Silken Air,69,69,70,1,107,Samples/PM Aura 69 089.wav
+Silken Air,69,69,70,108,127,Samples/PM Aura 69 126.wav
+Silken Air,72,71,73,1,107,Samples/PM Aura 72 089.wav
+Silken Air,72,71,73,108,127,Samples/PM Aura 72 126.wav
+Silken Air,74,74,90,1,127,Samples/PM Aura 74 110.wav
+Silver Jingles,54,54,54,1,127,Samples/PM Zills 54 110.wav
+Silver Jingles,55,55,55,1,127,Samples/PM Zills 55 110.wav
+Suspended Bronze,49,49,49,1,85,Samples/PM Bronze 49 081.wav
+Suspended Bronze,49,49,49,86,94,Samples/PM Bronze 49 090.wav
+Suspended Bronze,49,49,49,95,103,Samples/PM Bronze 49 099.wav
+Suspended Bronze,49,49,49,104,112,Samples/PM Bronze 49 108.wav
+Suspended Bronze,49,49,49,113,121,Samples/PM Bronze 49 117.wav
+Suspended Bronze,49,49,49,122,127,Samples/PM Bronze 49 126.wav
+Timpani,38,38,38,1,107,Samples/PM Roll 38 089.wav
+Timpani,38,38,38,108,127,Samples/PM Roll 38 126.wav
+Timpani,45,45,45,1,96,Samples/PM Roll 45 087.wav
+Timpani,45,45,45,97,116,Samples/PM Roll 45 106.wav
+Timpani,45,45,45,117,127,Samples/PM Roll 45 126.wav
+Timpani,50,50,50,1,96,Samples/PM Roll 50 087.wav
+Timpani,50,50,50,97,116,Samples/PM Roll 50 106.wav
+Timpani,50,50,50,117,127,Samples/PM Roll 50 126.wav
+Tremolo Rise,62,62,62,1,127,Samples/PM Crossing 62 110.wav
+Under Current,24,18,25,1,96,Samples/PM Sub 24 087.wav
+Under Current,24,18,25,97,116,Samples/PM Sub 24 106.wav
+Under Current,24,18,25,117,127,Samples/PM Sub 24 126.wav
+Under Current,26,26,26,1,83,Samples/PM Sub 26 079.wav
+Under Current,26,26,26,84,91,Samples/PM Sub 26 087.wav
+Under Current,26,26,26,92,98,Samples/PM Sub 26 095.wav
+Under Current,26,26,26,99,106,Samples/PM Sub 26 102.wav
+Under Current,26,26,26,107,114,Samples/PM Sub 26 110.wav
+Under Current,26,26,26,115,122,Samples/PM Sub 26 118.wav
+Under Current,26,26,26,123,127,Samples/PM Sub 26 126.wav
+Under Current,27,27,27,1,127,Samples/PM Sub 27 110.wav
+Under Current,28,28,28,1,96,Samples/PM Sub 28 087.wav
+Under Current,28,28,28,97,116,Samples/PM Sub 28 106.wav
+Under Current,28,28,28,117,127,Samples/PM Sub 28 126.wav
+Under Current,29,29,30,1,107,Samples/PM Sub 29 089.wav
+Under Current,29,29,30,108,127,Samples/PM Sub 29 126.wav
+Under Current,31,31,32,1,96,Samples/PM Sub 31 087.wav
+Under Current,31,31,32,97,116,Samples/PM Sub 31 106.wav
+Under Current,31,31,32,117,127,Samples/PM Sub 31 126.wav
+Under Current,33,33,33,1,96,Samples/PM Sub 33 087.wav
+Under Current,33,33,33,97,116,Samples/PM Sub 33 106.wav
+Under Current,33,33,33,117,127,Samples/PM Sub 33 126.wav
+Under Current,34,34,49,1,107,Samples/PM Sub 34 089.wav
+Under Current,34,34,49,108,127,Samples/PM Sub 34 126.wav
+Wire Lute,50,30,53,1,96,Samples/PM Brass 50 087.wav
+Wire Lute,50,30,53,97,116,Samples/PM Brass 50 106.wav
+Wire Lute,50,30,53,117,127,Samples/PM Brass 50 126.wav
+Wire Lute,57,54,59,1,71,Samples/PM Brass 57 069.wav
+Wire Lute,57,54,59,72,76,Samples/PM Brass 57 074.wav
+Wire Lute,57,54,59,77,82,Samples/PM Brass 57 079.wav
+Wire Lute,57,54,59,83,87,Samples/PM Brass 57 085.wav
+Wire Lute,57,54,59,88,92,Samples/PM Brass 57 090.wav
+Wire Lute,57,54,59,93,97,Samples/PM Brass 57 095.wav
+Wire Lute,57,54,59,98,102,Samples/PM Brass 57 100.wav
+Wire Lute,57,54,59,103,107,Samples/PM Brass 57 105.wav
+Wire Lute,57,54,59,108,113,Samples/PM Brass 57 110.wav
+Wire Lute,57,54,59,114,118,Samples/PM Brass 57 116.wav
+Wire Lute,57,54,59,119,123,Samples/PM Brass 57 121.wav
+Wire Lute,57,54,59,124,127,Samples/PM Brass 57 126.wav
+Wire Lute,62,60,89,1,83,Samples/PM Brass 62 079.wav
+Wire Lute,62,60,89,84,91,Samples/PM Brass 62 087.wav
+Wire Lute,62,60,89,92,98,Samples/PM Brass 62 095.wav
+Wire Lute,62,60,89,99,106,Samples/PM Brass 62 102.wav
+Wire Lute,62,60,89,107,114,Samples/PM Brass 62 110.wav
+Wire Lute,62,60,89,115,122,Samples/PM Brass 62 118.wav
+Wire Lute,62,60,89,123,127,Samples/PM Brass 62 126.wav
+Wire Tremolo,43,35,50,1,96,Samples/PM Course 43 087.wav
+Wire Tremolo,43,35,50,97,116,Samples/PM Course 43 106.wav
+Wire Tremolo,43,35,50,117,127,Samples/PM Course 43 126.wav
+Wire Tremolo,57,51,58,1,92,Samples/PM Course 57 085.wav
+Wire Tremolo,57,51,58,93,105,Samples/PM Course 57 099.wav
+Wire Tremolo,57,51,58,106,119,Samples/PM Course 57 112.wav
+Wire Tremolo,57,51,58,120,127,Samples/PM Course 57 126.wav
+Wire Tremolo,60,59,61,1,127,Samples/PM Course 60 110.wav
+Wire Tremolo,62,62,64,1,59,Samples/PM Course 62 057.wav
+Wire Tremolo,62,62,64,60,63,Samples/PM Course 62 061.wav
+Wire Tremolo,62,62,64,64,67,Samples/PM Course 62 065.wav
+Wire Tremolo,62,62,64,68,71,Samples/PM Course 62 069.wav
+Wire Tremolo,62,62,64,72,75,Samples/PM Course 62 073.wav
+Wire Tremolo,62,62,64,76,79,Samples/PM Course 62 077.wav
+Wire Tremolo,62,62,64,80,83,Samples/PM Course 62 081.wav
+Wire Tremolo,62,62,64,84,87,Samples/PM Course 62 085.wav
+Wire Tremolo,62,62,64,88,91,Samples/PM Course 62 089.wav
+Wire Tremolo,62,62,64,92,96,Samples/PM Course 62 094.wav
+Wire Tremolo,62,62,64,97,100,Samples/PM Course 62 098.wav
+Wire Tremolo,62,62,64,101,104,Samples/PM Course 62 102.wav
+Wire Tremolo,62,62,64,105,108,Samples/PM Course 62 106.wav
+Wire Tremolo,62,62,64,109,112,Samples/PM Course 62 110.wav
+Wire Tremolo,62,62,64,113,116,Samples/PM Course 62 114.wav
+Wire Tremolo,62,62,64,117,120,Samples/PM Course 62 118.wav
+Wire Tremolo,62,62,64,121,124,Samples/PM Course 62 122.wav
+Wire Tremolo,62,62,64,125,127,Samples/PM Course 62 126.wav
+Wire Tremolo,67,65,86,1,85,Samples/PM Course 67 081.wav
+Wire Tremolo,67,65,86,86,94,Samples/PM Course 67 090.wav
+Wire Tremolo,67,65,86,95,103,Samples/PM Course 67 099.wav
+Wire Tremolo,67,65,86,104,112,Samples/PM Course 67 108.wav
+Wire Tremolo,67,65,86,113,121,Samples/PM Course 67 117.wav
+Wire Tremolo,67,65,86,122,127,Samples/PM Course 67 126.wav
+Wooden Snare,38,38,38,1,96,Samples/PM Shell 38 087.wav
+Wooden Snare,38,38,38,97,116,Samples/PM Shell 38 106.wav
+Wooden Snare,38,38,38,117,127,Samples/PM Shell 38 126.wav
+Wooden Snare,40,40,40,1,59,Samples/PM Shell 40 057.wav
+Wooden Snare,40,40,40,60,63,Samples/PM Shell 40 061.wav
+Wooden Snare,40,40,40,64,67,Samples/PM Shell 40 065.wav
+Wooden Snare,40,40,40,68,71,Samples/PM Shell 40 069.wav
+Wooden Snare,40,40,40,72,75,Samples/PM Shell 40 073.wav
+Wooden Snare,40,40,40,76,79,Samples/PM Shell 40 077.wav
+Wooden Snare,40,40,40,80,83,Samples/PM Shell 40 081.wav
+Wooden Snare,40,40,40,84,87,Samples/PM Shell 40 085.wav
+Wooden Snare,40,40,40,88,91,Samples/PM Shell 40 089.wav
+Wooden Snare,40,40,40,92,96,Samples/PM Shell 40 094.wav
+Wooden Snare,40,40,40,97,100,Samples/PM Shell 40 098.wav
+Wooden Snare,40,40,40,101,104,Samples/PM Shell 40 102.wav
+Wooden Snare,40,40,40,105,108,Samples/PM Shell 40 106.wav
+Wooden Snare,40,40,40,109,112,Samples/PM Shell 40 110.wav
+Wooden Snare,40,40,40,113,116,Samples/PM Shell 40 114.wav
+Wooden Snare,40,40,40,117,120,Samples/PM Shell 40 118.wav
+Wooden Snare,40,40,40,121,124,Samples/PM Shell 40 122.wav
+Wooden Snare,40,40,40,125,127,Samples/PM Shell 40 126.wav

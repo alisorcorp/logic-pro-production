@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# /// script
+# requires-python = ">=3.10"
+# dependencies = ["mido"]
+# ///
 """Check note and velocity coverage for single-layer Sampler maps, without opening Logic."""
 import argparse
 import csv

@@ -31,6 +31,8 @@ python3 scripts/check_zones.py "Drums.mid" "Sampler Zones.csv" --track "Metal"
 
 This checks the exported note-ons against the table. It cannot see region processing, channel filters, Sampler group conditions or the loaded patch. Verify native playback too.
 
+When velocity selects a take, vowel, pitch envelope or articulation, use the fader or a verified expression control for a level change. A velocity trim can switch samples mid-phrase. Check the *effective* note and velocity after region processing. Test at both edges of every split, including repeated notes. Compare the exported Sampler instrument with the version embedded in the project. Check sample filenames, root keys, zone ends and resolved paths after moving or collecting files.
+
 ### Massive X and other Audio Units
 
 Check the instrument loads and makes sound from a cold start. Match bend range in the patch and MIDI, then test the first note, quick retriggers, held notes, overlaps and phrase boundaries. Save a named setting when portability matters. Audition the same short phrase before and after a fresh load.
@@ -44,6 +46,8 @@ Check the instrument loads and makes sound from a cold start. Match bend range i
 
 Check the actual instrument and its samples load. A library listing or saved Audio Unit state alone cannot confirm that the library is available. Audition the intended register and dynamics, then reload the saved setting in a fresh instance. Test the decay with the instrument's internal effects and session sends together. A long internal hall can mask the final echo.
 
+For orchestral work, [the patch guide](patches.md) gives tested Pocket Strings and Olympus settings. Check controller assignments by holding one note and sweeping one controller at a time. Read the value back and listen. A plug-in control, a Logic fader and a MIDI CC can all affect the apparent volume.
+
 Listen for performance variation across repeated passes, especially on evolving pads. Keep a fixed print of an approved take when recall matters. List the required plug-in and library for the editable project. A separate audio project can preserve playback without bundling third-party libraries.
 
 ## Diagnosing a session
@@ -55,6 +59,9 @@ Listen for performance variation across repeated passes, especially on evolving 
 | A phrase sounds like it restarts | Solo the outgoing notes. Compare playback across the join with the sample ending, MIDI note-off, region boundary, choke groups and automation. | If the recording contains decay, expose it with the zone end, release or one-shot behavior. If the sound itself cuts off, rebuild the missing tail from clean matching material and crossfade before the cut. |
 | A crash disappears | Check whether the sample, note, group choke, audio region or bounce ends first. Check reverse swells and final printed returns separately. | Keep the transient. Use a natural longer cymbal decay or a smoothly fading diffuse continuation. Preserve deliberate chokes. Store the tail with the trigger when it should move with each note. |
 | A low pad buzzes | Solo oscillators, noise, drive, unison and returns. Inspect sustained notes as well as attacks. | Remove the offending source first. If needed, filter that layer and match the original low notes by ear and level. Check several pitches for key tracking. |
+| A bow sounds like repeated key presses | Mute short strokes, quiet doubles and the hall. Inspect common tones and per-note envelopes. | [Connect each voice](orchestration.md#one-bow-through-a-chord-change) and keep the phrase moving across the join. |
+| A slide sounds like tape speeding up | Check pitch-wheel data, built-in legato bend, LFOs and the actual sample. | Compare a wheel-free handoff with the approved take. Keep deliberate scoops local to one voice. |
+| The choir sounds sour | Check low, high and inner parts, the pitched diction and old printed reverb separately. | Correct the voicing, then rebuild the wet return. Check the same interval in its next context. |
 | The stereo mix clips | Check unexpectedly loud velocity layers, doubled parts, stacked alternates, routing and gain before limiting. | Correct the cause and bounce again. Keep optional substitutes silent in the main mix and document how to audition them. |
 
 **One project-generation pitfall.** In a tested Logic Pro 13.0.1 session, an external writer advanced a MIDI placement field with the bar number. Logic interpreted this as a change in region Dynamics. Some regions displayed 400% although the stored note velocities were correct. The first region played fine. When working with such a writer, compare a good native region and a later one, then verify the fix in Logic on a copy. Don't assume file offsets are stable across writers or versions. Avoid direct package edits while the project is open.
