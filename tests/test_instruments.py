@@ -4,18 +4,21 @@ import csv
 import json
 from pathlib import Path
 import plistlib
+import shutil
 import struct
 import subprocess
 import sys
 import tempfile
 import unittest
 
+import mido
 import numpy as np
 import soundfile as sf
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets"
 SAMPLER = ASSETS / "sampler"
+ATMOSPHERES = ASSETS / "atmospheres"
 BUILDER = ROOT / "scripts" / "build_instruments.py"
 
 
@@ -27,6 +30,8 @@ class PublishedSettings(unittest.TestCase):
         ]
         with (SAMPLER / "voices.csv").open(newline="", encoding="utf-8") as f:
             rows = list(csv.DictReader(f))
+        with (ATMOSPHERES / "voices.csv").open(newline="", encoding="utf-8") as f:
+            rows.extend(csv.DictReader(f))
         for name in {r["Name"] for r in rows}:
             with self.subTest(name=name):
                 spans = [line[2].strip() for line in lines if line[1].strip() == name]
@@ -133,9 +138,9 @@ class BuildTest(unittest.TestCase):
         self.addCleanup(temp.cleanup)
         self.root = Path(temp.name).resolve()
 
-    def run_tool(self, *args, code=0):
+    def run_tool(self, *args, code=0, executable=sys.executable):
         result = subprocess.run(
-            [sys.executable, *args],
+            [executable, *args],
             cwd=self.root,
             stdout=subprocess.PIPE,
             stderr=subprocess.STDOUT,
@@ -186,3 +191,169 @@ class BuildTest(unittest.TestCase):
         link.symlink_to(self.root / "unbuilt")
         self.assertIn("already exists", self.run_tool(BUILDER, link, code=2))
         self.assertFalse((self.root / "unbuilt").exists())
+
+    def test_shared_sample_maps(self):
+        # These offsets apply only to the bundled NY templates.
+        with (ATMOSPHERES / "voices.csv").open(encoding="utf-8", newline="") as f:
+            rows = list(csv.DictReader(f))
+        self.assertEqual(len(rows), 195)
+        files = {Path(row["File"]).stem for row in rows}
+        self.assertEqual(len(files), 102)
+        self.assertEqual(
+            files, set(json.loads((ATMOSPHERES / "recipes.json").read_text()))
+        )
+        for name in {r["Name"] for r in rows}:
+            expected = [r for r in rows if r["Name"] == name]
+            data = (ATMOSPHERES / f"NY {name}.exs.in").read_bytes()
+            for bad in [b"/Users/", b"/private/", b"/Volumes/", b"/Library/"]:
+                self.assertNotIn(bad, data)
+            offsets = 0
+            samples = []
+            zones = []
+            while offsets < len(data):
+                size = 84 + struct.unpack_from("<I", data, offsets + 4)[0]
+                block = data[offsets : offsets + size]
+                self.assertEqual(len(block), size)
+                self.assertEqual(block[16:20], b"TBOS")
+                if block[3] == 1:
+                    zones.append(block)
+                if block[3] == 3:
+                    filename = block[20:84].split(b"\0")[0].decode()
+                    self.assertEqual(filename, block[420:676].split(b"\0")[0].decode())
+                    self.assertEqual(block[164:420], b"@SAMPLES@".ljust(256, b"\0"))
+                    samples.append((filename, struct.unpack_from("<I", block, 88)[0]))
+                offsets += size
+            self.assertEqual(len(zones), len(expected))
+            self.assertEqual(len(samples), len({r["File"] for r in expected}))
+            for row, block in zip(expected, zones):
+                self.assertEqual(block[84] & 1, 1)
+                actual = (block[85], block[90], block[91], max(1, block[93]), block[94])
+                self.assertEqual(
+                    actual,
+                    tuple(
+                        int(row[k])
+                        for k in (
+                            "Root note",
+                            "First note",
+                            "Last note",
+                            "Low velocity",
+                            "High velocity",
+                        )
+                    ),
+                )
+                self.assertEqual(
+                    struct.unpack_from("<b", block, 88)[0], int(row["Level (dB)"])
+                )
+                self.assertEqual(
+                    struct.unpack_from("<f", block, 208)[0], int(row["Level (dB)"])
+                )
+                index = struct.unpack_from("<I", block, 176)[0]
+                self.assertEqual(
+                    samples[index],
+                    (Path(row["File"]).name, struct.unpack_from("<I", block, 100)[0]),
+                )
+            # Cover every attack, including the velocity boundaries absent from Audition.mid.
+            for note in range(128):
+                splits = sorted(
+                    (int(r["Low velocity"]), int(r["High velocity"]))
+                    for r in expected
+                    if int(r["First note"]) <= note <= int(r["Last note"])
+                )
+                if splits:
+                    self.assertEqual(
+                        [v for low, high in splits for v in range(low, high + 1)],
+                        list(range(1, 128)),
+                    )
+
+    def test_mixed_bank_and_audition_spacing(self):
+        folder = self.root / "Two rooms"
+        self.run_tool(
+            BUILDER, folder, "--only", "Hollow Wood", "--only", "Lantern Pulse"
+        )
+        self.assertEqual(len(list((folder / "Samples").glob("NY *.wav"))), 8)
+        self.assertTrue((folder / "NY Lantern Pulse.exs").is_file())
+        self.assertTrue((folder / "PM Hollow Wood.exs").is_file())
+        result = self.run_tool(
+            ROOT / "scripts/check_zones.py",
+            folder / "Audition.mid",
+            folder / "Sampler Zones.csv",
+            "--media-root",
+            folder,
+        )
+        self.assertIn("49/49 zones uniquely triggered, 0 gaps, 0 overlaps", result)
+        midi = mido.MidiFile(folder / "Audition.mid")
+        starts = []
+        now = 0
+        for msg in midi.tracks[2]:
+            now += msg.time
+            if msg.type == "note_on":
+                starts.append(now)
+        self.assertEqual(len(starts), 40)
+        self.assertGreater(
+            starts[0], sum(m.time for m in midi.tracks[1] if m.type != "end_of_track")
+        )
+        self.assertGreater(min(np.diff(starts)), 1.47 * 960)
+
+    def test_zither_input_is_optional_and_explicit(self):
+        out = self.root / "Out"
+        a = self.run_tool(
+            BUILDER,
+            out,
+            "--only",
+            "Qanun - Dark Silk",
+            "--zither-dir",
+            self.root,
+            code=2,
+        )
+        self.assertIn("Zither F1.wav", a)
+        self.assertFalse(out.exists())
+        a = self.run_tool(
+            BUILDER, out, "--only", "Dusk Current", "--zither-dir", self.root, code=2
+        )
+        self.assertIn("requires Qanun", a)
+        self.assertFalse(out.exists())
+
+    @unittest.skipUnless(
+        sys.platform == "darwin" and shutil.which("xcrun"), "macOS and Swift required"
+    )
+    def test_offline_sampler_plays_the_expected_takes(self):
+        if subprocess.run(["xcode-select", "-p"], capture_output=True).returncode:
+            self.skipTest("No selected developer tools")
+        folder = self.root / "Glass test"
+        self.run_tool(BUILDER, folder, "--only", "Bowed Glass")
+        command = ("swift", "-O", ROOT / "scripts/check_sampler.swift", folder)
+        result = self.run_tool(*command, "--edges", executable="xcrun")
+        self.assertIn("10 zones, 30/30 triggers matched", result)
+        # Name another valid take at a different pitch. The EXS still plays the first.
+        manifest = folder / "Sampler Zones.csv"
+        text = manifest.read_text(encoding="utf-8")
+        manifest.write_text(
+            text.replace("Porcelain 55 0", "Porcelain 62 1", 1), encoding="utf-8"
+        )
+        result = self.run_tool(*command, executable="xcrun", code=1)
+        self.assertIn("key 55, velocity 41", result)
+        self.assertIn("9/10 triggers matched", result)
+
+    def test_convolution_files(self):
+        dest = self.root / "Hall"
+        builder = ROOT / "scripts/build_rooms.py"
+        self.run_tool(builder, dest)
+        lengths = {
+            "NY String Hall": 6.7,
+            "NY Cathedral": 6.7,
+            "PM Hall": 4.8,
+            "PM Vowel Reflections": 0.92,
+        }
+        self.assertEqual({p.stem for p in dest.iterdir()}, set(lengths))
+        for name, seconds in lengths.items():
+            f = dest / (name + ".wav")
+            data, rate = sf.read(f)
+            self.assertEqual(rate, 48000)
+            self.assertEqual(data.shape, (round(rate * seconds), 2))
+            self.assertEqual(sf.info(f).subtype, "FLOAT")
+            self.assertTrue(np.isfinite(data).all())
+            self.assertLess(np.max(np.abs(data)), 1.0)
+            self.assertGreater(np.max(np.abs(data)), 0.001)
+            self.assertFalse(np.array_equal(data[:, 0], data[:, 1]))
+            self.assertLess(np.std(data[-rate // 10 :]), np.std(data[: rate // 2]))
+        self.assertIn("already exists", self.run_tool(builder, dest, code=2))

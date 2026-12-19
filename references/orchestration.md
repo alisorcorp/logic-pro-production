@@ -1,6 +1,6 @@
 # Orchestration by ear
 
-Start with a dry, exposed phrase. Keep the preceding note, the release and the next entrance. Listen again with bass, countermelody and room. The numbers below come from a 150 BPM waltz in D minor. Adjust them to the player, register and tempo in front of you.
+Start with a dry, exposed phrase. Keep the preceding note, the release and the next entrance. Listen again with bass, countermelody and room. The examples come from a 150 BPM waltz in D minor and a slower score at 75 BPM. Adjust them to the player, register and tempo in front of you.
 
 ## Settle the notes before the texture
 
@@ -25,13 +25,23 @@ A request to “slide” can describe the absence of a second attack. Listen for
 
 **If short notes arrive late**, shorten their attack first. If the pulse still lacks contact, pair a Short articulation with a quiet, separately editable bow transient. One useful offset was about 14 ms after the cello. Move both tracks together when the rhythm changes. Back down the transient at exposed entrances or where it makes a second click.
 
+## Calibrate the bow before writing the part
+
+For a new library, play a dry phrase with a cold start, a connected step, a leap, a repeated pitch, a very short passing note and a rest. Record the actual audio in Logic. Measure the time from the MIDI event to the audible arrival at the new pitch. The first bow, the legato sample and the end of the old note can have different lags.
+
+With [the tested Tokyo settings](patches.md#tokyo-scoring-strings-free), one slow cue used about 135 ms of anticipation on the first cello note and 160 ms on the first violin note. Joined notes often needed around 200–220 ms on cello and 235–255 ms on violin. Different-pitch overlaps were about 90–100 ms. These are starting points for **new** programming. Cap the advance on short transitions so the next event stays in order. Recheck on the native bounce. Avoid applying a global track delay on top of an already anticipated performance. When note positions are locked, preserve them and shape the other voices around the actual sound.
+
+Use CC1 for the long change in intensity and CC11 for the breath within it if the patch supports them. Set the starting level before the pickup. Let the curve continue over bar lines. Release the expression curve where the player would breathe. In an exposed line, compare a quieter, medium and stronger bow against the same accompaniment at matched level.
+
+When checking a short pitch, exclude the attack and the next note. On a 400 ms passing tone, even a 200 ms transition can leave a useful slice. Compare several harmonics of the target and neighboring pitches in both channels. A loud octave or the previous note in the release can win a single-bin test. Listen to the dry solo and the full return before declaring a note missing.
+
 ## Vowels that pass between sections
 
 Use [Olympus in Kontakt](patches.md#olympus-micro-choir) for the sustained voices when available. Keep the exposed soprano line, inner women, low voices, short ensemble accents and synthetic diction separately muteable. With another library, audition the real note range, legato behavior and one transition before assigning the parts. A full ensemble patch may change register or internal voicing across one key.
 
 - **Connection.** Try overlaps around 125 ms for the lead, 80 ms for the inner part and 40 ms for the lowest voice. Shorten them across a semitone. Let each voice breathe before a new syllable. Check the sound of the second note when starting playback mid-phrase. Use a continuous level curve across the handoff. The tested Kontakt instruments followed CC7.
 - **Tuning.** Play the bass and one choir line at a time through the suspect interval. Check octave jumps, a suspended note from the previous chord, a long release, the pitched part of diction and the old hall print. Compare the corresponding repeat. Fix the note or release before adding depth.
-- **Room.** For a dry gap between correctly tuned vowels, try a quiet, diffuse send from the sustained voices only. One version filtered it to 330–4,300 Hz, spread early reflections around 63, 134, 210 and 320 ms with slightly different left and right times, and used no feedback. Start near 21 dB below the choir. Fade the send across rests. If any syllable repeats distinctly, reduce the return or increase diffusion.
+- **Room.** For a dry gap between correctly tuned vowels, try the [vowel impulse](patches.md#four-convolution-impulses) or a quiet, diffuse send from the sustained voices only. One version filtered it to 330–4,300 Hz, spread early reflections around 63, 134, 210 and 320 ms with slightly different left and right times, and used no feedback. Start near 21 dB below the choir. Fade the send across rests. If any syllable repeats distinctly, reduce the return or increase diffusion.
 - **Diction.** For wordless syllables, place a short breath ahead of the vowel with a small, pitched formant cluster. Tune it with the actual line. Use the bundled Choir Diction patch for this texture. Leave the part out when the brief excludes voice-like sounds.
 
 ## Flute, percussion and the rise

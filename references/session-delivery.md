@@ -8,7 +8,11 @@
 
 Read back plug-in names, bypass states and values after editing. An accessibility slider may move only one increment. Verify the number in the editor, close and reopen it, then check the saved state. Wait for a save or media copy to finish before issuing another command. Pause foreground control if the user starts working in Logic.
 
+A save can briefly clear the edited flag while Logic is still collecting media or updating the overview. Wait for the target document to settle. Reacquire its path, edited state and progress dialogs. If a script timed out, inspect the destination for an already completed bounce before retrying. Resume from the first unverified operation. A bounce can be complete even when a later save failed. If someone else is editing, pause control.
+
 ## Preserving a local edit
+
+For a sketch, locked performance or repeated melodic edit, [compare the MIDI first](revisions.md#check-a-phrase-in-exported-midi).
 
 1. Mark the earliest pickup and latest affected decay, including sidechains, delays, automation and the shared hall. Keep an approved dry sum and a copy of the MIDI as a baseline.
 2. Compare MIDI in absolute ticks, including note-offs, controller values, wheel resets, tempo and notes held across the boundary. Two identical later regions can start with different inherited state. Test both continuous playback and a start near the edit.
@@ -37,6 +41,12 @@ On reload, inspect visible track names and markers. A generated session can disp
 4. Keep the printed version independently playable. If trimming silence to make regions, place each at its original sample position. Preserve spill across boundaries and avoid adding fades to an already continuous join. Reopen the printed project and compare its bounce against the sum of the **same take**. Compare the live project separately.
 5. Check the package for missing files, scratch paths and unused references. Verify that external libraries still load or document the dependency. When delivering reusable parts, pair MIDI files with their patches, keep the Sampler bank with its audio, and include the origin of any printed returns. A track map can list the role, first bar, key range, bend range and patch path.
 
+### Check a large print
+
+For one 88-bar, 4/4 session at 75 BPM, the end boundary was the start of bar 89. At 48 kHz this gave `88 × 4 × 60 / 75 × 48000 = 13,516,800` frames without a lead-in. Check the actual file header against the intended range. A ruler label or saved project length alone can mislead. Use the real tempo map when it varies.
+
+In that session the 39 instruments and two printed rooms produced 41 stems. With both output inserts temporarily bypassed, **One File per Track** and **Extend File Length to Project End** kept the origins aligned. Verify the resulting files, then restore and check the previous bounce, export and insert states. A 32-bit float export loses a little precision when converted to 24-bit. Build the reference sum from the exact audio used in the companion. Reconstruct each trimmed region at its original sample position. Reopening that project and bouncing twice gave the same sum on every frame. Compare a new live render separately. Check short sections as well as the whole file.
+
 ## Interpreting a difference
 
 - **The printed take differs from its own sum.** Check range, trim, channel order, routing, pan, normalization, dither and quantization. Start at the first unequal frame, then inspect the largest residual. A tiny difference at the first sample can hide a later dropped attack.
@@ -45,8 +55,10 @@ On reload, inspect visible track names and markers. A generated session can disp
 
 ## Final transport and cleanup
 
-After saving, clear only temporary solos, mutes, cycle ranges, record enables and input monitoring. Check for an accidentally soloed effects return. Restore the intended selection and playhead. Verify that the last chord and hall finish before the end marker. For a mastered delivery, [verify the chain](mastering.md) separately from the clean sum.
+Clear only temporary solos, mutes, cycle ranges, record enables and input monitoring. Restore the intended metronome state and save again after any change. Check for an accidentally soloed effects return. Restore the intended selection and playhead. Verify that the last chord and hall finish before the end marker. For a mastered delivery, [verify the chain](mastering.md) separately from the clean sum.
 
-When asked to clear large backups, identify the working session and its companion by resolved path. Exclude both and their media, alternate takes the user wants, and any linked source a project still needs. Check dependencies before removing the identified backups. Never follow a directory symlink into another project. Recheck media after cleanup.
+When asked to clear large backups, identify the working session and its companion by resolved path. Exclude both and their media, alternate takes the user wants, and any linked source a project still needs. Check dependencies before removing the identified backups. Never follow a directory symlink into another project.
+
+For an authorized version cleanup, list the exact old items. The first version may share a parent folder with the survivor. Move just the old items aside on the same volume, retaining a way to restore them. Check for absolute paths and for files Logic may have followed to their new location. Reopen and bounce with those original locations unavailable. Compare with the approved bounce. Resolve any external media used by the survivor before deleting the isolated items. Verify the remaining projects and media again. Measure actual free space before and after. Logical file totals can overstate reclaimed space when files share storage.
 
 Before saying “ready to play,” confirm the intended session is open, saved and stopped at its intended starting point with the expected mutes, solos and cycle state. Finish any foreground editing first.

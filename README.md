@@ -2,7 +2,7 @@
 
 This Codex skill grew out of an 808 that started playing the wrong samples at bar 25. The velocities looked fine in the piano roll. The region’s Dynamics setting was at 400%.
 
-Use it to [rebuild a track by ear](references/recreation.md), [smooth a string or choir line](references/orchestration.md), or [print an editable Logic session as separate audio tracks](references/session-delivery.md).
+Use it to [rebuild a track by ear](references/recreation.md), [smooth a string or choir line](references/orchestration.md), or [arrange around a melody you played](references/revisions.md).
 
 ## Try it
 
@@ -12,10 +12,18 @@ git clone https://github.com/alisorcorp/logic-pro-production.git ~/.codex/skills
 
 Open a new Codex chat on your Mac with access to Logic Pro.
 
-> Use `$logic-pro-production` to make the first chord change sound like one continuous bow stroke. Keep the melody and the rest of the mix intact.
+> Use `$logic-pro-production` to bring my cello phrase back at 2:46. Keep my notes and timing. Let the bass change under the repeated note and save the high strings for the last swell.
 
 ## Try the sounds
 
-[Build 21 original Sampler instruments](references/patches.md) or load one of eight Pocket Strings presets. You can start with just the wire picks and the two-second rise. The Sampler instruments need no extra sound libraries.
+[Build 28 Sampler instruments and four stereo impulses](references/patches.md) locally with `uv`. Start with a plucked string and a bowed glass rim.
 
-The skill also includes [Olympus choir settings](references/patches.md#olympus-micro-choir), a [Waves Abbey Road mastering example](references/mastering.md), and checks for [missing notes](references/logic-checks.md#logic-sampler), [mismatched bounces](references/logic-checks.md#measuring-bounces) and [peaks after AAC or MP3 encoding](references/mastering.md#test-the-delivery-file).
+```sh
+cd ~/.codex/skills/logic-pro-production
+uv run scripts/build_instruments.py "$HOME/Music/Pluck and Glass" \
+  --only "Qanun - Dark Silk" --only "Bowed Glass"
+```
+
+Load the two `.exs` files in Logic Sampler. Roll MIDI notes 50 and 57 on the qanun, then let 62 bloom on the glass. Both sounds work without extra libraries. You can also [test the patches without opening Logic](references/patches.md#check-the-actual-triggers).
+
+The skill also includes [eight Pocket Strings presets](assets/pocket-strings), a [MIDI phrase checker](references/revisions.md#check-a-phrase-in-exported-midi), and tools for [matching listening levels](references/mastering.md#make-a-listening-copy) and [checking a stem mix](references/session-delivery.md#printing-a-companion-project).

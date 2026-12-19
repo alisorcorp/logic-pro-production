@@ -21,6 +21,17 @@ If a named plug-in or preset isn't installed, keep the clean version available a
 - Try three eight-second windows around an exposed bow change, the first large drum and a rise into sustained strings. Use identical fades. Match integrated loudness **within each pair** using fixed gain on listening copies. If either would peak too high, attenuate both by the same extra amount. Recheck loudness and leave half a second between examples. Label order and start times.
 - When using separate live passes, mention that the instruments can vary. A different choir take can dominate a null test. Verify a printed companion by summing its aligned tracks and shared returns **before** nonlinear processing. See [Printing a companion project](session-delivery.md#printing-a-companion-project).
 
+### Make a listening copy
+
+Use [make_comparison.py](../scripts/make_comparison.py) with local PCM WAV, AIFF or FLAC bounces at matching sample rates and channel counts. It needs FFmpeg with `ebur128`. Each `--pair` takes the start in A, the start in B and the shared duration, in seconds. Give the excerpt a lead-in and a release. In this example A has 0.36 seconds more lead-in than B.
+
+```sh
+uv run scripts/make_comparison.py "Approved.wav" "Revision.wav" "Listening test" \
+  --pair 5.36 5 8 --pair 65.36 65 8 --pair 177.36 177 8
+```
+
+The new folder contains **Comparison.wav** and **Cues.csv**. Each pair plays A then B, with half a second of silence after each clip. The tool fades the edges before measurement, attenuates with fixed gain, leaves peak headroom and rechecks the 24-bit clips within 0.2 LU. The cue sheet records each source time, listening position, gain, loudness and peak. Keep the source filenames with the listening notes. Choose a longer, representative window if a passage is below the loudness gate. Compare the original untrimmed bounces for phase, latency and null tests.
+
 ## Test the delivery file
 
 Use [check_master.py](../scripts/check_master.py) from the skill directory. It needs FFmpeg on PATH with the `ebur128` filter. The optional codec check uses FFmpeg's AAC and `libmp3lame` encoders. Run with `uv`, or use `python3` in an environment with NumPy, SciPy and SoundFile.
@@ -46,6 +57,8 @@ A later check of the delivered 48 kHz, 24-bit file with the settings above gave 
 | AAC decoded | −17.6 LUFS | −1.42 dBFS | −1.24 dB |
 | MP3 decoded | −17.5 LUFS | −1.10 dBFS | −1.08 dB |
 
-These measurements describe a particular bounce and encoder run. Choose gain and headroom by listening and testing the intended format. A streaming loudness target is a separate decision.
+A second, quieter arrangement used the same TG preset with **+3.8 dB** into the same **−1.1 dB** ceiling. Its master measured **−18.5 LUFS**, **7.3 LU** of range and **−2.2 dBTP**. The decoded AAC and MP3 measured about −2.0 and −2.2 dBTP. A higher input gain can still yield a quieter result on different source material. There was no reason to drive the last crescendo up to the ceiling.
+
+These measurements describe particular bounces and encoder runs. Choose gain and headroom by listening and testing the intended format. A streaming loudness target is a separate decision.
 
 Deliver the processed version under a distinct name. Identify which version is clean, which has master processing, any lead-in or trim, and whether the live and audio-only sessions use the same chain.

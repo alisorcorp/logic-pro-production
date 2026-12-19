@@ -8,11 +8,15 @@ For isolating parts, synthetic replacements and sound design, use [Rebuilding a 
 
 Compare note starts, pitches, velocities, durations and bends by track and absolute tick. Account for different ticks per quarter. A reader that stops at the first wheel event can report missing notes on a perfectly playable lead. If counts disagree, inspect the mixed event stream, including controller resets near region ends. Simultaneous chord tones may appear in another order. Preserve the order of note-offs, retriggers and bends that affect the same attack.
 
+For a selected phrase or a repeated return, use the [MIDI comparison](revisions.md#check-a-phrase-in-exported-midi). Preserve a same-tick note-off followed by a new attack when the player intended two strokes.
+
 ### Logic Sampler
 
 - For a multisample bank, keep a table of the root, playable key span, velocity bounds, file and duration for every zone. Give samples distinct filenames across banks. Check that embedded references and the exported bank both resolve to the intended audio after a move or reopen.
 - Test the actual MIDI pitch and velocity against the intended zones, including quiet hits and both sides of a switch. In a velocity-switched bank, use the fader or automation for level edits when changing velocity would select another articulation. Preserve intentional layers, round robins and key switches.
 - Check one-shot versus gated playback, polyphony, retriggers and choke groups. An audible release can extend well beyond the note rectangle. Solo fast repeats and listen for the previous tail underneath.
+
+For the bundled collections, [render the mapped velocities offline](patches.md#check-the-actual-triggers) to catch the right note playing a different sample. Then check the session itself for MIDI processing.
 
 For a single-layer map, run [check_zones.py](../scripts/check_zones.py) with Python 3 and `mido`. Supply a named MIDI export and a CSV with inclusive MIDI numbers. The required headers are `Name`, `First note`, `Last note`, `Low velocity` and `High velocity`. Extra columns are allowed.
 
@@ -46,7 +50,7 @@ Check the instrument loads and makes sound from a cold start. Match bend range i
 
 Check the actual instrument and its samples load. A library listing or saved Audio Unit state alone cannot confirm that the library is available. Audition the intended register and dynamics, then reload the saved setting in a fresh instance. Test the decay with the instrument's internal effects and session sends together. A long internal hall can mask the final echo.
 
-For orchestral work, [the patch guide](patches.md) gives tested Pocket Strings and Olympus settings. Check controller assignments by holding one note and sweeping one controller at a time. Read the value back and listen. A plug-in control, a Logic fader and a MIDI CC can all affect the apparent volume.
+For orchestral work, [the patch guide](patches.md) gives tested Tokyo, Pocket Strings, Conflux and Olympus settings. When a new layer seems out of tune, compare dry single notes against a steady pitch in the intended register. Mute the animator, pitch modulation, internal delay and external returns in turn. Check the sample and wavetable separately. A second pitch can be built into a patch. Choose a different sound if the extra motion persists. Check controller assignments by holding one note and sweeping one controller at a time. Read the value back and listen. A plug-in control, a Logic fader and a MIDI CC can all affect the apparent volume.
 
 Listen for performance variation across repeated passes, especially on evolving pads. Keep a fixed print of an approved take when recall matters. List the required plug-in and library for the editable project. A separate audio project can preserve playback without bundling third-party libraries.
 

@@ -1,6 +1,6 @@
 # Orchestral patches
 
-The collection has **21 original Logic Sampler instruments** and **eight Pocket Strings settings**. The Sampler sounds come from oscillators, filtered noise and synthesized rooms. They need no commercial libraries. The Pocket Strings settings need the installed instrument. The [Olympus settings](#olympus-micro-choir) and [Abbey Road chain](mastering.md) are recipes for plug-ins you own.
+Build **28 Logic Sampler instruments** and [four stereo impulses](#four-convolution-impulses) locally. The default sounds use synthesis alone. The optional hybrid qanun uses locally supplied zither samples. The [eight Pocket Strings presets](#pocket-strings) need the installed Audio Unit. [Tokyo Scoring Strings](#tokyo-scoring-strings-free), [Conflux](#conflux-and-soft-keys), [Olympus](#olympus-micro-choir) and [Abbey Road](mastering.md) are settings for installed plug-ins.
 
 ## Try two sounds
 
@@ -17,18 +17,38 @@ In Logic, create two stereo software instrument tracks with **Sampler**. Load th
 
 ```sh
 uv run scripts/build_instruments.py --list
-bank="$HOME/Music/PM Orchestra"
-uv run scripts/build_instruments.py "$bank"
+bank="$HOME/Music/Orchestra and Atmospheres"
+uv run scripts/build_instruments.py "$bank" --collection all
 uv run scripts/check_zones.py "$bank/Audition.mid" "$bank/Sampler Zones.csv" --media-root "$bank"
 ```
 
-With Python 3.10+ instead of `uv`, use an environment with `numpy scipy soundfile mido` installed and replace `uv run` with `python3`. The full set needs about 400 MiB. The builder works outside Logic. It never opens a project or replaces an existing destination.
+With Python 3.10+ instead of `uv`, use an environment with `numpy scipy soundfile mido` installed and replace `uv run` with `python3`. Choose one collection or repeat `--only` with exact names from `--list`. The original orchestra remains the default.
+
+| Collection | Instruments | WAV files | Zones | Approximate size |
+| --- | ---: | ---: | ---: | ---: |
+| `orchestra` (PM) | 21 | 429 | 429 | 397 MiB |
+| `atmospheres` (NY) | 7 | 102 | 195 | 180 MiB |
+| `all` | 28 | 531 | 624 | 577 MiB |
+
+The builder works outside Logic. It never opens a project or replaces an existing destination.
 
 - Keep the `.exs` files and `Samples` together. The built maps contain **absolute sample paths**. Build in the final location. For a different Mac, rebuild there or collect the sampler audio in Logic and verify the collected copy. The `.exs.in` files in this repository are templates.
-- `Audition.mid` plays one note per zone, bank by bank. Import its named regions onto the corresponding instrument tracks. The MIDI does not load the patches. Later tracks begin later on the timeline. The full check should report 429 unique zones, zero gaps and zero overlaps. Test the saved Logic instruments too.
+- `Audition.mid` plays one note per zone, bank by bank. Import its named regions onto the corresponding instrument tracks. The MIDI does not load the patches. Later tracks begin later on the timeline. With both collections the check should report 624 unique zones, zero gaps and zero overlaps. The long one-shots get time to ring out. The complete diagnostic lasts about 28 minutes at its own tempo. For a quick audition, build a subset. Test the saved Logic instruments too.
 - Use MIDI numbers to avoid octave naming differences. The sounds are one-shots with their own endings. Some velocities select a different attack, duration or consonant. Use the fader to change level while keeping the same take. Prefer the original root keys for natural timing. Moving away from a root in Sampler can change the length.
 
-### What to play
+### Check the actual triggers
+
+On a Mac with Swift and the macOS SDK, use [check_sampler.swift](../scripts/check_sampler.swift) on a fresh bank from the builder. Use the same folder as above. The check runs offline through Apple's AVAudioUnitSampler. It leaves Logic and the system audio output alone.
+
+```sh
+xcrun swift -O scripts/check_sampler.swift "$bank" --edges
+```
+
+For each zone the script loads the instrument, plays the root key and compares up to the first three seconds of stereo audio with the expected WAV. The default uses the middle velocity. `--edges` also checks both velocity boundaries, giving 1,859 distinct test triggers for the full collection. An incorrect take can play at the right pitch. A waveform correlation below 0.98 flags that trigger for inspection. Exit 1 reports a mismatch. Exit 2 indicates an incomplete check, such as a missing file or silent trigger.
+
+This check ignores overall gain. Similar attacks can pass even when tails differ. Verify gain, transposed keys, note-offs, full tails and the actual MIDI in Logic after saving and reopening. Use [the zone checker](logic-checks.md#logic-sampler) for MIDI coverage.
+
+### Orchestra
 
 The table gives mapped notes, including transposed zones. Commas indicate separate keys. [The zone table](../assets/sampler/voices.csv) has every root and inclusive velocity split.
 
@@ -58,6 +78,68 @@ The table gives mapped notes, including transposed zones. Commas indicate separa
 
 To adapt a sound, start in [the synthesis functions](../scripts/_instruments.py) and [per-take settings](../assets/sampler/recipes.json). Each `stream` restores a deterministic noise generator so a single bank can be rendered independently. Keep sample lengths, filenames and zone maps in sync. Velocity variants can have different lengths. If you change length or mapping, update the Sampler zones and their end frames in Logic.
 
+### Atmospheres and plucked strings
+
+To hear the contrast, use `--only "Qanun - Dark Silk" --only "Bowed Glass"`. Roll the pluck from 50 to 57 and wait for the glass to bloom on 62. The [NY zone table](../assets/atmospheres/voices.csv) shows which velocities reuse a take at another gain and which switch sounds. Several zones can point to one WAV. Keep their individual level settings.
+
+| Instrument | MIDI notes | Try this |
+| --- | --- | --- |
+| Qanun - Dark Silk | 40–82 | Three closely spaced plucks, a muted bridge and quiet octave resonances. On 50, velocity 90 gives about 1.6 seconds, while 84 gives about 5.5. |
+| Dusk Current | 26–68 | Four detuned voices with a moving noise band. Start on 38, 43 or 45. The two-beat pulse is baked in at 75 BPM at each root. |
+| Vesper Air | 31–91 | Five drifting voices. Try 50 and 57 underneath a single moving cello, then let 62 enter quietly. |
+| Lantern Pulse | 32–76 | A rounded electronic pulse. Try velocities 55 and 120 on 38. Leave a gap where the hand drum answers. |
+| Bowed Glass | 50–97 | A slowly ringing rim. On 55, alternate velocities 80 and 90 for two different attacks at the same zone gain. |
+| Wind over Stone | 48–50, 60–61 | Keys 48–50 give 12.2 s of moving air. Keys 60–61 give 5.3 s swells. Start a swell about three seconds before a change. |
+| Undertow | 18–48 | Centered bass with a second harmonic. Try 26 at velocity 100 for a long bed. Velocities 105–109 on this root have four kick dips printed in. Choose a steady take when writing your own ducking. |
+
+The default qanun models all three strings. To reproduce the hybrid variant, point the builder to your local **Alchemy Zither** folder with the original mono `Zither F1.wav`, `Zither F2.wav` and `Zither C3.wav`. Two strings use these sources and the third stays synthetic. The builder reads the chosen files locally. No automatic library scan runs. The recipe expects the tuning of those specific samples.
+
+```sh
+uv run scripts/build_instruments.py "$HOME/Music/Hybrid Qanun" \
+  --only "Qanun - Dark Silk" --zither-dir "/path/to/Zither"
+```
+
+Keep the room quiet during pitch checks. The octave pair and fifth can be louder than the fundamental late in a pluck. Compare the first stable part of the note and its tail separately. For changes to the synthesis, see [the NY voices](../scripts/_atmospheres.py) and [take settings](../assets/atmospheres/recipes.json).
+
+## Four convolution impulses
+
+```sh
+uv run scripts/build_rooms.py "$HOME/Music/Orchestral Rooms"
+```
+
+Load a generated stereo WAV in a convolution reverb such as Space Designer on an aux. Start fully wet on that aux with the send low. Keep the stereo channels separate. The files already contain the reflection timing. Disable added predelay and automatic level changes for the first comparison. These are 48 kHz float impulse responses. They contain no musical performance, send automation or tempo delays.
+
+| Impulse | File length | Starting point |
+| --- | ---: | --- |
+| PM Hall | 4.8 s | The combined low, bright and late responses of the waltz. Filter the send around 195–7,800 Hz. Keep kick and sub dry. |
+| PM Vowel Reflections | 0.92 s | Four diffuse clusters per side. Feed just the held vowels through a 330–4,300 Hz filter. Start around 21 dB below the choir, then automate the send into the gaps. |
+| NY String Hall | 6.7 s | Long bows first, less bass and short contact. Filter around 163–7,640 Hz. Let the return grow as the arrangement empties. |
+| NY Cathedral | 6.7 s | The shorter decay for keys, plucks, voices and hand percussion. Try 147–8,150 Hz. Send very little kick and no sub. |
+
+The two NY files have equal durations and different decays. For the long version the diffuse bands start 17 ms later and each decay time is multiplied by 1.27. For a closer match to the printed returns, mix a little of the opposite channel into each filtered send before convolution. The string, cathedral, orchestral and vowel sends used about 29%, 22%, 20% and 38% respectively, replacing that fraction of the direct channel. Recheck mono. The original pluck also had quiet, filtered taps around 0.60, 1.20 and 2.40 seconds at 75 BPM.
+
+## Tokyo Scoring Strings Free
+
+In Kontakt 8, try separate violin and cello instances for the exposed lines and the answers. These are settings read back from the saved Audio Units. Keep the instrument library installed. Match control names in the loaded instrument.
+
+| Control | Tested starting point |
+| --- | --- |
+| Engine / Legato mode / Speed | Standard / Mono / Fast |
+| Arco / Arco Use Legato | Both on |
+| Vel → Legato Speed / Smart Attack / Con Sordina | All off |
+| Vibrato / Dynamic Range | 39% / 100% |
+| Arco Offset / Attack | 9.9 ms / 85.9 ms |
+| Arco Release | About 429 ms for cello and 437 ms for violin |
+| Arco / Legato Slur / Rebow / Release (Natural) volumes | +4.7 / +5.2 / +4.5 / +3.4 dB |
+
+These are internal relative levels. Leave output headroom. Start a held note and test CC1 for dynamics, CC11 for expression and CC7 for overall level. Listen to the first attack and then the joined note. A [short timing trial](orchestration.md#calibrate-the-bow-before-writing-the-part) reveals more than the displayed attack. Keep simultaneous pitches on separate mono instances. Pocket Strings can sustain a common note under them.
+
+## Conflux and soft keys
+
+- **Hybrid Mallet** in Kontakt 8 / Conflux. Pair the Sin-Square wavetable with the Kalumba sample. Try Metal and Disturb at zero, Mellow 7%, Blend 38%, Delay 47%, Reverb about 41%, Animator off, FX1 off and FX3 modulation amount zero. Try an amp attack of 8.7 ms, sustain at 31% and release around 270 ms. Both the wavetable and sample were tuned down 0.15 semitone in this particular patch. The two LFO 1 pitch depths were zero. Begin at concert pitch and compare several notes against a held instrument before applying that correction.
+- **Tinged Heart** in Conflux. Leave the animator off. Pair the Pulse Sweep wavetable with the Harp sample. Try Blend around 74%, pitch offsets at zero and a very small LFO 1 movement on the wavetable only. Keep it under the transitions. If it competes with the bowed pitch, remove the movement. Test a fresh load for unexpected notes, octave doubles and echoes.
+- **Upright, resonance and reverse felt.** Use a locally installed soft upright. The tested Vintage Upright combined the BK, AK47 and SF24 sustain mics in roughly 56:36:22 proportions. Start near velocities 39–44, soften the first 10 ms, filter below 53 Hz and tuck a darker copy under the hammer. Put a softer sustain on its own track, filtered to 114–2,160 Hz and faded in over 740 ms. For the reverse layer, reverse a dry upright take, filter it to 74–1,720 Hz and place its crest just before the next entrance. Check the pitch against the **incoming** chord.
+
 ## Pocket Strings
 
 Use **The Crow Hill Company Pocket Strings** Audio Unit. These [eight .aupreset files](../assets/pocket-strings) were tested with version 1.0.0. In Logic, insert the stereo instrument and load the matching Audio Unit setting from the plug-in header. If the setting browser needs a local folder, save a uniquely named test setting to locate the plug-in's user preset directory and copy the desired files there. Avoid overwriting existing settings. Confirm the active articulation and audition after reopening.
@@ -84,11 +166,12 @@ In **Kontakt 8**, load the named Soundiron **Olympus Micro** instruments separat
 | Soprano · 06 Divisi Women Legato | Ah / Oo | 54 / 48 | 3 / 3 | 63 / 72 | 15 |
 | Inner voices · 05 Divisi Women | Oo / Ah | 52 / 60 | 4 / 4 | 74 / 62 | 44 |
 | Bass and tenor · 03 Divisi Men | Oo / Ah | 47 / 51 | 2 / 3 | 65 / 70 | 58 |
+| Short calls · 01 Full Ensemble | Ah Staccato / Oo Staccatos | 62 / 58 | 0 / 0 | 96 / 84 | Off |
 
-For the soprano, enable both legato layers. Try speed 34%, bend 0%, range 18 semitones and vibrato depth 22% at 63% speed. Keep a single moving line on the legato instance. Use the regular divisi patches for independent harmony. Put short marcato calls on **01 Full Ensemble** with a separate envelope. Test CC7 on a held vowel, then [connect the sections by ear](orchestration.md#vowels-that-pass-between-sections). Trigger Choir Diction only on the vowel entrances that need an articulated consonant.
+For the soprano, enable both legato layers. Try speed 34%, bend 0%, range 18 semitones and vibrato depth 22% at 63% speed. Keep a single moving line on the legato instance. Use the regular divisi patches for independent harmony. For short calls, leave both legato layers and vibrato off. The saved blend amount was 18% with the blend switch off. Test CC7 on a held vowel, then [connect the sections by ear](orchestration.md#vowels-that-pass-between-sections). Trigger Choir Diction only on the vowel entrances that need an articulated consonant.
 
 ## Chamber strings and flute
 
 Use locally installed orchestral articulations for these layers. For chamber strings, try the soft and mezzo-forte layers of Logic's legato violins, violas and cellos. Let the two desks start at slightly different points and crossfade their notes independently under Pocket Strings. For flute, try Logic's **Flute Solo** legato articulation with the [high and low treatments](orchestration.md#flute-percussion-and-the-rise). If a library is missing, choose an available sustained patch with a similar range and verify its attack. Preserve an approved audio print when exact recall matters.
 
-The collection ships no reference recording, project performance, Kontakt library content, Logic orchestral samples or Waves preset data.
+The collection ships no reference recordings, song performances, Kontakt or Logic library samples, or Waves preset data. Keep local renders made with installed library content separate from the public synthesis recipes.
