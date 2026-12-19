@@ -1,0 +1,2045 @@
+Name,Root note,First note,Last note,Low velocity,High velocity,File
+Jackhammer,36,36,36,1,72,Samples/VD Jackhammer 36 50.wav
+Jackhammer,36,36,36,73,107,Samples/VD Jackhammer 36 95.wav
+Jackhammer,36,36,36,108,127,Samples/VD Jackhammer 36 120.wav
+Spark Gap,36,36,36,1,72,Samples/VD Spark Gap 36 50.wav
+Spark Gap,36,36,36,73,107,Samples/VD Spark Gap 36 95.wav
+Spark Gap,36,36,36,108,127,Samples/VD Spark Gap 36 120.wav
+Air Brake,37,37,37,1,71,Samples/VD Air Brake 37 52.wav
+Air Brake,37,37,37,72,104,Samples/VD Air Brake 37 90.wav
+Air Brake,37,37,37,105,127,Samples/VD Air Brake 37 119.wav
+Air Brake,38,38,38,1,71,Samples/VD Air Brake 38 52.wav
+Air Brake,38,38,38,72,104,Samples/VD Air Brake 38 90.wav
+Air Brake,38,38,38,105,127,Samples/VD Air Brake 38 119.wav
+Air Brake,39,39,39,1,71,Samples/VD Air Brake 39 52.wav
+Air Brake,39,39,39,72,104,Samples/VD Air Brake 39 90.wav
+Air Brake,39,39,39,105,127,Samples/VD Air Brake 39 119.wav
+Air Brake,40,40,40,1,71,Samples/VD Air Brake 40 52.wav
+Air Brake,40,40,40,72,104,Samples/VD Air Brake 40 90.wav
+Air Brake,40,40,40,105,127,Samples/VD Air Brake 40 119.wav
+Gated Room,38,38,38,1,81,Samples/VD Explosion 38 62.wav
+Gated Room,38,38,38,82,109,Samples/VD Explosion 38 100.wav
+Gated Room,38,38,38,110,127,Samples/VD Explosion 38 119.wav
+Hex Toms,41,41,41,1,127,Samples/VD Hex 41 101.wav
+Hex Toms,43,43,43,1,127,Samples/VD Hex 43 101.wav
+Hex Toms,45,45,45,1,127,Samples/VD Hex 45 101.wav
+Foil Hats,42,42,42,1,127,Samples/VD Foil 42 110.wav
+Foil Hats,46,46,46,1,127,Samples/VD Foil 46 110.wav
+Curb Chain,56,56,56,1,127,Samples/VD Curb 56 114.wav
+Curb Chain,58,58,58,1,127,Samples/VD Curb 58 114.wav
+Titanium Crash,49,49,49,1,127,Samples/VD Titanium 49 110.wav
+Titanium Crash,51,51,51,1,127,Samples/VD Titanium 51 110.wav
+Iron Lung,24,24,24,1,55,Samples/VD Iron Lung 24 45.wav
+Iron Lung,24,24,24,56,74,Samples/VD Iron Lung 24 65.wav
+Iron Lung,24,24,24,75,94,Samples/VD Iron Lung 24 84.wav
+Iron Lung,24,24,24,95,113,Samples/VD Iron Lung 24 104.wav
+Iron Lung,24,24,24,114,127,Samples/VD Iron Lung 24 122.wav
+Iron Lung,25,25,25,1,55,Samples/VD Iron Lung 25 45.wav
+Iron Lung,25,25,25,56,74,Samples/VD Iron Lung 25 65.wav
+Iron Lung,25,25,25,75,94,Samples/VD Iron Lung 25 84.wav
+Iron Lung,25,25,25,95,113,Samples/VD Iron Lung 25 104.wav
+Iron Lung,25,25,25,114,127,Samples/VD Iron Lung 25 122.wav
+Iron Lung,26,26,26,1,55,Samples/VD Iron Lung 26 45.wav
+Iron Lung,26,26,26,56,74,Samples/VD Iron Lung 26 65.wav
+Iron Lung,26,26,26,75,94,Samples/VD Iron Lung 26 84.wav
+Iron Lung,26,26,26,95,113,Samples/VD Iron Lung 26 104.wav
+Iron Lung,26,26,26,114,127,Samples/VD Iron Lung 26 122.wav
+Iron Lung,27,27,27,1,55,Samples/VD Iron Lung 27 45.wav
+Iron Lung,27,27,27,56,74,Samples/VD Iron Lung 27 65.wav
+Iron Lung,27,27,27,75,94,Samples/VD Iron Lung 27 84.wav
+Iron Lung,27,27,27,95,113,Samples/VD Iron Lung 27 104.wav
+Iron Lung,27,27,27,114,127,Samples/VD Iron Lung 27 122.wav
+Iron Lung,28,28,28,1,55,Samples/VD Iron Lung 28 45.wav
+Iron Lung,28,28,28,56,74,Samples/VD Iron Lung 28 65.wav
+Iron Lung,28,28,28,75,94,Samples/VD Iron Lung 28 84.wav
+Iron Lung,28,28,28,95,113,Samples/VD Iron Lung 28 104.wav
+Iron Lung,28,28,28,114,127,Samples/VD Iron Lung 28 122.wav
+Iron Lung,29,29,29,1,55,Samples/VD Iron Lung 29 45.wav
+Iron Lung,29,29,29,56,74,Samples/VD Iron Lung 29 65.wav
+Iron Lung,29,29,29,75,94,Samples/VD Iron Lung 29 84.wav
+Iron Lung,29,29,29,95,113,Samples/VD Iron Lung 29 104.wav
+Iron Lung,29,29,29,114,127,Samples/VD Iron Lung 29 122.wav
+Iron Lung,30,30,30,1,55,Samples/VD Iron Lung 30 45.wav
+Iron Lung,30,30,30,56,74,Samples/VD Iron Lung 30 65.wav
+Iron Lung,30,30,30,75,94,Samples/VD Iron Lung 30 84.wav
+Iron Lung,30,30,30,95,113,Samples/VD Iron Lung 30 104.wav
+Iron Lung,30,30,30,114,127,Samples/VD Iron Lung 30 122.wav
+Iron Lung,31,31,31,1,55,Samples/VD Iron Lung 31 45.wav
+Iron Lung,31,31,31,56,74,Samples/VD Iron Lung 31 65.wav
+Iron Lung,31,31,31,75,94,Samples/VD Iron Lung 31 84.wav
+Iron Lung,31,31,31,95,113,Samples/VD Iron Lung 31 104.wav
+Iron Lung,31,31,31,114,127,Samples/VD Iron Lung 31 122.wav
+Iron Lung,32,32,32,1,55,Samples/VD Iron Lung 32 45.wav
+Iron Lung,32,32,32,56,74,Samples/VD Iron Lung 32 65.wav
+Iron Lung,32,32,32,75,94,Samples/VD Iron Lung 32 84.wav
+Iron Lung,32,32,32,95,113,Samples/VD Iron Lung 32 104.wav
+Iron Lung,32,32,32,114,127,Samples/VD Iron Lung 32 122.wav
+Iron Lung,33,33,33,1,55,Samples/VD Iron Lung 33 45.wav
+Iron Lung,33,33,33,56,74,Samples/VD Iron Lung 33 65.wav
+Iron Lung,33,33,33,75,94,Samples/VD Iron Lung 33 84.wav
+Iron Lung,33,33,33,95,113,Samples/VD Iron Lung 33 104.wav
+Iron Lung,33,33,33,114,127,Samples/VD Iron Lung 33 122.wav
+Iron Lung,34,34,34,1,55,Samples/VD Iron Lung 34 45.wav
+Iron Lung,34,34,34,56,74,Samples/VD Iron Lung 34 65.wav
+Iron Lung,34,34,34,75,94,Samples/VD Iron Lung 34 84.wav
+Iron Lung,34,34,34,95,113,Samples/VD Iron Lung 34 104.wav
+Iron Lung,34,34,34,114,127,Samples/VD Iron Lung 34 122.wav
+Iron Lung,35,35,35,1,55,Samples/VD Iron Lung 35 45.wav
+Iron Lung,35,35,35,56,74,Samples/VD Iron Lung 35 65.wav
+Iron Lung,35,35,35,75,94,Samples/VD Iron Lung 35 84.wav
+Iron Lung,35,35,35,95,113,Samples/VD Iron Lung 35 104.wav
+Iron Lung,35,35,35,114,127,Samples/VD Iron Lung 35 122.wav
+Iron Lung,36,36,36,1,55,Samples/VD Iron Lung 36 45.wav
+Iron Lung,36,36,36,56,74,Samples/VD Iron Lung 36 65.wav
+Iron Lung,36,36,36,75,94,Samples/VD Iron Lung 36 84.wav
+Iron Lung,36,36,36,95,113,Samples/VD Iron Lung 36 104.wav
+Iron Lung,36,36,36,114,127,Samples/VD Iron Lung 36 122.wav
+Traction,24,24,24,1,55,Samples/VD Traction 24 45.wav
+Traction,24,24,24,56,72,Samples/VD Traction 24 65.wav
+Traction,24,24,24,73,85,Samples/VD Traction 24 79.wav
+Traction,24,24,24,86,99,Samples/VD Traction 24 92.wav
+Traction,24,24,24,100,113,Samples/VD Traction 24 106.wav
+Traction,24,24,24,114,127,Samples/VD Traction 24 121.wav
+Traction,25,25,25,1,55,Samples/VD Traction 25 45.wav
+Traction,25,25,25,56,72,Samples/VD Traction 25 65.wav
+Traction,25,25,25,73,85,Samples/VD Traction 25 79.wav
+Traction,25,25,25,86,99,Samples/VD Traction 25 92.wav
+Traction,25,25,25,100,113,Samples/VD Traction 25 106.wav
+Traction,25,25,25,114,127,Samples/VD Traction 25 121.wav
+Traction,26,26,26,1,55,Samples/VD Traction 26 45.wav
+Traction,26,26,26,56,72,Samples/VD Traction 26 65.wav
+Traction,26,26,26,73,85,Samples/VD Traction 26 79.wav
+Traction,26,26,26,86,99,Samples/VD Traction 26 92.wav
+Traction,26,26,26,100,113,Samples/VD Traction 26 106.wav
+Traction,26,26,26,114,127,Samples/VD Traction 26 121.wav
+Traction,27,27,27,1,55,Samples/VD Traction 27 45.wav
+Traction,27,27,27,56,72,Samples/VD Traction 27 65.wav
+Traction,27,27,27,73,85,Samples/VD Traction 27 79.wav
+Traction,27,27,27,86,99,Samples/VD Traction 27 92.wav
+Traction,27,27,27,100,113,Samples/VD Traction 27 106.wav
+Traction,27,27,27,114,127,Samples/VD Traction 27 121.wav
+Traction,28,28,28,1,55,Samples/VD Traction 28 45.wav
+Traction,28,28,28,56,72,Samples/VD Traction 28 65.wav
+Traction,28,28,28,73,85,Samples/VD Traction 28 79.wav
+Traction,28,28,28,86,99,Samples/VD Traction 28 92.wav
+Traction,28,28,28,100,113,Samples/VD Traction 28 106.wav
+Traction,28,28,28,114,127,Samples/VD Traction 28 121.wav
+Traction,29,29,29,1,55,Samples/VD Traction 29 45.wav
+Traction,29,29,29,56,72,Samples/VD Traction 29 65.wav
+Traction,29,29,29,73,85,Samples/VD Traction 29 79.wav
+Traction,29,29,29,86,99,Samples/VD Traction 29 92.wav
+Traction,29,29,29,100,113,Samples/VD Traction 29 106.wav
+Traction,29,29,29,114,127,Samples/VD Traction 29 121.wav
+Traction,30,30,30,1,55,Samples/VD Traction 30 45.wav
+Traction,30,30,30,56,72,Samples/VD Traction 30 65.wav
+Traction,30,30,30,73,85,Samples/VD Traction 30 79.wav
+Traction,30,30,30,86,99,Samples/VD Traction 30 92.wav
+Traction,30,30,30,100,113,Samples/VD Traction 30 106.wav
+Traction,30,30,30,114,127,Samples/VD Traction 30 121.wav
+Traction,31,31,31,1,55,Samples/VD Traction 31 45.wav
+Traction,31,31,31,56,72,Samples/VD Traction 31 65.wav
+Traction,31,31,31,73,85,Samples/VD Traction 31 79.wav
+Traction,31,31,31,86,99,Samples/VD Traction 31 92.wav
+Traction,31,31,31,100,113,Samples/VD Traction 31 106.wav
+Traction,31,31,31,114,127,Samples/VD Traction 31 121.wav
+Traction,32,32,32,1,55,Samples/VD Traction 32 45.wav
+Traction,32,32,32,56,72,Samples/VD Traction 32 65.wav
+Traction,32,32,32,73,85,Samples/VD Traction 32 79.wav
+Traction,32,32,32,86,99,Samples/VD Traction 32 92.wav
+Traction,32,32,32,100,113,Samples/VD Traction 32 106.wav
+Traction,32,32,32,114,127,Samples/VD Traction 32 121.wav
+Traction,33,33,33,1,55,Samples/VD Traction 33 45.wav
+Traction,33,33,33,56,72,Samples/VD Traction 33 65.wav
+Traction,33,33,33,73,85,Samples/VD Traction 33 79.wav
+Traction,33,33,33,86,99,Samples/VD Traction 33 92.wav
+Traction,33,33,33,100,113,Samples/VD Traction 33 106.wav
+Traction,33,33,33,114,127,Samples/VD Traction 33 121.wav
+Traction,34,34,34,1,55,Samples/VD Traction 34 45.wav
+Traction,34,34,34,56,72,Samples/VD Traction 34 65.wav
+Traction,34,34,34,73,85,Samples/VD Traction 34 79.wav
+Traction,34,34,34,86,99,Samples/VD Traction 34 92.wav
+Traction,34,34,34,100,113,Samples/VD Traction 34 106.wav
+Traction,34,34,34,114,127,Samples/VD Traction 34 121.wav
+Traction,35,35,35,1,55,Samples/VD Traction 35 45.wav
+Traction,35,35,35,56,72,Samples/VD Traction 35 65.wav
+Traction,35,35,35,73,85,Samples/VD Traction 35 79.wav
+Traction,35,35,35,86,99,Samples/VD Traction 35 92.wav
+Traction,35,35,35,100,113,Samples/VD Traction 35 106.wav
+Traction,35,35,35,114,127,Samples/VD Traction 35 121.wav
+Traction,36,36,36,1,55,Samples/VD Traction 36 45.wav
+Traction,36,36,36,56,72,Samples/VD Traction 36 65.wav
+Traction,36,36,36,73,85,Samples/VD Traction 36 79.wav
+Traction,36,36,36,86,99,Samples/VD Traction 36 92.wav
+Traction,36,36,36,100,113,Samples/VD Traction 36 106.wav
+Traction,36,36,36,114,127,Samples/VD Traction 36 121.wav
+Dead Rail,24,24,24,1,53,Samples/VD Dead Rail 24 45.wav
+Dead Rail,24,24,24,54,69,Samples/VD Dead Rail 24 62.wav
+Dead Rail,24,24,24,70,81,Samples/VD Dead Rail 24 76.wav
+Dead Rail,24,24,24,82,91,Samples/VD Dead Rail 24 86.wav
+Dead Rail,24,24,24,92,104,Samples/VD Dead Rail 24 97.wav
+Dead Rail,24,24,24,105,118,Samples/VD Dead Rail 24 111.wav
+Dead Rail,24,24,24,119,127,Samples/VD Dead Rail 24 125.wav
+Dead Rail,25,25,25,1,53,Samples/VD Dead Rail 25 45.wav
+Dead Rail,25,25,25,54,69,Samples/VD Dead Rail 25 62.wav
+Dead Rail,25,25,25,70,81,Samples/VD Dead Rail 25 76.wav
+Dead Rail,25,25,25,82,91,Samples/VD Dead Rail 25 86.wav
+Dead Rail,25,25,25,92,104,Samples/VD Dead Rail 25 97.wav
+Dead Rail,25,25,25,105,118,Samples/VD Dead Rail 25 111.wav
+Dead Rail,25,25,25,119,127,Samples/VD Dead Rail 25 125.wav
+Dead Rail,26,26,26,1,53,Samples/VD Dead Rail 26 45.wav
+Dead Rail,26,26,26,54,69,Samples/VD Dead Rail 26 62.wav
+Dead Rail,26,26,26,70,81,Samples/VD Dead Rail 26 76.wav
+Dead Rail,26,26,26,82,91,Samples/VD Dead Rail 26 86.wav
+Dead Rail,26,26,26,92,104,Samples/VD Dead Rail 26 97.wav
+Dead Rail,26,26,26,105,118,Samples/VD Dead Rail 26 111.wav
+Dead Rail,26,26,26,119,127,Samples/VD Dead Rail 26 125.wav
+Dead Rail,27,27,27,1,53,Samples/VD Dead Rail 27 45.wav
+Dead Rail,27,27,27,54,69,Samples/VD Dead Rail 27 62.wav
+Dead Rail,27,27,27,70,81,Samples/VD Dead Rail 27 76.wav
+Dead Rail,27,27,27,82,91,Samples/VD Dead Rail 27 86.wav
+Dead Rail,27,27,27,92,104,Samples/VD Dead Rail 27 97.wav
+Dead Rail,27,27,27,105,118,Samples/VD Dead Rail 27 111.wav
+Dead Rail,27,27,27,119,127,Samples/VD Dead Rail 27 125.wav
+Dead Rail,28,28,28,1,53,Samples/VD Dead Rail 28 45.wav
+Dead Rail,28,28,28,54,69,Samples/VD Dead Rail 28 62.wav
+Dead Rail,28,28,28,70,81,Samples/VD Dead Rail 28 76.wav
+Dead Rail,28,28,28,82,91,Samples/VD Dead Rail 28 86.wav
+Dead Rail,28,28,28,92,104,Samples/VD Dead Rail 28 97.wav
+Dead Rail,28,28,28,105,118,Samples/VD Dead Rail 28 111.wav
+Dead Rail,28,28,28,119,127,Samples/VD Dead Rail 28 125.wav
+Dead Rail,29,29,29,1,53,Samples/VD Dead Rail 29 45.wav
+Dead Rail,29,29,29,54,69,Samples/VD Dead Rail 29 62.wav
+Dead Rail,29,29,29,70,81,Samples/VD Dead Rail 29 76.wav
+Dead Rail,29,29,29,82,91,Samples/VD Dead Rail 29 86.wav
+Dead Rail,29,29,29,92,104,Samples/VD Dead Rail 29 97.wav
+Dead Rail,29,29,29,105,118,Samples/VD Dead Rail 29 111.wav
+Dead Rail,29,29,29,119,127,Samples/VD Dead Rail 29 125.wav
+Dead Rail,30,30,30,1,53,Samples/VD Dead Rail 30 45.wav
+Dead Rail,30,30,30,54,69,Samples/VD Dead Rail 30 62.wav
+Dead Rail,30,30,30,70,81,Samples/VD Dead Rail 30 76.wav
+Dead Rail,30,30,30,82,91,Samples/VD Dead Rail 30 86.wav
+Dead Rail,30,30,30,92,104,Samples/VD Dead Rail 30 97.wav
+Dead Rail,30,30,30,105,118,Samples/VD Dead Rail 30 111.wav
+Dead Rail,30,30,30,119,127,Samples/VD Dead Rail 30 125.wav
+Dead Rail,31,31,31,1,53,Samples/VD Dead Rail 31 45.wav
+Dead Rail,31,31,31,54,69,Samples/VD Dead Rail 31 62.wav
+Dead Rail,31,31,31,70,81,Samples/VD Dead Rail 31 76.wav
+Dead Rail,31,31,31,82,91,Samples/VD Dead Rail 31 86.wav
+Dead Rail,31,31,31,92,104,Samples/VD Dead Rail 31 97.wav
+Dead Rail,31,31,31,105,118,Samples/VD Dead Rail 31 111.wav
+Dead Rail,31,31,31,119,127,Samples/VD Dead Rail 31 125.wav
+Dead Rail,32,32,32,1,53,Samples/VD Dead Rail 32 45.wav
+Dead Rail,32,32,32,54,69,Samples/VD Dead Rail 32 62.wav
+Dead Rail,32,32,32,70,81,Samples/VD Dead Rail 32 76.wav
+Dead Rail,32,32,32,82,91,Samples/VD Dead Rail 32 86.wav
+Dead Rail,32,32,32,92,104,Samples/VD Dead Rail 32 97.wav
+Dead Rail,32,32,32,105,118,Samples/VD Dead Rail 32 111.wav
+Dead Rail,32,32,32,119,127,Samples/VD Dead Rail 32 125.wav
+Dead Rail,33,33,33,1,53,Samples/VD Dead Rail 33 45.wav
+Dead Rail,33,33,33,54,69,Samples/VD Dead Rail 33 62.wav
+Dead Rail,33,33,33,70,81,Samples/VD Dead Rail 33 76.wav
+Dead Rail,33,33,33,82,91,Samples/VD Dead Rail 33 86.wav
+Dead Rail,33,33,33,92,104,Samples/VD Dead Rail 33 97.wav
+Dead Rail,33,33,33,105,118,Samples/VD Dead Rail 33 111.wav
+Dead Rail,33,33,33,119,127,Samples/VD Dead Rail 33 125.wav
+Dead Rail,34,34,34,1,53,Samples/VD Dead Rail 34 45.wav
+Dead Rail,34,34,34,54,69,Samples/VD Dead Rail 34 62.wav
+Dead Rail,34,34,34,70,81,Samples/VD Dead Rail 34 76.wav
+Dead Rail,34,34,34,82,91,Samples/VD Dead Rail 34 86.wav
+Dead Rail,34,34,34,92,104,Samples/VD Dead Rail 34 97.wav
+Dead Rail,34,34,34,105,118,Samples/VD Dead Rail 34 111.wav
+Dead Rail,34,34,34,119,127,Samples/VD Dead Rail 34 125.wav
+Dead Rail,35,35,35,1,53,Samples/VD Dead Rail 35 45.wav
+Dead Rail,35,35,35,54,69,Samples/VD Dead Rail 35 62.wav
+Dead Rail,35,35,35,70,81,Samples/VD Dead Rail 35 76.wav
+Dead Rail,35,35,35,82,91,Samples/VD Dead Rail 35 86.wav
+Dead Rail,35,35,35,92,104,Samples/VD Dead Rail 35 97.wav
+Dead Rail,35,35,35,105,118,Samples/VD Dead Rail 35 111.wav
+Dead Rail,35,35,35,119,127,Samples/VD Dead Rail 35 125.wav
+Dead Rail,36,36,36,1,53,Samples/VD Dead Rail 36 45.wav
+Dead Rail,36,36,36,54,69,Samples/VD Dead Rail 36 62.wav
+Dead Rail,36,36,36,70,81,Samples/VD Dead Rail 36 76.wav
+Dead Rail,36,36,36,82,91,Samples/VD Dead Rail 36 86.wav
+Dead Rail,36,36,36,92,104,Samples/VD Dead Rail 36 97.wav
+Dead Rail,36,36,36,105,118,Samples/VD Dead Rail 36 111.wav
+Dead Rail,36,36,36,119,127,Samples/VD Dead Rail 36 125.wav
+Shredder,24,24,24,1,51,Samples/VD Shredder 24 41.wav
+Shredder,24,24,24,52,70,Samples/VD Shredder 24 62.wav
+Shredder,24,24,24,71,85,Samples/VD Shredder 24 78.wav
+Shredder,24,24,24,86,99,Samples/VD Shredder 24 92.wav
+Shredder,24,24,24,100,115,Samples/VD Shredder 24 107.wav
+Shredder,24,24,24,116,127,Samples/VD Shredder 24 123.wav
+Shredder,25,25,25,1,51,Samples/VD Shredder 25 41.wav
+Shredder,25,25,25,52,70,Samples/VD Shredder 25 62.wav
+Shredder,25,25,25,71,85,Samples/VD Shredder 25 78.wav
+Shredder,25,25,25,86,99,Samples/VD Shredder 25 92.wav
+Shredder,25,25,25,100,115,Samples/VD Shredder 25 107.wav
+Shredder,25,25,25,116,127,Samples/VD Shredder 25 123.wav
+Shredder,26,26,26,1,51,Samples/VD Shredder 26 41.wav
+Shredder,26,26,26,52,70,Samples/VD Shredder 26 62.wav
+Shredder,26,26,26,71,85,Samples/VD Shredder 26 78.wav
+Shredder,26,26,26,86,99,Samples/VD Shredder 26 92.wav
+Shredder,26,26,26,100,115,Samples/VD Shredder 26 107.wav
+Shredder,26,26,26,116,127,Samples/VD Shredder 26 123.wav
+Shredder,27,27,27,1,51,Samples/VD Shredder 27 41.wav
+Shredder,27,27,27,52,70,Samples/VD Shredder 27 62.wav
+Shredder,27,27,27,71,85,Samples/VD Shredder 27 78.wav
+Shredder,27,27,27,86,99,Samples/VD Shredder 27 92.wav
+Shredder,27,27,27,100,115,Samples/VD Shredder 27 107.wav
+Shredder,27,27,27,116,127,Samples/VD Shredder 27 123.wav
+Shredder,28,28,28,1,51,Samples/VD Shredder 28 41.wav
+Shredder,28,28,28,52,70,Samples/VD Shredder 28 62.wav
+Shredder,28,28,28,71,85,Samples/VD Shredder 28 78.wav
+Shredder,28,28,28,86,99,Samples/VD Shredder 28 92.wav
+Shredder,28,28,28,100,115,Samples/VD Shredder 28 107.wav
+Shredder,28,28,28,116,127,Samples/VD Shredder 28 123.wav
+Shredder,29,29,29,1,51,Samples/VD Shredder 29 41.wav
+Shredder,29,29,29,52,70,Samples/VD Shredder 29 62.wav
+Shredder,29,29,29,71,85,Samples/VD Shredder 29 78.wav
+Shredder,29,29,29,86,99,Samples/VD Shredder 29 92.wav
+Shredder,29,29,29,100,115,Samples/VD Shredder 29 107.wav
+Shredder,29,29,29,116,127,Samples/VD Shredder 29 123.wav
+Shredder,30,30,30,1,51,Samples/VD Shredder 30 41.wav
+Shredder,30,30,30,52,70,Samples/VD Shredder 30 62.wav
+Shredder,30,30,30,71,85,Samples/VD Shredder 30 78.wav
+Shredder,30,30,30,86,99,Samples/VD Shredder 30 92.wav
+Shredder,30,30,30,100,115,Samples/VD Shredder 30 107.wav
+Shredder,30,30,30,116,127,Samples/VD Shredder 30 123.wav
+Shredder,31,31,31,1,51,Samples/VD Shredder 31 41.wav
+Shredder,31,31,31,52,70,Samples/VD Shredder 31 62.wav
+Shredder,31,31,31,71,85,Samples/VD Shredder 31 78.wav
+Shredder,31,31,31,86,99,Samples/VD Shredder 31 92.wav
+Shredder,31,31,31,100,115,Samples/VD Shredder 31 107.wav
+Shredder,31,31,31,116,127,Samples/VD Shredder 31 123.wav
+Shredder,32,32,32,1,51,Samples/VD Shredder 32 41.wav
+Shredder,32,32,32,52,70,Samples/VD Shredder 32 62.wav
+Shredder,32,32,32,71,85,Samples/VD Shredder 32 78.wav
+Shredder,32,32,32,86,99,Samples/VD Shredder 32 92.wav
+Shredder,32,32,32,100,115,Samples/VD Shredder 32 107.wav
+Shredder,32,32,32,116,127,Samples/VD Shredder 32 123.wav
+Shredder,33,33,33,1,51,Samples/VD Shredder 33 41.wav
+Shredder,33,33,33,52,70,Samples/VD Shredder 33 62.wav
+Shredder,33,33,33,71,85,Samples/VD Shredder 33 78.wav
+Shredder,33,33,33,86,99,Samples/VD Shredder 33 92.wav
+Shredder,33,33,33,100,115,Samples/VD Shredder 33 107.wav
+Shredder,33,33,33,116,127,Samples/VD Shredder 33 123.wav
+Shredder,34,34,34,1,51,Samples/VD Shredder 34 41.wav
+Shredder,34,34,34,52,70,Samples/VD Shredder 34 62.wav
+Shredder,34,34,34,71,85,Samples/VD Shredder 34 78.wav
+Shredder,34,34,34,86,99,Samples/VD Shredder 34 92.wav
+Shredder,34,34,34,100,115,Samples/VD Shredder 34 107.wav
+Shredder,34,34,34,116,127,Samples/VD Shredder 34 123.wav
+Shredder,35,35,35,1,51,Samples/VD Shredder 35 41.wav
+Shredder,35,35,35,52,70,Samples/VD Shredder 35 62.wav
+Shredder,35,35,35,71,85,Samples/VD Shredder 35 78.wav
+Shredder,35,35,35,86,99,Samples/VD Shredder 35 92.wav
+Shredder,35,35,35,100,115,Samples/VD Shredder 35 107.wav
+Shredder,35,35,35,116,127,Samples/VD Shredder 35 123.wav
+Shredder,36,36,36,1,51,Samples/VD Shredder 36 41.wav
+Shredder,36,36,36,52,70,Samples/VD Shredder 36 62.wav
+Shredder,36,36,36,71,85,Samples/VD Shredder 36 78.wav
+Shredder,36,36,36,86,99,Samples/VD Shredder 36 92.wav
+Shredder,36,36,36,100,115,Samples/VD Shredder 36 107.wav
+Shredder,36,36,36,116,127,Samples/VD Shredder 36 123.wav
+Rotor Stack,24,24,24,1,66,Samples/VD Rotor Stack 24 56.wav
+Rotor Stack,24,24,24,67,88,Samples/VD Rotor Stack 24 77.wav
+Rotor Stack,24,24,24,89,111,Samples/VD Rotor Stack 24 99.wav
+Rotor Stack,24,24,24,112,127,Samples/VD Rotor Stack 24 123.wav
+Rotor Stack,25,25,25,1,66,Samples/VD Rotor Stack 25 56.wav
+Rotor Stack,25,25,25,67,88,Samples/VD Rotor Stack 25 77.wav
+Rotor Stack,25,25,25,89,111,Samples/VD Rotor Stack 25 99.wav
+Rotor Stack,25,25,25,112,127,Samples/VD Rotor Stack 25 123.wav
+Rotor Stack,26,26,26,1,66,Samples/VD Rotor Stack 26 56.wav
+Rotor Stack,26,26,26,67,88,Samples/VD Rotor Stack 26 77.wav
+Rotor Stack,26,26,26,89,111,Samples/VD Rotor Stack 26 99.wav
+Rotor Stack,26,26,26,112,127,Samples/VD Rotor Stack 26 123.wav
+Rotor Stack,27,27,27,1,66,Samples/VD Rotor Stack 27 56.wav
+Rotor Stack,27,27,27,67,88,Samples/VD Rotor Stack 27 77.wav
+Rotor Stack,27,27,27,89,111,Samples/VD Rotor Stack 27 99.wav
+Rotor Stack,27,27,27,112,127,Samples/VD Rotor Stack 27 123.wav
+Rotor Stack,28,28,28,1,66,Samples/VD Rotor Stack 28 56.wav
+Rotor Stack,28,28,28,67,88,Samples/VD Rotor Stack 28 77.wav
+Rotor Stack,28,28,28,89,111,Samples/VD Rotor Stack 28 99.wav
+Rotor Stack,28,28,28,112,127,Samples/VD Rotor Stack 28 123.wav
+Rotor Stack,29,29,29,1,66,Samples/VD Rotor Stack 29 56.wav
+Rotor Stack,29,29,29,67,88,Samples/VD Rotor Stack 29 77.wav
+Rotor Stack,29,29,29,89,111,Samples/VD Rotor Stack 29 99.wav
+Rotor Stack,29,29,29,112,127,Samples/VD Rotor Stack 29 123.wav
+Rotor Stack,30,30,30,1,66,Samples/VD Rotor Stack 30 56.wav
+Rotor Stack,30,30,30,67,88,Samples/VD Rotor Stack 30 77.wav
+Rotor Stack,30,30,30,89,111,Samples/VD Rotor Stack 30 99.wav
+Rotor Stack,30,30,30,112,127,Samples/VD Rotor Stack 30 123.wav
+Rotor Stack,31,31,31,1,66,Samples/VD Rotor Stack 31 56.wav
+Rotor Stack,31,31,31,67,88,Samples/VD Rotor Stack 31 77.wav
+Rotor Stack,31,31,31,89,111,Samples/VD Rotor Stack 31 99.wav
+Rotor Stack,31,31,31,112,127,Samples/VD Rotor Stack 31 123.wav
+Rotor Stack,32,32,32,1,66,Samples/VD Rotor Stack 32 56.wav
+Rotor Stack,32,32,32,67,88,Samples/VD Rotor Stack 32 77.wav
+Rotor Stack,32,32,32,89,111,Samples/VD Rotor Stack 32 99.wav
+Rotor Stack,32,32,32,112,127,Samples/VD Rotor Stack 32 123.wav
+Rotor Stack,33,33,33,1,66,Samples/VD Rotor Stack 33 56.wav
+Rotor Stack,33,33,33,67,88,Samples/VD Rotor Stack 33 77.wav
+Rotor Stack,33,33,33,89,111,Samples/VD Rotor Stack 33 99.wav
+Rotor Stack,33,33,33,112,127,Samples/VD Rotor Stack 33 123.wav
+Rotor Stack,34,34,34,1,66,Samples/VD Rotor Stack 34 56.wav
+Rotor Stack,34,34,34,67,88,Samples/VD Rotor Stack 34 77.wav
+Rotor Stack,34,34,34,89,111,Samples/VD Rotor Stack 34 99.wav
+Rotor Stack,34,34,34,112,127,Samples/VD Rotor Stack 34 123.wav
+Rotor Stack,35,35,35,1,66,Samples/VD Rotor Stack 35 56.wav
+Rotor Stack,35,35,35,67,88,Samples/VD Rotor Stack 35 77.wav
+Rotor Stack,35,35,35,89,111,Samples/VD Rotor Stack 35 99.wav
+Rotor Stack,35,35,35,112,127,Samples/VD Rotor Stack 35 123.wav
+Rotor Stack,36,36,36,1,66,Samples/VD Rotor Stack 36 56.wav
+Rotor Stack,36,36,36,67,88,Samples/VD Rotor Stack 36 77.wav
+Rotor Stack,36,36,36,89,111,Samples/VD Rotor Stack 36 99.wav
+Rotor Stack,36,36,36,112,127,Samples/VD Rotor Stack 36 123.wav
+Pressure Gate,36,36,36,1,48,Samples/VD Pressure Gate 36 40.wav
+Pressure Gate,36,36,36,49,64,Samples/VD Pressure Gate 36 56.wav
+Pressure Gate,36,36,36,65,79,Samples/VD Pressure Gate 36 72.wav
+Pressure Gate,36,36,36,80,92,Samples/VD Pressure Gate 36 87.wav
+Pressure Gate,36,36,36,93,102,Samples/VD Pressure Gate 36 97.wav
+Pressure Gate,36,36,36,103,111,Samples/VD Pressure Gate 36 107.wav
+Pressure Gate,36,36,36,112,120,Samples/VD Pressure Gate 36 116.wav
+Pressure Gate,36,36,36,121,127,Samples/VD Pressure Gate 36 125.wav
+Pressure Gate,37,37,37,1,48,Samples/VD Pressure Gate 37 40.wav
+Pressure Gate,37,37,37,49,64,Samples/VD Pressure Gate 37 56.wav
+Pressure Gate,37,37,37,65,79,Samples/VD Pressure Gate 37 72.wav
+Pressure Gate,37,37,37,80,92,Samples/VD Pressure Gate 37 87.wav
+Pressure Gate,37,37,37,93,102,Samples/VD Pressure Gate 37 97.wav
+Pressure Gate,37,37,37,103,111,Samples/VD Pressure Gate 37 107.wav
+Pressure Gate,37,37,37,112,120,Samples/VD Pressure Gate 37 116.wav
+Pressure Gate,37,37,37,121,127,Samples/VD Pressure Gate 37 125.wav
+Pressure Gate,38,38,38,1,48,Samples/VD Pressure Gate 38 40.wav
+Pressure Gate,38,38,38,49,64,Samples/VD Pressure Gate 38 56.wav
+Pressure Gate,38,38,38,65,79,Samples/VD Pressure Gate 38 72.wav
+Pressure Gate,38,38,38,80,92,Samples/VD Pressure Gate 38 87.wav
+Pressure Gate,38,38,38,93,102,Samples/VD Pressure Gate 38 97.wav
+Pressure Gate,38,38,38,103,111,Samples/VD Pressure Gate 38 107.wav
+Pressure Gate,38,38,38,112,120,Samples/VD Pressure Gate 38 116.wav
+Pressure Gate,38,38,38,121,127,Samples/VD Pressure Gate 38 125.wav
+Pressure Gate,39,39,39,1,48,Samples/VD Pressure Gate 39 40.wav
+Pressure Gate,39,39,39,49,64,Samples/VD Pressure Gate 39 56.wav
+Pressure Gate,39,39,39,65,79,Samples/VD Pressure Gate 39 72.wav
+Pressure Gate,39,39,39,80,92,Samples/VD Pressure Gate 39 87.wav
+Pressure Gate,39,39,39,93,102,Samples/VD Pressure Gate 39 97.wav
+Pressure Gate,39,39,39,103,111,Samples/VD Pressure Gate 39 107.wav
+Pressure Gate,39,39,39,112,120,Samples/VD Pressure Gate 39 116.wav
+Pressure Gate,39,39,39,121,127,Samples/VD Pressure Gate 39 125.wav
+Pressure Gate,40,40,40,1,48,Samples/VD Pressure Gate 40 40.wav
+Pressure Gate,40,40,40,49,64,Samples/VD Pressure Gate 40 56.wav
+Pressure Gate,40,40,40,65,79,Samples/VD Pressure Gate 40 72.wav
+Pressure Gate,40,40,40,80,92,Samples/VD Pressure Gate 40 87.wav
+Pressure Gate,40,40,40,93,102,Samples/VD Pressure Gate 40 97.wav
+Pressure Gate,40,40,40,103,111,Samples/VD Pressure Gate 40 107.wav
+Pressure Gate,40,40,40,112,120,Samples/VD Pressure Gate 40 116.wav
+Pressure Gate,40,40,40,121,127,Samples/VD Pressure Gate 40 125.wav
+Pressure Gate,41,41,41,1,48,Samples/VD Pressure Gate 41 40.wav
+Pressure Gate,41,41,41,49,64,Samples/VD Pressure Gate 41 56.wav
+Pressure Gate,41,41,41,65,79,Samples/VD Pressure Gate 41 72.wav
+Pressure Gate,41,41,41,80,92,Samples/VD Pressure Gate 41 87.wav
+Pressure Gate,41,41,41,93,102,Samples/VD Pressure Gate 41 97.wav
+Pressure Gate,41,41,41,103,111,Samples/VD Pressure Gate 41 107.wav
+Pressure Gate,41,41,41,112,120,Samples/VD Pressure Gate 41 116.wav
+Pressure Gate,41,41,41,121,127,Samples/VD Pressure Gate 41 125.wav
+Pressure Gate,42,42,42,1,48,Samples/VD Pressure Gate 42 40.wav
+Pressure Gate,42,42,42,49,64,Samples/VD Pressure Gate 42 56.wav
+Pressure Gate,42,42,42,65,79,Samples/VD Pressure Gate 42 72.wav
+Pressure Gate,42,42,42,80,92,Samples/VD Pressure Gate 42 87.wav
+Pressure Gate,42,42,42,93,102,Samples/VD Pressure Gate 42 97.wav
+Pressure Gate,42,42,42,103,111,Samples/VD Pressure Gate 42 107.wav
+Pressure Gate,42,42,42,112,120,Samples/VD Pressure Gate 42 116.wav
+Pressure Gate,42,42,42,121,127,Samples/VD Pressure Gate 42 125.wav
+Pressure Gate,43,43,43,1,48,Samples/VD Pressure Gate 43 40.wav
+Pressure Gate,43,43,43,49,64,Samples/VD Pressure Gate 43 56.wav
+Pressure Gate,43,43,43,65,79,Samples/VD Pressure Gate 43 72.wav
+Pressure Gate,43,43,43,80,92,Samples/VD Pressure Gate 43 87.wav
+Pressure Gate,43,43,43,93,102,Samples/VD Pressure Gate 43 97.wav
+Pressure Gate,43,43,43,103,111,Samples/VD Pressure Gate 43 107.wav
+Pressure Gate,43,43,43,112,120,Samples/VD Pressure Gate 43 116.wav
+Pressure Gate,43,43,43,121,127,Samples/VD Pressure Gate 43 125.wav
+Pressure Gate,44,44,44,1,48,Samples/VD Pressure Gate 44 40.wav
+Pressure Gate,44,44,44,49,64,Samples/VD Pressure Gate 44 56.wav
+Pressure Gate,44,44,44,65,79,Samples/VD Pressure Gate 44 72.wav
+Pressure Gate,44,44,44,80,92,Samples/VD Pressure Gate 44 87.wav
+Pressure Gate,44,44,44,93,102,Samples/VD Pressure Gate 44 97.wav
+Pressure Gate,44,44,44,103,111,Samples/VD Pressure Gate 44 107.wav
+Pressure Gate,44,44,44,112,120,Samples/VD Pressure Gate 44 116.wav
+Pressure Gate,44,44,44,121,127,Samples/VD Pressure Gate 44 125.wav
+Pressure Gate,45,45,45,1,48,Samples/VD Pressure Gate 45 40.wav
+Pressure Gate,45,45,45,49,64,Samples/VD Pressure Gate 45 56.wav
+Pressure Gate,45,45,45,65,79,Samples/VD Pressure Gate 45 72.wav
+Pressure Gate,45,45,45,80,92,Samples/VD Pressure Gate 45 87.wav
+Pressure Gate,45,45,45,93,102,Samples/VD Pressure Gate 45 97.wav
+Pressure Gate,45,45,45,103,111,Samples/VD Pressure Gate 45 107.wav
+Pressure Gate,45,45,45,112,120,Samples/VD Pressure Gate 45 116.wav
+Pressure Gate,45,45,45,121,127,Samples/VD Pressure Gate 45 125.wav
+Pressure Gate,46,46,46,1,48,Samples/VD Pressure Gate 46 40.wav
+Pressure Gate,46,46,46,49,64,Samples/VD Pressure Gate 46 56.wav
+Pressure Gate,46,46,46,65,79,Samples/VD Pressure Gate 46 72.wav
+Pressure Gate,46,46,46,80,92,Samples/VD Pressure Gate 46 87.wav
+Pressure Gate,46,46,46,93,102,Samples/VD Pressure Gate 46 97.wav
+Pressure Gate,46,46,46,103,111,Samples/VD Pressure Gate 46 107.wav
+Pressure Gate,46,46,46,112,120,Samples/VD Pressure Gate 46 116.wav
+Pressure Gate,46,46,46,121,127,Samples/VD Pressure Gate 46 125.wav
+Pressure Gate,47,47,47,1,48,Samples/VD Pressure Gate 47 40.wav
+Pressure Gate,47,47,47,49,64,Samples/VD Pressure Gate 47 56.wav
+Pressure Gate,47,47,47,65,79,Samples/VD Pressure Gate 47 72.wav
+Pressure Gate,47,47,47,80,92,Samples/VD Pressure Gate 47 87.wav
+Pressure Gate,47,47,47,93,102,Samples/VD Pressure Gate 47 97.wav
+Pressure Gate,47,47,47,103,111,Samples/VD Pressure Gate 47 107.wav
+Pressure Gate,47,47,47,112,120,Samples/VD Pressure Gate 47 116.wav
+Pressure Gate,47,47,47,121,127,Samples/VD Pressure Gate 47 125.wav
+Pressure Gate,48,48,48,1,48,Samples/VD Pressure Gate 48 40.wav
+Pressure Gate,48,48,48,49,64,Samples/VD Pressure Gate 48 56.wav
+Pressure Gate,48,48,48,65,79,Samples/VD Pressure Gate 48 72.wav
+Pressure Gate,48,48,48,80,92,Samples/VD Pressure Gate 48 87.wav
+Pressure Gate,48,48,48,93,102,Samples/VD Pressure Gate 48 97.wav
+Pressure Gate,48,48,48,103,111,Samples/VD Pressure Gate 48 107.wav
+Pressure Gate,48,48,48,112,120,Samples/VD Pressure Gate 48 116.wav
+Pressure Gate,48,48,48,121,127,Samples/VD Pressure Gate 48 125.wav
+Pressure Gate,49,49,49,1,48,Samples/VD Pressure Gate 49 40.wav
+Pressure Gate,49,49,49,49,64,Samples/VD Pressure Gate 49 56.wav
+Pressure Gate,49,49,49,65,79,Samples/VD Pressure Gate 49 72.wav
+Pressure Gate,49,49,49,80,92,Samples/VD Pressure Gate 49 87.wav
+Pressure Gate,49,49,49,93,102,Samples/VD Pressure Gate 49 97.wav
+Pressure Gate,49,49,49,103,111,Samples/VD Pressure Gate 49 107.wav
+Pressure Gate,49,49,49,112,120,Samples/VD Pressure Gate 49 116.wav
+Pressure Gate,49,49,49,121,127,Samples/VD Pressure Gate 49 125.wav
+Pressure Gate,50,50,50,1,48,Samples/VD Pressure Gate 50 40.wav
+Pressure Gate,50,50,50,49,64,Samples/VD Pressure Gate 50 56.wav
+Pressure Gate,50,50,50,65,79,Samples/VD Pressure Gate 50 72.wav
+Pressure Gate,50,50,50,80,92,Samples/VD Pressure Gate 50 87.wav
+Pressure Gate,50,50,50,93,102,Samples/VD Pressure Gate 50 97.wav
+Pressure Gate,50,50,50,103,111,Samples/VD Pressure Gate 50 107.wav
+Pressure Gate,50,50,50,112,120,Samples/VD Pressure Gate 50 116.wav
+Pressure Gate,50,50,50,121,127,Samples/VD Pressure Gate 50 125.wav
+Pressure Gate,51,51,51,1,48,Samples/VD Pressure Gate 51 40.wav
+Pressure Gate,51,51,51,49,64,Samples/VD Pressure Gate 51 56.wav
+Pressure Gate,51,51,51,65,79,Samples/VD Pressure Gate 51 72.wav
+Pressure Gate,51,51,51,80,92,Samples/VD Pressure Gate 51 87.wav
+Pressure Gate,51,51,51,93,102,Samples/VD Pressure Gate 51 97.wav
+Pressure Gate,51,51,51,103,111,Samples/VD Pressure Gate 51 107.wav
+Pressure Gate,51,51,51,112,120,Samples/VD Pressure Gate 51 116.wav
+Pressure Gate,51,51,51,121,127,Samples/VD Pressure Gate 51 125.wav
+Pressure Gate,52,52,52,1,48,Samples/VD Pressure Gate 52 40.wav
+Pressure Gate,52,52,52,49,64,Samples/VD Pressure Gate 52 56.wav
+Pressure Gate,52,52,52,65,79,Samples/VD Pressure Gate 52 72.wav
+Pressure Gate,52,52,52,80,92,Samples/VD Pressure Gate 52 87.wav
+Pressure Gate,52,52,52,93,102,Samples/VD Pressure Gate 52 97.wav
+Pressure Gate,52,52,52,103,111,Samples/VD Pressure Gate 52 107.wav
+Pressure Gate,52,52,52,112,120,Samples/VD Pressure Gate 52 116.wav
+Pressure Gate,52,52,52,121,127,Samples/VD Pressure Gate 52 125.wav
+Pressure Gate,53,53,53,1,48,Samples/VD Pressure Gate 53 40.wav
+Pressure Gate,53,53,53,49,64,Samples/VD Pressure Gate 53 56.wav
+Pressure Gate,53,53,53,65,79,Samples/VD Pressure Gate 53 72.wav
+Pressure Gate,53,53,53,80,92,Samples/VD Pressure Gate 53 87.wav
+Pressure Gate,53,53,53,93,102,Samples/VD Pressure Gate 53 97.wav
+Pressure Gate,53,53,53,103,111,Samples/VD Pressure Gate 53 107.wav
+Pressure Gate,53,53,53,112,120,Samples/VD Pressure Gate 53 116.wav
+Pressure Gate,53,53,53,121,127,Samples/VD Pressure Gate 53 125.wav
+Pressure Gate,54,54,54,1,48,Samples/VD Pressure Gate 54 40.wav
+Pressure Gate,54,54,54,49,64,Samples/VD Pressure Gate 54 56.wav
+Pressure Gate,54,54,54,65,79,Samples/VD Pressure Gate 54 72.wav
+Pressure Gate,54,54,54,80,92,Samples/VD Pressure Gate 54 87.wav
+Pressure Gate,54,54,54,93,102,Samples/VD Pressure Gate 54 97.wav
+Pressure Gate,54,54,54,103,111,Samples/VD Pressure Gate 54 107.wav
+Pressure Gate,54,54,54,112,120,Samples/VD Pressure Gate 54 116.wav
+Pressure Gate,54,54,54,121,127,Samples/VD Pressure Gate 54 125.wav
+Pressure Gate,55,55,55,1,48,Samples/VD Pressure Gate 55 40.wav
+Pressure Gate,55,55,55,49,64,Samples/VD Pressure Gate 55 56.wav
+Pressure Gate,55,55,55,65,79,Samples/VD Pressure Gate 55 72.wav
+Pressure Gate,55,55,55,80,92,Samples/VD Pressure Gate 55 87.wav
+Pressure Gate,55,55,55,93,102,Samples/VD Pressure Gate 55 97.wav
+Pressure Gate,55,55,55,103,111,Samples/VD Pressure Gate 55 107.wav
+Pressure Gate,55,55,55,112,120,Samples/VD Pressure Gate 55 116.wav
+Pressure Gate,55,55,55,121,127,Samples/VD Pressure Gate 55 125.wav
+Carbide,23,23,23,1,69,Samples/VD Carbide 23 55.wav
+Carbide,23,23,23,70,94,Samples/VD Carbide 23 84.wav
+Carbide,23,23,23,95,112,Samples/VD Carbide 23 104.wav
+Carbide,23,23,23,113,127,Samples/VD Carbide 23 120.wav
+Carbide,24,24,24,1,69,Samples/VD Carbide 24 55.wav
+Carbide,24,24,24,70,94,Samples/VD Carbide 24 84.wav
+Carbide,24,24,24,95,112,Samples/VD Carbide 24 104.wav
+Carbide,24,24,24,113,127,Samples/VD Carbide 24 120.wav
+Carbide,25,25,25,1,69,Samples/VD Carbide 25 55.wav
+Carbide,25,25,25,70,94,Samples/VD Carbide 25 84.wav
+Carbide,25,25,25,95,112,Samples/VD Carbide 25 104.wav
+Carbide,25,25,25,113,127,Samples/VD Carbide 25 120.wav
+Carbide,26,26,26,1,69,Samples/VD Carbide 26 55.wav
+Carbide,26,26,26,70,94,Samples/VD Carbide 26 84.wav
+Carbide,26,26,26,95,112,Samples/VD Carbide 26 104.wav
+Carbide,26,26,26,113,127,Samples/VD Carbide 26 120.wav
+Carbide,27,27,27,1,69,Samples/VD Carbide 27 55.wav
+Carbide,27,27,27,70,94,Samples/VD Carbide 27 84.wav
+Carbide,27,27,27,95,112,Samples/VD Carbide 27 104.wav
+Carbide,27,27,27,113,127,Samples/VD Carbide 27 120.wav
+Carbide,28,28,28,1,69,Samples/VD Carbide 28 55.wav
+Carbide,28,28,28,70,94,Samples/VD Carbide 28 84.wav
+Carbide,28,28,28,95,112,Samples/VD Carbide 28 104.wav
+Carbide,28,28,28,113,127,Samples/VD Carbide 28 120.wav
+Carbide,29,29,29,1,69,Samples/VD Carbide 29 55.wav
+Carbide,29,29,29,70,94,Samples/VD Carbide 29 84.wav
+Carbide,29,29,29,95,112,Samples/VD Carbide 29 104.wav
+Carbide,29,29,29,113,127,Samples/VD Carbide 29 120.wav
+Carbide,30,30,30,1,69,Samples/VD Carbide 30 55.wav
+Carbide,30,30,30,70,94,Samples/VD Carbide 30 84.wav
+Carbide,30,30,30,95,112,Samples/VD Carbide 30 104.wav
+Carbide,30,30,30,113,127,Samples/VD Carbide 30 120.wav
+Carbide,31,31,31,1,69,Samples/VD Carbide 31 55.wav
+Carbide,31,31,31,70,94,Samples/VD Carbide 31 84.wav
+Carbide,31,31,31,95,112,Samples/VD Carbide 31 104.wav
+Carbide,31,31,31,113,127,Samples/VD Carbide 31 120.wav
+Carbide,32,32,32,1,69,Samples/VD Carbide 32 55.wav
+Carbide,32,32,32,70,94,Samples/VD Carbide 32 84.wav
+Carbide,32,32,32,95,112,Samples/VD Carbide 32 104.wav
+Carbide,32,32,32,113,127,Samples/VD Carbide 32 120.wav
+Carbide,33,33,33,1,69,Samples/VD Carbide 33 55.wav
+Carbide,33,33,33,70,94,Samples/VD Carbide 33 84.wav
+Carbide,33,33,33,95,112,Samples/VD Carbide 33 104.wav
+Carbide,33,33,33,113,127,Samples/VD Carbide 33 120.wav
+Carbide,34,34,34,1,69,Samples/VD Carbide 34 55.wav
+Carbide,34,34,34,70,94,Samples/VD Carbide 34 84.wav
+Carbide,34,34,34,95,112,Samples/VD Carbide 34 104.wav
+Carbide,34,34,34,113,127,Samples/VD Carbide 34 120.wav
+Carbide,35,35,35,1,69,Samples/VD Carbide 35 55.wav
+Carbide,35,35,35,70,94,Samples/VD Carbide 35 84.wav
+Carbide,35,35,35,95,112,Samples/VD Carbide 35 104.wav
+Carbide,35,35,35,113,127,Samples/VD Carbide 35 120.wav
+Carbide,36,36,36,1,69,Samples/VD Carbide 36 55.wav
+Carbide,36,36,36,70,94,Samples/VD Carbide 36 84.wav
+Carbide,36,36,36,95,112,Samples/VD Carbide 36 104.wav
+Carbide,36,36,36,113,127,Samples/VD Carbide 36 120.wav
+Carbide,37,37,37,1,69,Samples/VD Carbide 37 55.wav
+Carbide,37,37,37,70,94,Samples/VD Carbide 37 84.wav
+Carbide,37,37,37,95,112,Samples/VD Carbide 37 104.wav
+Carbide,37,37,37,113,127,Samples/VD Carbide 37 120.wav
+Carbide,38,38,38,1,69,Samples/VD Carbide 38 55.wav
+Carbide,38,38,38,70,94,Samples/VD Carbide 38 84.wav
+Carbide,38,38,38,95,112,Samples/VD Carbide 38 104.wav
+Carbide,38,38,38,113,127,Samples/VD Carbide 38 120.wav
+Carbide,39,39,39,1,69,Samples/VD Carbide 39 55.wav
+Carbide,39,39,39,70,94,Samples/VD Carbide 39 84.wav
+Carbide,39,39,39,95,112,Samples/VD Carbide 39 104.wav
+Carbide,39,39,39,113,127,Samples/VD Carbide 39 120.wav
+Carbide,40,40,40,1,69,Samples/VD Carbide 40 55.wav
+Carbide,40,40,40,70,94,Samples/VD Carbide 40 84.wav
+Carbide,40,40,40,95,112,Samples/VD Carbide 40 104.wav
+Carbide,40,40,40,113,127,Samples/VD Carbide 40 120.wav
+Funeral Brass,28,28,28,1,38,Samples/VD Funeral Brass 28 36.wav
+Funeral Brass,28,28,28,39,52,Samples/VD Pulse Funeral Brass 28 36.wav
+Funeral Brass,28,28,28,53,67,Samples/VD Funeral Brass 28 65.wav
+Funeral Brass,28,28,28,68,76,Samples/VD Pulse Funeral Brass 28 65.wav
+Funeral Brass,28,28,28,77,86,Samples/VD Funeral Brass 28 84.wav
+Funeral Brass,28,28,28,87,96,Samples/VD Pulse Funeral Brass 28 84.wav
+Funeral Brass,28,28,28,97,106,Samples/VD Funeral Brass 28 104.wav
+Funeral Brass,28,28,28,107,115,Samples/VD Pulse Funeral Brass 28 104.wav
+Funeral Brass,28,28,28,116,125,Samples/VD Funeral Brass 28 123.wav
+Funeral Brass,28,28,28,126,127,Samples/VD Pulse Funeral Brass 28 123.wav
+Funeral Brass,29,29,29,1,38,Samples/VD Funeral Brass 29 36.wav
+Funeral Brass,29,29,29,39,52,Samples/VD Pulse Funeral Brass 29 36.wav
+Funeral Brass,29,29,29,53,67,Samples/VD Funeral Brass 29 65.wav
+Funeral Brass,29,29,29,68,76,Samples/VD Pulse Funeral Brass 29 65.wav
+Funeral Brass,29,29,29,77,86,Samples/VD Funeral Brass 29 84.wav
+Funeral Brass,29,29,29,87,96,Samples/VD Pulse Funeral Brass 29 84.wav
+Funeral Brass,29,29,29,97,106,Samples/VD Funeral Brass 29 104.wav
+Funeral Brass,29,29,29,107,115,Samples/VD Pulse Funeral Brass 29 104.wav
+Funeral Brass,29,29,29,116,125,Samples/VD Funeral Brass 29 123.wav
+Funeral Brass,29,29,29,126,127,Samples/VD Pulse Funeral Brass 29 123.wav
+Funeral Brass,30,30,30,1,38,Samples/VD Funeral Brass 30 36.wav
+Funeral Brass,30,30,30,39,52,Samples/VD Pulse Funeral Brass 30 36.wav
+Funeral Brass,30,30,30,53,67,Samples/VD Funeral Brass 30 65.wav
+Funeral Brass,30,30,30,68,76,Samples/VD Pulse Funeral Brass 30 65.wav
+Funeral Brass,30,30,30,77,86,Samples/VD Funeral Brass 30 84.wav
+Funeral Brass,30,30,30,87,96,Samples/VD Pulse Funeral Brass 30 84.wav
+Funeral Brass,30,30,30,97,106,Samples/VD Funeral Brass 30 104.wav
+Funeral Brass,30,30,30,107,115,Samples/VD Pulse Funeral Brass 30 104.wav
+Funeral Brass,30,30,30,116,125,Samples/VD Funeral Brass 30 123.wav
+Funeral Brass,30,30,30,126,127,Samples/VD Pulse Funeral Brass 30 123.wav
+Funeral Brass,31,31,31,1,38,Samples/VD Funeral Brass 31 36.wav
+Funeral Brass,31,31,31,39,52,Samples/VD Pulse Funeral Brass 31 36.wav
+Funeral Brass,31,31,31,53,67,Samples/VD Funeral Brass 31 65.wav
+Funeral Brass,31,31,31,68,76,Samples/VD Pulse Funeral Brass 31 65.wav
+Funeral Brass,31,31,31,77,86,Samples/VD Funeral Brass 31 84.wav
+Funeral Brass,31,31,31,87,96,Samples/VD Pulse Funeral Brass 31 84.wav
+Funeral Brass,31,31,31,97,106,Samples/VD Funeral Brass 31 104.wav
+Funeral Brass,31,31,31,107,115,Samples/VD Pulse Funeral Brass 31 104.wav
+Funeral Brass,31,31,31,116,125,Samples/VD Funeral Brass 31 123.wav
+Funeral Brass,31,31,31,126,127,Samples/VD Pulse Funeral Brass 31 123.wav
+Funeral Brass,32,32,32,1,38,Samples/VD Funeral Brass 32 36.wav
+Funeral Brass,32,32,32,39,52,Samples/VD Pulse Funeral Brass 32 36.wav
+Funeral Brass,32,32,32,53,67,Samples/VD Funeral Brass 32 65.wav
+Funeral Brass,32,32,32,68,76,Samples/VD Pulse Funeral Brass 32 65.wav
+Funeral Brass,32,32,32,77,86,Samples/VD Funeral Brass 32 84.wav
+Funeral Brass,32,32,32,87,96,Samples/VD Pulse Funeral Brass 32 84.wav
+Funeral Brass,32,32,32,97,106,Samples/VD Funeral Brass 32 104.wav
+Funeral Brass,32,32,32,107,115,Samples/VD Pulse Funeral Brass 32 104.wav
+Funeral Brass,32,32,32,116,125,Samples/VD Funeral Brass 32 123.wav
+Funeral Brass,32,32,32,126,127,Samples/VD Pulse Funeral Brass 32 123.wav
+Funeral Brass,33,33,33,1,38,Samples/VD Funeral Brass 33 36.wav
+Funeral Brass,33,33,33,39,52,Samples/VD Pulse Funeral Brass 33 36.wav
+Funeral Brass,33,33,33,53,67,Samples/VD Funeral Brass 33 65.wav
+Funeral Brass,33,33,33,68,76,Samples/VD Pulse Funeral Brass 33 65.wav
+Funeral Brass,33,33,33,77,86,Samples/VD Funeral Brass 33 84.wav
+Funeral Brass,33,33,33,87,96,Samples/VD Pulse Funeral Brass 33 84.wav
+Funeral Brass,33,33,33,97,106,Samples/VD Funeral Brass 33 104.wav
+Funeral Brass,33,33,33,107,115,Samples/VD Pulse Funeral Brass 33 104.wav
+Funeral Brass,33,33,33,116,125,Samples/VD Funeral Brass 33 123.wav
+Funeral Brass,33,33,33,126,127,Samples/VD Pulse Funeral Brass 33 123.wav
+Funeral Brass,34,34,34,1,38,Samples/VD Funeral Brass 34 36.wav
+Funeral Brass,34,34,34,39,52,Samples/VD Pulse Funeral Brass 34 36.wav
+Funeral Brass,34,34,34,53,67,Samples/VD Funeral Brass 34 65.wav
+Funeral Brass,34,34,34,68,76,Samples/VD Pulse Funeral Brass 34 65.wav
+Funeral Brass,34,34,34,77,86,Samples/VD Funeral Brass 34 84.wav
+Funeral Brass,34,34,34,87,96,Samples/VD Pulse Funeral Brass 34 84.wav
+Funeral Brass,34,34,34,97,106,Samples/VD Funeral Brass 34 104.wav
+Funeral Brass,34,34,34,107,115,Samples/VD Pulse Funeral Brass 34 104.wav
+Funeral Brass,34,34,34,116,125,Samples/VD Funeral Brass 34 123.wav
+Funeral Brass,34,34,34,126,127,Samples/VD Pulse Funeral Brass 34 123.wav
+Funeral Brass,35,35,35,1,38,Samples/VD Funeral Brass 35 36.wav
+Funeral Brass,35,35,35,39,52,Samples/VD Pulse Funeral Brass 35 36.wav
+Funeral Brass,35,35,35,53,67,Samples/VD Funeral Brass 35 65.wav
+Funeral Brass,35,35,35,68,76,Samples/VD Pulse Funeral Brass 35 65.wav
+Funeral Brass,35,35,35,77,86,Samples/VD Funeral Brass 35 84.wav
+Funeral Brass,35,35,35,87,96,Samples/VD Pulse Funeral Brass 35 84.wav
+Funeral Brass,35,35,35,97,106,Samples/VD Funeral Brass 35 104.wav
+Funeral Brass,35,35,35,107,115,Samples/VD Pulse Funeral Brass 35 104.wav
+Funeral Brass,35,35,35,116,125,Samples/VD Funeral Brass 35 123.wav
+Funeral Brass,35,35,35,126,127,Samples/VD Pulse Funeral Brass 35 123.wav
+Funeral Brass,36,36,36,1,38,Samples/VD Funeral Brass 36 36.wav
+Funeral Brass,36,36,36,39,52,Samples/VD Pulse Funeral Brass 36 36.wav
+Funeral Brass,36,36,36,53,67,Samples/VD Funeral Brass 36 65.wav
+Funeral Brass,36,36,36,68,76,Samples/VD Pulse Funeral Brass 36 65.wav
+Funeral Brass,36,36,36,77,86,Samples/VD Funeral Brass 36 84.wav
+Funeral Brass,36,36,36,87,96,Samples/VD Pulse Funeral Brass 36 84.wav
+Funeral Brass,36,36,36,97,106,Samples/VD Funeral Brass 36 104.wav
+Funeral Brass,36,36,36,107,115,Samples/VD Pulse Funeral Brass 36 104.wav
+Funeral Brass,36,36,36,116,125,Samples/VD Funeral Brass 36 123.wav
+Funeral Brass,36,36,36,126,127,Samples/VD Pulse Funeral Brass 36 123.wav
+Funeral Brass,37,37,37,1,38,Samples/VD Funeral Brass 37 36.wav
+Funeral Brass,37,37,37,39,52,Samples/VD Pulse Funeral Brass 37 36.wav
+Funeral Brass,37,37,37,53,67,Samples/VD Funeral Brass 37 65.wav
+Funeral Brass,37,37,37,68,76,Samples/VD Pulse Funeral Brass 37 65.wav
+Funeral Brass,37,37,37,77,86,Samples/VD Funeral Brass 37 84.wav
+Funeral Brass,37,37,37,87,96,Samples/VD Pulse Funeral Brass 37 84.wav
+Funeral Brass,37,37,37,97,106,Samples/VD Funeral Brass 37 104.wav
+Funeral Brass,37,37,37,107,115,Samples/VD Pulse Funeral Brass 37 104.wav
+Funeral Brass,37,37,37,116,125,Samples/VD Funeral Brass 37 123.wav
+Funeral Brass,37,37,37,126,127,Samples/VD Pulse Funeral Brass 37 123.wav
+Funeral Brass,38,38,38,1,38,Samples/VD Funeral Brass 38 36.wav
+Funeral Brass,38,38,38,39,52,Samples/VD Pulse Funeral Brass 38 36.wav
+Funeral Brass,38,38,38,53,67,Samples/VD Funeral Brass 38 65.wav
+Funeral Brass,38,38,38,68,76,Samples/VD Pulse Funeral Brass 38 65.wav
+Funeral Brass,38,38,38,77,86,Samples/VD Funeral Brass 38 84.wav
+Funeral Brass,38,38,38,87,96,Samples/VD Pulse Funeral Brass 38 84.wav
+Funeral Brass,38,38,38,97,106,Samples/VD Funeral Brass 38 104.wav
+Funeral Brass,38,38,38,107,115,Samples/VD Pulse Funeral Brass 38 104.wav
+Funeral Brass,38,38,38,116,125,Samples/VD Funeral Brass 38 123.wav
+Funeral Brass,38,38,38,126,127,Samples/VD Pulse Funeral Brass 38 123.wav
+Funeral Brass,39,39,39,1,38,Samples/VD Funeral Brass 39 36.wav
+Funeral Brass,39,39,39,39,52,Samples/VD Pulse Funeral Brass 39 36.wav
+Funeral Brass,39,39,39,53,67,Samples/VD Funeral Brass 39 65.wav
+Funeral Brass,39,39,39,68,76,Samples/VD Pulse Funeral Brass 39 65.wav
+Funeral Brass,39,39,39,77,86,Samples/VD Funeral Brass 39 84.wav
+Funeral Brass,39,39,39,87,96,Samples/VD Pulse Funeral Brass 39 84.wav
+Funeral Brass,39,39,39,97,106,Samples/VD Funeral Brass 39 104.wav
+Funeral Brass,39,39,39,107,115,Samples/VD Pulse Funeral Brass 39 104.wav
+Funeral Brass,39,39,39,116,125,Samples/VD Funeral Brass 39 123.wav
+Funeral Brass,39,39,39,126,127,Samples/VD Pulse Funeral Brass 39 123.wav
+Funeral Brass,40,40,40,1,38,Samples/VD Funeral Brass 40 36.wav
+Funeral Brass,40,40,40,39,52,Samples/VD Pulse Funeral Brass 40 36.wav
+Funeral Brass,40,40,40,53,67,Samples/VD Funeral Brass 40 65.wav
+Funeral Brass,40,40,40,68,76,Samples/VD Pulse Funeral Brass 40 65.wav
+Funeral Brass,40,40,40,77,86,Samples/VD Funeral Brass 40 84.wav
+Funeral Brass,40,40,40,87,96,Samples/VD Pulse Funeral Brass 40 84.wav
+Funeral Brass,40,40,40,97,106,Samples/VD Funeral Brass 40 104.wav
+Funeral Brass,40,40,40,107,115,Samples/VD Pulse Funeral Brass 40 104.wav
+Funeral Brass,40,40,40,116,125,Samples/VD Funeral Brass 40 123.wav
+Funeral Brass,40,40,40,126,127,Samples/VD Pulse Funeral Brass 40 123.wav
+Funeral Brass,41,41,41,1,38,Samples/VD Funeral Brass 41 36.wav
+Funeral Brass,41,41,41,39,52,Samples/VD Pulse Funeral Brass 41 36.wav
+Funeral Brass,41,41,41,53,67,Samples/VD Funeral Brass 41 65.wav
+Funeral Brass,41,41,41,68,76,Samples/VD Pulse Funeral Brass 41 65.wav
+Funeral Brass,41,41,41,77,86,Samples/VD Funeral Brass 41 84.wav
+Funeral Brass,41,41,41,87,96,Samples/VD Pulse Funeral Brass 41 84.wav
+Funeral Brass,41,41,41,97,106,Samples/VD Funeral Brass 41 104.wav
+Funeral Brass,41,41,41,107,115,Samples/VD Pulse Funeral Brass 41 104.wav
+Funeral Brass,41,41,41,116,125,Samples/VD Funeral Brass 41 123.wav
+Funeral Brass,41,41,41,126,127,Samples/VD Pulse Funeral Brass 41 123.wav
+Funeral Brass,42,42,42,1,38,Samples/VD Funeral Brass 42 36.wav
+Funeral Brass,42,42,42,39,52,Samples/VD Pulse Funeral Brass 42 36.wav
+Funeral Brass,42,42,42,53,67,Samples/VD Funeral Brass 42 65.wav
+Funeral Brass,42,42,42,68,76,Samples/VD Pulse Funeral Brass 42 65.wav
+Funeral Brass,42,42,42,77,86,Samples/VD Funeral Brass 42 84.wav
+Funeral Brass,42,42,42,87,96,Samples/VD Pulse Funeral Brass 42 84.wav
+Funeral Brass,42,42,42,97,106,Samples/VD Funeral Brass 42 104.wav
+Funeral Brass,42,42,42,107,115,Samples/VD Pulse Funeral Brass 42 104.wav
+Funeral Brass,42,42,42,116,125,Samples/VD Funeral Brass 42 123.wav
+Funeral Brass,42,42,42,126,127,Samples/VD Pulse Funeral Brass 42 123.wav
+Funeral Brass,43,43,43,1,38,Samples/VD Funeral Brass 43 36.wav
+Funeral Brass,43,43,43,39,52,Samples/VD Pulse Funeral Brass 43 36.wav
+Funeral Brass,43,43,43,53,67,Samples/VD Funeral Brass 43 65.wav
+Funeral Brass,43,43,43,68,76,Samples/VD Pulse Funeral Brass 43 65.wav
+Funeral Brass,43,43,43,77,86,Samples/VD Funeral Brass 43 84.wav
+Funeral Brass,43,43,43,87,96,Samples/VD Pulse Funeral Brass 43 84.wav
+Funeral Brass,43,43,43,97,106,Samples/VD Funeral Brass 43 104.wav
+Funeral Brass,43,43,43,107,115,Samples/VD Pulse Funeral Brass 43 104.wav
+Funeral Brass,43,43,43,116,125,Samples/VD Funeral Brass 43 123.wav
+Funeral Brass,43,43,43,126,127,Samples/VD Pulse Funeral Brass 43 123.wav
+Funeral Brass,44,44,44,1,38,Samples/VD Funeral Brass 44 36.wav
+Funeral Brass,44,44,44,39,52,Samples/VD Pulse Funeral Brass 44 36.wav
+Funeral Brass,44,44,44,53,67,Samples/VD Funeral Brass 44 65.wav
+Funeral Brass,44,44,44,68,76,Samples/VD Pulse Funeral Brass 44 65.wav
+Funeral Brass,44,44,44,77,86,Samples/VD Funeral Brass 44 84.wav
+Funeral Brass,44,44,44,87,96,Samples/VD Pulse Funeral Brass 44 84.wav
+Funeral Brass,44,44,44,97,106,Samples/VD Funeral Brass 44 104.wav
+Funeral Brass,44,44,44,107,115,Samples/VD Pulse Funeral Brass 44 104.wav
+Funeral Brass,44,44,44,116,125,Samples/VD Funeral Brass 44 123.wav
+Funeral Brass,44,44,44,126,127,Samples/VD Pulse Funeral Brass 44 123.wav
+Funeral Brass,45,45,45,1,38,Samples/VD Funeral Brass 45 36.wav
+Funeral Brass,45,45,45,39,52,Samples/VD Pulse Funeral Brass 45 36.wav
+Funeral Brass,45,45,45,53,67,Samples/VD Funeral Brass 45 65.wav
+Funeral Brass,45,45,45,68,76,Samples/VD Pulse Funeral Brass 45 65.wav
+Funeral Brass,45,45,45,77,86,Samples/VD Funeral Brass 45 84.wav
+Funeral Brass,45,45,45,87,96,Samples/VD Pulse Funeral Brass 45 84.wav
+Funeral Brass,45,45,45,97,106,Samples/VD Funeral Brass 45 104.wav
+Funeral Brass,45,45,45,107,115,Samples/VD Pulse Funeral Brass 45 104.wav
+Funeral Brass,45,45,45,116,125,Samples/VD Funeral Brass 45 123.wav
+Funeral Brass,45,45,45,126,127,Samples/VD Pulse Funeral Brass 45 123.wav
+Funeral Brass,46,46,46,1,38,Samples/VD Funeral Brass 46 36.wav
+Funeral Brass,46,46,46,39,52,Samples/VD Pulse Funeral Brass 46 36.wav
+Funeral Brass,46,46,46,53,67,Samples/VD Funeral Brass 46 65.wav
+Funeral Brass,46,46,46,68,76,Samples/VD Pulse Funeral Brass 46 65.wav
+Funeral Brass,46,46,46,77,86,Samples/VD Funeral Brass 46 84.wav
+Funeral Brass,46,46,46,87,96,Samples/VD Pulse Funeral Brass 46 84.wav
+Funeral Brass,46,46,46,97,106,Samples/VD Funeral Brass 46 104.wav
+Funeral Brass,46,46,46,107,115,Samples/VD Pulse Funeral Brass 46 104.wav
+Funeral Brass,46,46,46,116,125,Samples/VD Funeral Brass 46 123.wav
+Funeral Brass,46,46,46,126,127,Samples/VD Pulse Funeral Brass 46 123.wav
+Funeral Brass,47,47,47,1,38,Samples/VD Funeral Brass 47 36.wav
+Funeral Brass,47,47,47,39,52,Samples/VD Pulse Funeral Brass 47 36.wav
+Funeral Brass,47,47,47,53,67,Samples/VD Funeral Brass 47 65.wav
+Funeral Brass,47,47,47,68,76,Samples/VD Pulse Funeral Brass 47 65.wav
+Funeral Brass,47,47,47,77,86,Samples/VD Funeral Brass 47 84.wav
+Funeral Brass,47,47,47,87,96,Samples/VD Pulse Funeral Brass 47 84.wav
+Funeral Brass,47,47,47,97,106,Samples/VD Funeral Brass 47 104.wav
+Funeral Brass,47,47,47,107,115,Samples/VD Pulse Funeral Brass 47 104.wav
+Funeral Brass,47,47,47,116,125,Samples/VD Funeral Brass 47 123.wav
+Funeral Brass,47,47,47,126,127,Samples/VD Pulse Funeral Brass 47 123.wav
+Funeral Brass,48,48,48,1,38,Samples/VD Funeral Brass 48 36.wav
+Funeral Brass,48,48,48,39,52,Samples/VD Pulse Funeral Brass 48 36.wav
+Funeral Brass,48,48,48,53,67,Samples/VD Funeral Brass 48 65.wav
+Funeral Brass,48,48,48,68,76,Samples/VD Pulse Funeral Brass 48 65.wav
+Funeral Brass,48,48,48,77,86,Samples/VD Funeral Brass 48 84.wav
+Funeral Brass,48,48,48,87,96,Samples/VD Pulse Funeral Brass 48 84.wav
+Funeral Brass,48,48,48,97,106,Samples/VD Funeral Brass 48 104.wav
+Funeral Brass,48,48,48,107,115,Samples/VD Pulse Funeral Brass 48 104.wav
+Funeral Brass,48,48,48,116,125,Samples/VD Funeral Brass 48 123.wav
+Funeral Brass,48,48,48,126,127,Samples/VD Pulse Funeral Brass 48 123.wav
+Funeral Brass,49,49,49,1,38,Samples/VD Funeral Brass 49 36.wav
+Funeral Brass,49,49,49,39,52,Samples/VD Pulse Funeral Brass 49 36.wav
+Funeral Brass,49,49,49,53,67,Samples/VD Funeral Brass 49 65.wav
+Funeral Brass,49,49,49,68,76,Samples/VD Pulse Funeral Brass 49 65.wav
+Funeral Brass,49,49,49,77,86,Samples/VD Funeral Brass 49 84.wav
+Funeral Brass,49,49,49,87,96,Samples/VD Pulse Funeral Brass 49 84.wav
+Funeral Brass,49,49,49,97,106,Samples/VD Funeral Brass 49 104.wav
+Funeral Brass,49,49,49,107,115,Samples/VD Pulse Funeral Brass 49 104.wav
+Funeral Brass,49,49,49,116,125,Samples/VD Funeral Brass 49 123.wav
+Funeral Brass,49,49,49,126,127,Samples/VD Pulse Funeral Brass 49 123.wav
+Funeral Brass,50,50,50,1,38,Samples/VD Funeral Brass 50 36.wav
+Funeral Brass,50,50,50,39,52,Samples/VD Pulse Funeral Brass 50 36.wav
+Funeral Brass,50,50,50,53,67,Samples/VD Funeral Brass 50 65.wav
+Funeral Brass,50,50,50,68,76,Samples/VD Pulse Funeral Brass 50 65.wav
+Funeral Brass,50,50,50,77,86,Samples/VD Funeral Brass 50 84.wav
+Funeral Brass,50,50,50,87,96,Samples/VD Pulse Funeral Brass 50 84.wav
+Funeral Brass,50,50,50,97,106,Samples/VD Funeral Brass 50 104.wav
+Funeral Brass,50,50,50,107,115,Samples/VD Pulse Funeral Brass 50 104.wav
+Funeral Brass,50,50,50,116,125,Samples/VD Funeral Brass 50 123.wav
+Funeral Brass,50,50,50,126,127,Samples/VD Pulse Funeral Brass 50 123.wav
+Funeral Brass,51,51,51,1,38,Samples/VD Funeral Brass 51 36.wav
+Funeral Brass,51,51,51,39,52,Samples/VD Pulse Funeral Brass 51 36.wav
+Funeral Brass,51,51,51,53,67,Samples/VD Funeral Brass 51 65.wav
+Funeral Brass,51,51,51,68,76,Samples/VD Pulse Funeral Brass 51 65.wav
+Funeral Brass,51,51,51,77,86,Samples/VD Funeral Brass 51 84.wav
+Funeral Brass,51,51,51,87,96,Samples/VD Pulse Funeral Brass 51 84.wav
+Funeral Brass,51,51,51,97,106,Samples/VD Funeral Brass 51 104.wav
+Funeral Brass,51,51,51,107,115,Samples/VD Pulse Funeral Brass 51 104.wav
+Funeral Brass,51,51,51,116,125,Samples/VD Funeral Brass 51 123.wav
+Funeral Brass,51,51,51,126,127,Samples/VD Pulse Funeral Brass 51 123.wav
+Funeral Brass,52,52,52,1,38,Samples/VD Funeral Brass 52 36.wav
+Funeral Brass,52,52,52,39,52,Samples/VD Pulse Funeral Brass 52 36.wav
+Funeral Brass,52,52,52,53,67,Samples/VD Funeral Brass 52 65.wav
+Funeral Brass,52,52,52,68,76,Samples/VD Pulse Funeral Brass 52 65.wav
+Funeral Brass,52,52,52,77,86,Samples/VD Funeral Brass 52 84.wav
+Funeral Brass,52,52,52,87,96,Samples/VD Pulse Funeral Brass 52 84.wav
+Funeral Brass,52,52,52,97,106,Samples/VD Funeral Brass 52 104.wav
+Funeral Brass,52,52,52,107,115,Samples/VD Pulse Funeral Brass 52 104.wav
+Funeral Brass,52,52,52,116,125,Samples/VD Funeral Brass 52 123.wav
+Funeral Brass,52,52,52,126,127,Samples/VD Pulse Funeral Brass 52 123.wav
+Funeral Brass,53,53,53,1,38,Samples/VD Funeral Brass 53 36.wav
+Funeral Brass,53,53,53,39,52,Samples/VD Pulse Funeral Brass 53 36.wav
+Funeral Brass,53,53,53,53,67,Samples/VD Funeral Brass 53 65.wav
+Funeral Brass,53,53,53,68,76,Samples/VD Pulse Funeral Brass 53 65.wav
+Funeral Brass,53,53,53,77,86,Samples/VD Funeral Brass 53 84.wav
+Funeral Brass,53,53,53,87,96,Samples/VD Pulse Funeral Brass 53 84.wav
+Funeral Brass,53,53,53,97,106,Samples/VD Funeral Brass 53 104.wav
+Funeral Brass,53,53,53,107,115,Samples/VD Pulse Funeral Brass 53 104.wav
+Funeral Brass,53,53,53,116,125,Samples/VD Funeral Brass 53 123.wav
+Funeral Brass,53,53,53,126,127,Samples/VD Pulse Funeral Brass 53 123.wav
+Funeral Brass,54,54,54,1,38,Samples/VD Funeral Brass 54 36.wav
+Funeral Brass,54,54,54,39,52,Samples/VD Pulse Funeral Brass 54 36.wav
+Funeral Brass,54,54,54,53,67,Samples/VD Funeral Brass 54 65.wav
+Funeral Brass,54,54,54,68,76,Samples/VD Pulse Funeral Brass 54 65.wav
+Funeral Brass,54,54,54,77,86,Samples/VD Funeral Brass 54 84.wav
+Funeral Brass,54,54,54,87,96,Samples/VD Pulse Funeral Brass 54 84.wav
+Funeral Brass,54,54,54,97,106,Samples/VD Funeral Brass 54 104.wav
+Funeral Brass,54,54,54,107,115,Samples/VD Pulse Funeral Brass 54 104.wav
+Funeral Brass,54,54,54,116,125,Samples/VD Funeral Brass 54 123.wav
+Funeral Brass,54,54,54,126,127,Samples/VD Pulse Funeral Brass 54 123.wav
+Funeral Brass,55,55,55,1,38,Samples/VD Funeral Brass 55 36.wav
+Funeral Brass,55,55,55,39,52,Samples/VD Pulse Funeral Brass 55 36.wav
+Funeral Brass,55,55,55,53,67,Samples/VD Funeral Brass 55 65.wav
+Funeral Brass,55,55,55,68,76,Samples/VD Pulse Funeral Brass 55 65.wav
+Funeral Brass,55,55,55,77,86,Samples/VD Funeral Brass 55 84.wav
+Funeral Brass,55,55,55,87,96,Samples/VD Pulse Funeral Brass 55 84.wav
+Funeral Brass,55,55,55,97,106,Samples/VD Funeral Brass 55 104.wav
+Funeral Brass,55,55,55,107,115,Samples/VD Pulse Funeral Brass 55 104.wav
+Funeral Brass,55,55,55,116,125,Samples/VD Funeral Brass 55 123.wav
+Funeral Brass,55,55,55,126,127,Samples/VD Pulse Funeral Brass 55 123.wav
+Funeral Brass,56,56,56,1,38,Samples/VD Funeral Brass 56 36.wav
+Funeral Brass,56,56,56,39,52,Samples/VD Pulse Funeral Brass 56 36.wav
+Funeral Brass,56,56,56,53,67,Samples/VD Funeral Brass 56 65.wav
+Funeral Brass,56,56,56,68,76,Samples/VD Pulse Funeral Brass 56 65.wav
+Funeral Brass,56,56,56,77,86,Samples/VD Funeral Brass 56 84.wav
+Funeral Brass,56,56,56,87,96,Samples/VD Pulse Funeral Brass 56 84.wav
+Funeral Brass,56,56,56,97,106,Samples/VD Funeral Brass 56 104.wav
+Funeral Brass,56,56,56,107,115,Samples/VD Pulse Funeral Brass 56 104.wav
+Funeral Brass,56,56,56,116,125,Samples/VD Funeral Brass 56 123.wav
+Funeral Brass,56,56,56,126,127,Samples/VD Pulse Funeral Brass 56 123.wav
+Funeral Brass,57,57,57,1,38,Samples/VD Funeral Brass 57 36.wav
+Funeral Brass,57,57,57,39,52,Samples/VD Pulse Funeral Brass 57 36.wav
+Funeral Brass,57,57,57,53,67,Samples/VD Funeral Brass 57 65.wav
+Funeral Brass,57,57,57,68,76,Samples/VD Pulse Funeral Brass 57 65.wav
+Funeral Brass,57,57,57,77,86,Samples/VD Funeral Brass 57 84.wav
+Funeral Brass,57,57,57,87,96,Samples/VD Pulse Funeral Brass 57 84.wav
+Funeral Brass,57,57,57,97,106,Samples/VD Funeral Brass 57 104.wav
+Funeral Brass,57,57,57,107,115,Samples/VD Pulse Funeral Brass 57 104.wav
+Funeral Brass,57,57,57,116,125,Samples/VD Funeral Brass 57 123.wav
+Funeral Brass,57,57,57,126,127,Samples/VD Pulse Funeral Brass 57 123.wav
+Funeral Brass,58,58,58,1,38,Samples/VD Funeral Brass 58 36.wav
+Funeral Brass,58,58,58,39,52,Samples/VD Pulse Funeral Brass 58 36.wav
+Funeral Brass,58,58,58,53,67,Samples/VD Funeral Brass 58 65.wav
+Funeral Brass,58,58,58,68,76,Samples/VD Pulse Funeral Brass 58 65.wav
+Funeral Brass,58,58,58,77,86,Samples/VD Funeral Brass 58 84.wav
+Funeral Brass,58,58,58,87,96,Samples/VD Pulse Funeral Brass 58 84.wav
+Funeral Brass,58,58,58,97,106,Samples/VD Funeral Brass 58 104.wav
+Funeral Brass,58,58,58,107,115,Samples/VD Pulse Funeral Brass 58 104.wav
+Funeral Brass,58,58,58,116,125,Samples/VD Funeral Brass 58 123.wav
+Funeral Brass,58,58,58,126,127,Samples/VD Pulse Funeral Brass 58 123.wav
+Funeral Brass,59,59,59,1,38,Samples/VD Funeral Brass 59 36.wav
+Funeral Brass,59,59,59,39,52,Samples/VD Pulse Funeral Brass 59 36.wav
+Funeral Brass,59,59,59,53,67,Samples/VD Funeral Brass 59 65.wav
+Funeral Brass,59,59,59,68,76,Samples/VD Pulse Funeral Brass 59 65.wav
+Funeral Brass,59,59,59,77,86,Samples/VD Funeral Brass 59 84.wav
+Funeral Brass,59,59,59,87,96,Samples/VD Pulse Funeral Brass 59 84.wav
+Funeral Brass,59,59,59,97,106,Samples/VD Funeral Brass 59 104.wav
+Funeral Brass,59,59,59,107,115,Samples/VD Pulse Funeral Brass 59 104.wav
+Funeral Brass,59,59,59,116,125,Samples/VD Funeral Brass 59 123.wav
+Funeral Brass,59,59,59,126,127,Samples/VD Pulse Funeral Brass 59 123.wav
+Downforce,24,24,24,1,62,Samples/VD Downforce 24 49.wav
+Downforce,24,24,24,63,86,Samples/VD Downforce 24 76.wav
+Downforce,24,24,24,87,108,Samples/VD Downforce 24 97.wav
+Downforce,24,24,24,109,127,Samples/VD Downforce 24 119.wav
+Downforce,25,25,25,1,62,Samples/VD Downforce 25 49.wav
+Downforce,25,25,25,63,86,Samples/VD Downforce 25 76.wav
+Downforce,25,25,25,87,108,Samples/VD Downforce 25 97.wav
+Downforce,25,25,25,109,127,Samples/VD Downforce 25 119.wav
+Downforce,26,26,26,1,62,Samples/VD Downforce 26 49.wav
+Downforce,26,26,26,63,86,Samples/VD Downforce 26 76.wav
+Downforce,26,26,26,87,108,Samples/VD Downforce 26 97.wav
+Downforce,26,26,26,109,127,Samples/VD Downforce 26 119.wav
+Downforce,27,27,27,1,62,Samples/VD Downforce 27 49.wav
+Downforce,27,27,27,63,86,Samples/VD Downforce 27 76.wav
+Downforce,27,27,27,87,108,Samples/VD Downforce 27 97.wav
+Downforce,27,27,27,109,127,Samples/VD Downforce 27 119.wav
+Downforce,28,28,28,1,62,Samples/VD Downforce 28 49.wav
+Downforce,28,28,28,63,86,Samples/VD Downforce 28 76.wav
+Downforce,28,28,28,87,108,Samples/VD Downforce 28 97.wav
+Downforce,28,28,28,109,127,Samples/VD Downforce 28 119.wav
+Downforce,29,29,29,1,62,Samples/VD Downforce 29 49.wav
+Downforce,29,29,29,63,86,Samples/VD Downforce 29 76.wav
+Downforce,29,29,29,87,108,Samples/VD Downforce 29 97.wav
+Downforce,29,29,29,109,127,Samples/VD Downforce 29 119.wav
+Downforce,30,30,30,1,62,Samples/VD Downforce 30 49.wav
+Downforce,30,30,30,63,86,Samples/VD Downforce 30 76.wav
+Downforce,30,30,30,87,108,Samples/VD Downforce 30 97.wav
+Downforce,30,30,30,109,127,Samples/VD Downforce 30 119.wav
+Downforce,31,31,31,1,62,Samples/VD Downforce 31 49.wav
+Downforce,31,31,31,63,86,Samples/VD Downforce 31 76.wav
+Downforce,31,31,31,87,108,Samples/VD Downforce 31 97.wav
+Downforce,31,31,31,109,127,Samples/VD Downforce 31 119.wav
+Downforce,32,32,32,1,62,Samples/VD Downforce 32 49.wav
+Downforce,32,32,32,63,86,Samples/VD Downforce 32 76.wav
+Downforce,32,32,32,87,108,Samples/VD Downforce 32 97.wav
+Downforce,32,32,32,109,127,Samples/VD Downforce 32 119.wav
+Downforce,33,33,33,1,62,Samples/VD Downforce 33 49.wav
+Downforce,33,33,33,63,86,Samples/VD Downforce 33 76.wav
+Downforce,33,33,33,87,108,Samples/VD Downforce 33 97.wav
+Downforce,33,33,33,109,127,Samples/VD Downforce 33 119.wav
+Downforce,34,34,34,1,62,Samples/VD Downforce 34 49.wav
+Downforce,34,34,34,63,86,Samples/VD Downforce 34 76.wav
+Downforce,34,34,34,87,108,Samples/VD Downforce 34 97.wav
+Downforce,34,34,34,109,127,Samples/VD Downforce 34 119.wav
+Downforce,35,35,35,1,62,Samples/VD Downforce 35 49.wav
+Downforce,35,35,35,63,86,Samples/VD Downforce 35 76.wav
+Downforce,35,35,35,87,108,Samples/VD Downforce 35 97.wav
+Downforce,35,35,35,109,127,Samples/VD Downforce 35 119.wav
+Downforce,36,36,36,1,62,Samples/VD Downforce 36 49.wav
+Downforce,36,36,36,63,86,Samples/VD Downforce 36 76.wav
+Downforce,36,36,36,87,108,Samples/VD Downforce 36 97.wav
+Downforce,36,36,36,109,127,Samples/VD Downforce 36 119.wav
+Siren Array,51,51,51,1,38,Samples/VD Siren Array 51 36.wav
+Siren Array,51,51,51,39,49,Samples/VD Pulse Siren Array 51 36.wav
+Siren Array,51,51,51,50,61,Samples/VD Siren Array 51 59.wav
+Siren Array,51,51,51,62,70,Samples/VD Pulse Siren Array 51 59.wav
+Siren Array,51,51,51,71,80,Samples/VD Siren Array 51 78.wav
+Siren Array,51,51,51,81,88,Samples/VD Pulse Siren Array 51 78.wav
+Siren Array,51,51,51,89,96,Samples/VD Siren Array 51 94.wav
+Siren Array,51,51,51,97,103,Samples/VD Pulse Siren Array 51 94.wav
+Siren Array,51,51,51,104,110,Samples/VD Siren Array 51 108.wav
+Siren Array,51,51,51,111,117,Samples/VD Pulse Siren Array 51 108.wav
+Siren Array,51,51,51,118,125,Samples/VD Siren Array 51 123.wav
+Siren Array,51,51,51,126,127,Samples/VD Pulse Siren Array 51 123.wav
+Siren Array,52,52,52,1,38,Samples/VD Siren Array 52 36.wav
+Siren Array,52,52,52,39,49,Samples/VD Pulse Siren Array 52 36.wav
+Siren Array,52,52,52,50,61,Samples/VD Siren Array 52 59.wav
+Siren Array,52,52,52,62,70,Samples/VD Pulse Siren Array 52 59.wav
+Siren Array,52,52,52,71,80,Samples/VD Siren Array 52 78.wav
+Siren Array,52,52,52,81,88,Samples/VD Pulse Siren Array 52 78.wav
+Siren Array,52,52,52,89,96,Samples/VD Siren Array 52 94.wav
+Siren Array,52,52,52,97,103,Samples/VD Pulse Siren Array 52 94.wav
+Siren Array,52,52,52,104,110,Samples/VD Siren Array 52 108.wav
+Siren Array,52,52,52,111,117,Samples/VD Pulse Siren Array 52 108.wav
+Siren Array,52,52,52,118,125,Samples/VD Siren Array 52 123.wav
+Siren Array,52,52,52,126,127,Samples/VD Pulse Siren Array 52 123.wav
+Siren Array,53,53,53,1,38,Samples/VD Siren Array 53 36.wav
+Siren Array,53,53,53,39,49,Samples/VD Pulse Siren Array 53 36.wav
+Siren Array,53,53,53,50,61,Samples/VD Siren Array 53 59.wav
+Siren Array,53,53,53,62,70,Samples/VD Pulse Siren Array 53 59.wav
+Siren Array,53,53,53,71,80,Samples/VD Siren Array 53 78.wav
+Siren Array,53,53,53,81,88,Samples/VD Pulse Siren Array 53 78.wav
+Siren Array,53,53,53,89,96,Samples/VD Siren Array 53 94.wav
+Siren Array,53,53,53,97,103,Samples/VD Pulse Siren Array 53 94.wav
+Siren Array,53,53,53,104,110,Samples/VD Siren Array 53 108.wav
+Siren Array,53,53,53,111,117,Samples/VD Pulse Siren Array 53 108.wav
+Siren Array,53,53,53,118,125,Samples/VD Siren Array 53 123.wav
+Siren Array,53,53,53,126,127,Samples/VD Pulse Siren Array 53 123.wav
+Siren Array,54,54,54,1,38,Samples/VD Siren Array 54 36.wav
+Siren Array,54,54,54,39,49,Samples/VD Pulse Siren Array 54 36.wav
+Siren Array,54,54,54,50,61,Samples/VD Siren Array 54 59.wav
+Siren Array,54,54,54,62,70,Samples/VD Pulse Siren Array 54 59.wav
+Siren Array,54,54,54,71,80,Samples/VD Siren Array 54 78.wav
+Siren Array,54,54,54,81,88,Samples/VD Pulse Siren Array 54 78.wav
+Siren Array,54,54,54,89,96,Samples/VD Siren Array 54 94.wav
+Siren Array,54,54,54,97,103,Samples/VD Pulse Siren Array 54 94.wav
+Siren Array,54,54,54,104,110,Samples/VD Siren Array 54 108.wav
+Siren Array,54,54,54,111,117,Samples/VD Pulse Siren Array 54 108.wav
+Siren Array,54,54,54,118,125,Samples/VD Siren Array 54 123.wav
+Siren Array,54,54,54,126,127,Samples/VD Pulse Siren Array 54 123.wav
+Siren Array,55,55,55,1,38,Samples/VD Siren Array 55 36.wav
+Siren Array,55,55,55,39,49,Samples/VD Pulse Siren Array 55 36.wav
+Siren Array,55,55,55,50,61,Samples/VD Siren Array 55 59.wav
+Siren Array,55,55,55,62,70,Samples/VD Pulse Siren Array 55 59.wav
+Siren Array,55,55,55,71,80,Samples/VD Siren Array 55 78.wav
+Siren Array,55,55,55,81,88,Samples/VD Pulse Siren Array 55 78.wav
+Siren Array,55,55,55,89,96,Samples/VD Siren Array 55 94.wav
+Siren Array,55,55,55,97,103,Samples/VD Pulse Siren Array 55 94.wav
+Siren Array,55,55,55,104,110,Samples/VD Siren Array 55 108.wav
+Siren Array,55,55,55,111,117,Samples/VD Pulse Siren Array 55 108.wav
+Siren Array,55,55,55,118,125,Samples/VD Siren Array 55 123.wav
+Siren Array,55,55,55,126,127,Samples/VD Pulse Siren Array 55 123.wav
+Siren Array,56,56,56,1,38,Samples/VD Siren Array 56 36.wav
+Siren Array,56,56,56,39,49,Samples/VD Pulse Siren Array 56 36.wav
+Siren Array,56,56,56,50,61,Samples/VD Siren Array 56 59.wav
+Siren Array,56,56,56,62,70,Samples/VD Pulse Siren Array 56 59.wav
+Siren Array,56,56,56,71,80,Samples/VD Siren Array 56 78.wav
+Siren Array,56,56,56,81,88,Samples/VD Pulse Siren Array 56 78.wav
+Siren Array,56,56,56,89,96,Samples/VD Siren Array 56 94.wav
+Siren Array,56,56,56,97,103,Samples/VD Pulse Siren Array 56 94.wav
+Siren Array,56,56,56,104,110,Samples/VD Siren Array 56 108.wav
+Siren Array,56,56,56,111,117,Samples/VD Pulse Siren Array 56 108.wav
+Siren Array,56,56,56,118,125,Samples/VD Siren Array 56 123.wav
+Siren Array,56,56,56,126,127,Samples/VD Pulse Siren Array 56 123.wav
+Siren Array,57,57,57,1,38,Samples/VD Siren Array 57 36.wav
+Siren Array,57,57,57,39,49,Samples/VD Pulse Siren Array 57 36.wav
+Siren Array,57,57,57,50,61,Samples/VD Siren Array 57 59.wav
+Siren Array,57,57,57,62,70,Samples/VD Pulse Siren Array 57 59.wav
+Siren Array,57,57,57,71,80,Samples/VD Siren Array 57 78.wav
+Siren Array,57,57,57,81,88,Samples/VD Pulse Siren Array 57 78.wav
+Siren Array,57,57,57,89,96,Samples/VD Siren Array 57 94.wav
+Siren Array,57,57,57,97,103,Samples/VD Pulse Siren Array 57 94.wav
+Siren Array,57,57,57,104,110,Samples/VD Siren Array 57 108.wav
+Siren Array,57,57,57,111,117,Samples/VD Pulse Siren Array 57 108.wav
+Siren Array,57,57,57,118,125,Samples/VD Siren Array 57 123.wav
+Siren Array,57,57,57,126,127,Samples/VD Pulse Siren Array 57 123.wav
+Siren Array,58,58,58,1,38,Samples/VD Siren Array 58 36.wav
+Siren Array,58,58,58,39,49,Samples/VD Pulse Siren Array 58 36.wav
+Siren Array,58,58,58,50,61,Samples/VD Siren Array 58 59.wav
+Siren Array,58,58,58,62,70,Samples/VD Pulse Siren Array 58 59.wav
+Siren Array,58,58,58,71,80,Samples/VD Siren Array 58 78.wav
+Siren Array,58,58,58,81,88,Samples/VD Pulse Siren Array 58 78.wav
+Siren Array,58,58,58,89,96,Samples/VD Siren Array 58 94.wav
+Siren Array,58,58,58,97,103,Samples/VD Pulse Siren Array 58 94.wav
+Siren Array,58,58,58,104,110,Samples/VD Siren Array 58 108.wav
+Siren Array,58,58,58,111,117,Samples/VD Pulse Siren Array 58 108.wav
+Siren Array,58,58,58,118,125,Samples/VD Siren Array 58 123.wav
+Siren Array,58,58,58,126,127,Samples/VD Pulse Siren Array 58 123.wav
+Siren Array,59,59,59,1,38,Samples/VD Siren Array 59 36.wav
+Siren Array,59,59,59,39,49,Samples/VD Pulse Siren Array 59 36.wav
+Siren Array,59,59,59,50,61,Samples/VD Siren Array 59 59.wav
+Siren Array,59,59,59,62,70,Samples/VD Pulse Siren Array 59 59.wav
+Siren Array,59,59,59,71,80,Samples/VD Siren Array 59 78.wav
+Siren Array,59,59,59,81,88,Samples/VD Pulse Siren Array 59 78.wav
+Siren Array,59,59,59,89,96,Samples/VD Siren Array 59 94.wav
+Siren Array,59,59,59,97,103,Samples/VD Pulse Siren Array 59 94.wav
+Siren Array,59,59,59,104,110,Samples/VD Siren Array 59 108.wav
+Siren Array,59,59,59,111,117,Samples/VD Pulse Siren Array 59 108.wav
+Siren Array,59,59,59,118,125,Samples/VD Siren Array 59 123.wav
+Siren Array,59,59,59,126,127,Samples/VD Pulse Siren Array 59 123.wav
+Siren Array,60,60,60,1,38,Samples/VD Siren Array 60 36.wav
+Siren Array,60,60,60,39,49,Samples/VD Pulse Siren Array 60 36.wav
+Siren Array,60,60,60,50,61,Samples/VD Siren Array 60 59.wav
+Siren Array,60,60,60,62,70,Samples/VD Pulse Siren Array 60 59.wav
+Siren Array,60,60,60,71,80,Samples/VD Siren Array 60 78.wav
+Siren Array,60,60,60,81,88,Samples/VD Pulse Siren Array 60 78.wav
+Siren Array,60,60,60,89,96,Samples/VD Siren Array 60 94.wav
+Siren Array,60,60,60,97,103,Samples/VD Pulse Siren Array 60 94.wav
+Siren Array,60,60,60,104,110,Samples/VD Siren Array 60 108.wav
+Siren Array,60,60,60,111,117,Samples/VD Pulse Siren Array 60 108.wav
+Siren Array,60,60,60,118,125,Samples/VD Siren Array 60 123.wav
+Siren Array,60,60,60,126,127,Samples/VD Pulse Siren Array 60 123.wav
+Siren Array,61,61,61,1,38,Samples/VD Siren Array 61 36.wav
+Siren Array,61,61,61,39,49,Samples/VD Pulse Siren Array 61 36.wav
+Siren Array,61,61,61,50,61,Samples/VD Siren Array 61 59.wav
+Siren Array,61,61,61,62,70,Samples/VD Pulse Siren Array 61 59.wav
+Siren Array,61,61,61,71,80,Samples/VD Siren Array 61 78.wav
+Siren Array,61,61,61,81,88,Samples/VD Pulse Siren Array 61 78.wav
+Siren Array,61,61,61,89,96,Samples/VD Siren Array 61 94.wav
+Siren Array,61,61,61,97,103,Samples/VD Pulse Siren Array 61 94.wav
+Siren Array,61,61,61,104,110,Samples/VD Siren Array 61 108.wav
+Siren Array,61,61,61,111,117,Samples/VD Pulse Siren Array 61 108.wav
+Siren Array,61,61,61,118,125,Samples/VD Siren Array 61 123.wav
+Siren Array,61,61,61,126,127,Samples/VD Pulse Siren Array 61 123.wav
+Siren Array,62,62,62,1,38,Samples/VD Siren Array 62 36.wav
+Siren Array,62,62,62,39,49,Samples/VD Pulse Siren Array 62 36.wav
+Siren Array,62,62,62,50,61,Samples/VD Siren Array 62 59.wav
+Siren Array,62,62,62,62,70,Samples/VD Pulse Siren Array 62 59.wav
+Siren Array,62,62,62,71,80,Samples/VD Siren Array 62 78.wav
+Siren Array,62,62,62,81,88,Samples/VD Pulse Siren Array 62 78.wav
+Siren Array,62,62,62,89,96,Samples/VD Siren Array 62 94.wav
+Siren Array,62,62,62,97,103,Samples/VD Pulse Siren Array 62 94.wav
+Siren Array,62,62,62,104,110,Samples/VD Siren Array 62 108.wav
+Siren Array,62,62,62,111,117,Samples/VD Pulse Siren Array 62 108.wav
+Siren Array,62,62,62,118,125,Samples/VD Siren Array 62 123.wav
+Siren Array,62,62,62,126,127,Samples/VD Pulse Siren Array 62 123.wav
+Siren Array,63,63,63,1,38,Samples/VD Siren Array 63 36.wav
+Siren Array,63,63,63,39,49,Samples/VD Pulse Siren Array 63 36.wav
+Siren Array,63,63,63,50,61,Samples/VD Siren Array 63 59.wav
+Siren Array,63,63,63,62,70,Samples/VD Pulse Siren Array 63 59.wav
+Siren Array,63,63,63,71,80,Samples/VD Siren Array 63 78.wav
+Siren Array,63,63,63,81,88,Samples/VD Pulse Siren Array 63 78.wav
+Siren Array,63,63,63,89,96,Samples/VD Siren Array 63 94.wav
+Siren Array,63,63,63,97,103,Samples/VD Pulse Siren Array 63 94.wav
+Siren Array,63,63,63,104,110,Samples/VD Siren Array 63 108.wav
+Siren Array,63,63,63,111,117,Samples/VD Pulse Siren Array 63 108.wav
+Siren Array,63,63,63,118,125,Samples/VD Siren Array 63 123.wav
+Siren Array,63,63,63,126,127,Samples/VD Pulse Siren Array 63 123.wav
+Siren Array,64,64,64,1,38,Samples/VD Siren Array 64 36.wav
+Siren Array,64,64,64,39,49,Samples/VD Pulse Siren Array 64 36.wav
+Siren Array,64,64,64,50,61,Samples/VD Siren Array 64 59.wav
+Siren Array,64,64,64,62,70,Samples/VD Pulse Siren Array 64 59.wav
+Siren Array,64,64,64,71,80,Samples/VD Siren Array 64 78.wav
+Siren Array,64,64,64,81,88,Samples/VD Pulse Siren Array 64 78.wav
+Siren Array,64,64,64,89,96,Samples/VD Siren Array 64 94.wav
+Siren Array,64,64,64,97,103,Samples/VD Pulse Siren Array 64 94.wav
+Siren Array,64,64,64,104,110,Samples/VD Siren Array 64 108.wav
+Siren Array,64,64,64,111,117,Samples/VD Pulse Siren Array 64 108.wav
+Siren Array,64,64,64,118,125,Samples/VD Siren Array 64 123.wav
+Siren Array,64,64,64,126,127,Samples/VD Pulse Siren Array 64 123.wav
+Siren Array,65,65,65,1,38,Samples/VD Siren Array 65 36.wav
+Siren Array,65,65,65,39,49,Samples/VD Pulse Siren Array 65 36.wav
+Siren Array,65,65,65,50,61,Samples/VD Siren Array 65 59.wav
+Siren Array,65,65,65,62,70,Samples/VD Pulse Siren Array 65 59.wav
+Siren Array,65,65,65,71,80,Samples/VD Siren Array 65 78.wav
+Siren Array,65,65,65,81,88,Samples/VD Pulse Siren Array 65 78.wav
+Siren Array,65,65,65,89,96,Samples/VD Siren Array 65 94.wav
+Siren Array,65,65,65,97,103,Samples/VD Pulse Siren Array 65 94.wav
+Siren Array,65,65,65,104,110,Samples/VD Siren Array 65 108.wav
+Siren Array,65,65,65,111,117,Samples/VD Pulse Siren Array 65 108.wav
+Siren Array,65,65,65,118,125,Samples/VD Siren Array 65 123.wav
+Siren Array,65,65,65,126,127,Samples/VD Pulse Siren Array 65 123.wav
+Siren Array,66,66,66,1,38,Samples/VD Siren Array 66 36.wav
+Siren Array,66,66,66,39,49,Samples/VD Pulse Siren Array 66 36.wav
+Siren Array,66,66,66,50,61,Samples/VD Siren Array 66 59.wav
+Siren Array,66,66,66,62,70,Samples/VD Pulse Siren Array 66 59.wav
+Siren Array,66,66,66,71,80,Samples/VD Siren Array 66 78.wav
+Siren Array,66,66,66,81,88,Samples/VD Pulse Siren Array 66 78.wav
+Siren Array,66,66,66,89,96,Samples/VD Siren Array 66 94.wav
+Siren Array,66,66,66,97,103,Samples/VD Pulse Siren Array 66 94.wav
+Siren Array,66,66,66,104,110,Samples/VD Siren Array 66 108.wav
+Siren Array,66,66,66,111,117,Samples/VD Pulse Siren Array 66 108.wav
+Siren Array,66,66,66,118,125,Samples/VD Siren Array 66 123.wav
+Siren Array,66,66,66,126,127,Samples/VD Pulse Siren Array 66 123.wav
+Siren Array,67,67,67,1,38,Samples/VD Siren Array 67 36.wav
+Siren Array,67,67,67,39,49,Samples/VD Pulse Siren Array 67 36.wav
+Siren Array,67,67,67,50,61,Samples/VD Siren Array 67 59.wav
+Siren Array,67,67,67,62,70,Samples/VD Pulse Siren Array 67 59.wav
+Siren Array,67,67,67,71,80,Samples/VD Siren Array 67 78.wav
+Siren Array,67,67,67,81,88,Samples/VD Pulse Siren Array 67 78.wav
+Siren Array,67,67,67,89,96,Samples/VD Siren Array 67 94.wav
+Siren Array,67,67,67,97,103,Samples/VD Pulse Siren Array 67 94.wav
+Siren Array,67,67,67,104,110,Samples/VD Siren Array 67 108.wav
+Siren Array,67,67,67,111,117,Samples/VD Pulse Siren Array 67 108.wav
+Siren Array,67,67,67,118,125,Samples/VD Siren Array 67 123.wav
+Siren Array,67,67,67,126,127,Samples/VD Pulse Siren Array 67 123.wav
+Siren Array,68,68,68,1,38,Samples/VD Siren Array 68 36.wav
+Siren Array,68,68,68,39,49,Samples/VD Pulse Siren Array 68 36.wav
+Siren Array,68,68,68,50,61,Samples/VD Siren Array 68 59.wav
+Siren Array,68,68,68,62,70,Samples/VD Pulse Siren Array 68 59.wav
+Siren Array,68,68,68,71,80,Samples/VD Siren Array 68 78.wav
+Siren Array,68,68,68,81,88,Samples/VD Pulse Siren Array 68 78.wav
+Siren Array,68,68,68,89,96,Samples/VD Siren Array 68 94.wav
+Siren Array,68,68,68,97,103,Samples/VD Pulse Siren Array 68 94.wav
+Siren Array,68,68,68,104,110,Samples/VD Siren Array 68 108.wav
+Siren Array,68,68,68,111,117,Samples/VD Pulse Siren Array 68 108.wav
+Siren Array,68,68,68,118,125,Samples/VD Siren Array 68 123.wav
+Siren Array,68,68,68,126,127,Samples/VD Pulse Siren Array 68 123.wav
+Siren Array,69,69,69,1,38,Samples/VD Siren Array 69 36.wav
+Siren Array,69,69,69,39,49,Samples/VD Pulse Siren Array 69 36.wav
+Siren Array,69,69,69,50,61,Samples/VD Siren Array 69 59.wav
+Siren Array,69,69,69,62,70,Samples/VD Pulse Siren Array 69 59.wav
+Siren Array,69,69,69,71,80,Samples/VD Siren Array 69 78.wav
+Siren Array,69,69,69,81,88,Samples/VD Pulse Siren Array 69 78.wav
+Siren Array,69,69,69,89,96,Samples/VD Siren Array 69 94.wav
+Siren Array,69,69,69,97,103,Samples/VD Pulse Siren Array 69 94.wav
+Siren Array,69,69,69,104,110,Samples/VD Siren Array 69 108.wav
+Siren Array,69,69,69,111,117,Samples/VD Pulse Siren Array 69 108.wav
+Siren Array,69,69,69,118,125,Samples/VD Siren Array 69 123.wav
+Siren Array,69,69,69,126,127,Samples/VD Pulse Siren Array 69 123.wav
+Siren Array,70,70,70,1,38,Samples/VD Siren Array 70 36.wav
+Siren Array,70,70,70,39,49,Samples/VD Pulse Siren Array 70 36.wav
+Siren Array,70,70,70,50,61,Samples/VD Siren Array 70 59.wav
+Siren Array,70,70,70,62,70,Samples/VD Pulse Siren Array 70 59.wav
+Siren Array,70,70,70,71,80,Samples/VD Siren Array 70 78.wav
+Siren Array,70,70,70,81,88,Samples/VD Pulse Siren Array 70 78.wav
+Siren Array,70,70,70,89,96,Samples/VD Siren Array 70 94.wav
+Siren Array,70,70,70,97,103,Samples/VD Pulse Siren Array 70 94.wav
+Siren Array,70,70,70,104,110,Samples/VD Siren Array 70 108.wav
+Siren Array,70,70,70,111,117,Samples/VD Pulse Siren Array 70 108.wav
+Siren Array,70,70,70,118,125,Samples/VD Siren Array 70 123.wav
+Siren Array,70,70,70,126,127,Samples/VD Pulse Siren Array 70 123.wav
+Siren Array,71,71,71,1,38,Samples/VD Siren Array 71 36.wav
+Siren Array,71,71,71,39,49,Samples/VD Pulse Siren Array 71 36.wav
+Siren Array,71,71,71,50,61,Samples/VD Siren Array 71 59.wav
+Siren Array,71,71,71,62,70,Samples/VD Pulse Siren Array 71 59.wav
+Siren Array,71,71,71,71,80,Samples/VD Siren Array 71 78.wav
+Siren Array,71,71,71,81,88,Samples/VD Pulse Siren Array 71 78.wav
+Siren Array,71,71,71,89,96,Samples/VD Siren Array 71 94.wav
+Siren Array,71,71,71,97,103,Samples/VD Pulse Siren Array 71 94.wav
+Siren Array,71,71,71,104,110,Samples/VD Siren Array 71 108.wav
+Siren Array,71,71,71,111,117,Samples/VD Pulse Siren Array 71 108.wav
+Siren Array,71,71,71,118,125,Samples/VD Siren Array 71 123.wav
+Siren Array,71,71,71,126,127,Samples/VD Pulse Siren Array 71 123.wav
+Siren Array,72,72,72,1,38,Samples/VD Siren Array 72 36.wav
+Siren Array,72,72,72,39,49,Samples/VD Pulse Siren Array 72 36.wav
+Siren Array,72,72,72,50,61,Samples/VD Siren Array 72 59.wav
+Siren Array,72,72,72,62,70,Samples/VD Pulse Siren Array 72 59.wav
+Siren Array,72,72,72,71,80,Samples/VD Siren Array 72 78.wav
+Siren Array,72,72,72,81,88,Samples/VD Pulse Siren Array 72 78.wav
+Siren Array,72,72,72,89,96,Samples/VD Siren Array 72 94.wav
+Siren Array,72,72,72,97,103,Samples/VD Pulse Siren Array 72 94.wav
+Siren Array,72,72,72,104,110,Samples/VD Siren Array 72 108.wav
+Siren Array,72,72,72,111,117,Samples/VD Pulse Siren Array 72 108.wav
+Siren Array,72,72,72,118,125,Samples/VD Siren Array 72 123.wav
+Siren Array,72,72,72,126,127,Samples/VD Pulse Siren Array 72 123.wav
+Siren Array,73,73,73,1,38,Samples/VD Siren Array 73 36.wav
+Siren Array,73,73,73,39,49,Samples/VD Pulse Siren Array 73 36.wav
+Siren Array,73,73,73,50,61,Samples/VD Siren Array 73 59.wav
+Siren Array,73,73,73,62,70,Samples/VD Pulse Siren Array 73 59.wav
+Siren Array,73,73,73,71,80,Samples/VD Siren Array 73 78.wav
+Siren Array,73,73,73,81,88,Samples/VD Pulse Siren Array 73 78.wav
+Siren Array,73,73,73,89,96,Samples/VD Siren Array 73 94.wav
+Siren Array,73,73,73,97,103,Samples/VD Pulse Siren Array 73 94.wav
+Siren Array,73,73,73,104,110,Samples/VD Siren Array 73 108.wav
+Siren Array,73,73,73,111,117,Samples/VD Pulse Siren Array 73 108.wav
+Siren Array,73,73,73,118,125,Samples/VD Siren Array 73 123.wav
+Siren Array,73,73,73,126,127,Samples/VD Pulse Siren Array 73 123.wav
+Siren Array,74,74,74,1,38,Samples/VD Siren Array 74 36.wav
+Siren Array,74,74,74,39,49,Samples/VD Pulse Siren Array 74 36.wav
+Siren Array,74,74,74,50,61,Samples/VD Siren Array 74 59.wav
+Siren Array,74,74,74,62,70,Samples/VD Pulse Siren Array 74 59.wav
+Siren Array,74,74,74,71,80,Samples/VD Siren Array 74 78.wav
+Siren Array,74,74,74,81,88,Samples/VD Pulse Siren Array 74 78.wav
+Siren Array,74,74,74,89,96,Samples/VD Siren Array 74 94.wav
+Siren Array,74,74,74,97,103,Samples/VD Pulse Siren Array 74 94.wav
+Siren Array,74,74,74,104,110,Samples/VD Siren Array 74 108.wav
+Siren Array,74,74,74,111,117,Samples/VD Pulse Siren Array 74 108.wav
+Siren Array,74,74,74,118,125,Samples/VD Siren Array 74 123.wav
+Siren Array,74,74,74,126,127,Samples/VD Pulse Siren Array 74 123.wav
+Siren Array,75,75,75,1,38,Samples/VD Siren Array 75 36.wav
+Siren Array,75,75,75,39,49,Samples/VD Pulse Siren Array 75 36.wav
+Siren Array,75,75,75,50,61,Samples/VD Siren Array 75 59.wav
+Siren Array,75,75,75,62,70,Samples/VD Pulse Siren Array 75 59.wav
+Siren Array,75,75,75,71,80,Samples/VD Siren Array 75 78.wav
+Siren Array,75,75,75,81,88,Samples/VD Pulse Siren Array 75 78.wav
+Siren Array,75,75,75,89,96,Samples/VD Siren Array 75 94.wav
+Siren Array,75,75,75,97,103,Samples/VD Pulse Siren Array 75 94.wav
+Siren Array,75,75,75,104,110,Samples/VD Siren Array 75 108.wav
+Siren Array,75,75,75,111,117,Samples/VD Pulse Siren Array 75 108.wav
+Siren Array,75,75,75,118,125,Samples/VD Siren Array 75 123.wav
+Siren Array,75,75,75,126,127,Samples/VD Pulse Siren Array 75 123.wav
+Siren Array,76,76,76,1,38,Samples/VD Siren Array 76 36.wav
+Siren Array,76,76,76,39,49,Samples/VD Pulse Siren Array 76 36.wav
+Siren Array,76,76,76,50,61,Samples/VD Siren Array 76 59.wav
+Siren Array,76,76,76,62,70,Samples/VD Pulse Siren Array 76 59.wav
+Siren Array,76,76,76,71,80,Samples/VD Siren Array 76 78.wav
+Siren Array,76,76,76,81,88,Samples/VD Pulse Siren Array 76 78.wav
+Siren Array,76,76,76,89,96,Samples/VD Siren Array 76 94.wav
+Siren Array,76,76,76,97,103,Samples/VD Pulse Siren Array 76 94.wav
+Siren Array,76,76,76,104,110,Samples/VD Siren Array 76 108.wav
+Siren Array,76,76,76,111,117,Samples/VD Pulse Siren Array 76 108.wav
+Siren Array,76,76,76,118,125,Samples/VD Siren Array 76 123.wav
+Siren Array,76,76,76,126,127,Samples/VD Pulse Siren Array 76 123.wav
+Siren Array,77,77,77,1,38,Samples/VD Siren Array 77 36.wav
+Siren Array,77,77,77,39,49,Samples/VD Pulse Siren Array 77 36.wav
+Siren Array,77,77,77,50,61,Samples/VD Siren Array 77 59.wav
+Siren Array,77,77,77,62,70,Samples/VD Pulse Siren Array 77 59.wav
+Siren Array,77,77,77,71,80,Samples/VD Siren Array 77 78.wav
+Siren Array,77,77,77,81,88,Samples/VD Pulse Siren Array 77 78.wav
+Siren Array,77,77,77,89,96,Samples/VD Siren Array 77 94.wav
+Siren Array,77,77,77,97,103,Samples/VD Pulse Siren Array 77 94.wav
+Siren Array,77,77,77,104,110,Samples/VD Siren Array 77 108.wav
+Siren Array,77,77,77,111,117,Samples/VD Pulse Siren Array 77 108.wav
+Siren Array,77,77,77,118,125,Samples/VD Siren Array 77 123.wav
+Siren Array,77,77,77,126,127,Samples/VD Pulse Siren Array 77 123.wav
+Siren Array,78,78,78,1,38,Samples/VD Siren Array 78 36.wav
+Siren Array,78,78,78,39,49,Samples/VD Pulse Siren Array 78 36.wav
+Siren Array,78,78,78,50,61,Samples/VD Siren Array 78 59.wav
+Siren Array,78,78,78,62,70,Samples/VD Pulse Siren Array 78 59.wav
+Siren Array,78,78,78,71,80,Samples/VD Siren Array 78 78.wav
+Siren Array,78,78,78,81,88,Samples/VD Pulse Siren Array 78 78.wav
+Siren Array,78,78,78,89,96,Samples/VD Siren Array 78 94.wav
+Siren Array,78,78,78,97,103,Samples/VD Pulse Siren Array 78 94.wav
+Siren Array,78,78,78,104,110,Samples/VD Siren Array 78 108.wav
+Siren Array,78,78,78,111,117,Samples/VD Pulse Siren Array 78 108.wav
+Siren Array,78,78,78,118,125,Samples/VD Siren Array 78 123.wav
+Siren Array,78,78,78,126,127,Samples/VD Pulse Siren Array 78 123.wav
+Siren Array,79,79,79,1,38,Samples/VD Siren Array 79 36.wav
+Siren Array,79,79,79,39,49,Samples/VD Pulse Siren Array 79 36.wav
+Siren Array,79,79,79,50,61,Samples/VD Siren Array 79 59.wav
+Siren Array,79,79,79,62,70,Samples/VD Pulse Siren Array 79 59.wav
+Siren Array,79,79,79,71,80,Samples/VD Siren Array 79 78.wav
+Siren Array,79,79,79,81,88,Samples/VD Pulse Siren Array 79 78.wav
+Siren Array,79,79,79,89,96,Samples/VD Siren Array 79 94.wav
+Siren Array,79,79,79,97,103,Samples/VD Pulse Siren Array 79 94.wav
+Siren Array,79,79,79,104,110,Samples/VD Siren Array 79 108.wav
+Siren Array,79,79,79,111,117,Samples/VD Pulse Siren Array 79 108.wav
+Siren Array,79,79,79,118,125,Samples/VD Siren Array 79 123.wav
+Siren Array,79,79,79,126,127,Samples/VD Pulse Siren Array 79 123.wav
+Smoke Strings,47,47,47,1,38,Samples/VD Smoke Strings 47 36.wav
+Smoke Strings,47,47,47,39,49,Samples/VD Pulse Smoke Strings 47 36.wav
+Smoke Strings,47,47,47,50,61,Samples/VD Smoke Strings 47 59.wav
+Smoke Strings,47,47,47,62,70,Samples/VD Pulse Smoke Strings 47 59.wav
+Smoke Strings,47,47,47,71,80,Samples/VD Smoke Strings 47 78.wav
+Smoke Strings,47,47,47,81,88,Samples/VD Pulse Smoke Strings 47 78.wav
+Smoke Strings,47,47,47,89,96,Samples/VD Smoke Strings 47 94.wav
+Smoke Strings,47,47,47,97,103,Samples/VD Pulse Smoke Strings 47 94.wav
+Smoke Strings,47,47,47,104,110,Samples/VD Smoke Strings 47 108.wav
+Smoke Strings,47,47,47,111,117,Samples/VD Pulse Smoke Strings 47 108.wav
+Smoke Strings,47,47,47,118,125,Samples/VD Smoke Strings 47 123.wav
+Smoke Strings,47,47,47,126,127,Samples/VD Pulse Smoke Strings 47 123.wav
+Smoke Strings,48,48,48,1,38,Samples/VD Smoke Strings 48 36.wav
+Smoke Strings,48,48,48,39,49,Samples/VD Pulse Smoke Strings 48 36.wav
+Smoke Strings,48,48,48,50,61,Samples/VD Smoke Strings 48 59.wav
+Smoke Strings,48,48,48,62,70,Samples/VD Pulse Smoke Strings 48 59.wav
+Smoke Strings,48,48,48,71,80,Samples/VD Smoke Strings 48 78.wav
+Smoke Strings,48,48,48,81,88,Samples/VD Pulse Smoke Strings 48 78.wav
+Smoke Strings,48,48,48,89,96,Samples/VD Smoke Strings 48 94.wav
+Smoke Strings,48,48,48,97,103,Samples/VD Pulse Smoke Strings 48 94.wav
+Smoke Strings,48,48,48,104,110,Samples/VD Smoke Strings 48 108.wav
+Smoke Strings,48,48,48,111,117,Samples/VD Pulse Smoke Strings 48 108.wav
+Smoke Strings,48,48,48,118,125,Samples/VD Smoke Strings 48 123.wav
+Smoke Strings,48,48,48,126,127,Samples/VD Pulse Smoke Strings 48 123.wav
+Smoke Strings,49,49,49,1,38,Samples/VD Smoke Strings 49 36.wav
+Smoke Strings,49,49,49,39,49,Samples/VD Pulse Smoke Strings 49 36.wav
+Smoke Strings,49,49,49,50,61,Samples/VD Smoke Strings 49 59.wav
+Smoke Strings,49,49,49,62,70,Samples/VD Pulse Smoke Strings 49 59.wav
+Smoke Strings,49,49,49,71,80,Samples/VD Smoke Strings 49 78.wav
+Smoke Strings,49,49,49,81,88,Samples/VD Pulse Smoke Strings 49 78.wav
+Smoke Strings,49,49,49,89,96,Samples/VD Smoke Strings 49 94.wav
+Smoke Strings,49,49,49,97,103,Samples/VD Pulse Smoke Strings 49 94.wav
+Smoke Strings,49,49,49,104,110,Samples/VD Smoke Strings 49 108.wav
+Smoke Strings,49,49,49,111,117,Samples/VD Pulse Smoke Strings 49 108.wav
+Smoke Strings,49,49,49,118,125,Samples/VD Smoke Strings 49 123.wav
+Smoke Strings,49,49,49,126,127,Samples/VD Pulse Smoke Strings 49 123.wav
+Smoke Strings,50,50,50,1,38,Samples/VD Smoke Strings 50 36.wav
+Smoke Strings,50,50,50,39,49,Samples/VD Pulse Smoke Strings 50 36.wav
+Smoke Strings,50,50,50,50,61,Samples/VD Smoke Strings 50 59.wav
+Smoke Strings,50,50,50,62,70,Samples/VD Pulse Smoke Strings 50 59.wav
+Smoke Strings,50,50,50,71,80,Samples/VD Smoke Strings 50 78.wav
+Smoke Strings,50,50,50,81,88,Samples/VD Pulse Smoke Strings 50 78.wav
+Smoke Strings,50,50,50,89,96,Samples/VD Smoke Strings 50 94.wav
+Smoke Strings,50,50,50,97,103,Samples/VD Pulse Smoke Strings 50 94.wav
+Smoke Strings,50,50,50,104,110,Samples/VD Smoke Strings 50 108.wav
+Smoke Strings,50,50,50,111,117,Samples/VD Pulse Smoke Strings 50 108.wav
+Smoke Strings,50,50,50,118,125,Samples/VD Smoke Strings 50 123.wav
+Smoke Strings,50,50,50,126,127,Samples/VD Pulse Smoke Strings 50 123.wav
+Smoke Strings,51,51,51,1,38,Samples/VD Smoke Strings 51 36.wav
+Smoke Strings,51,51,51,39,49,Samples/VD Pulse Smoke Strings 51 36.wav
+Smoke Strings,51,51,51,50,61,Samples/VD Smoke Strings 51 59.wav
+Smoke Strings,51,51,51,62,70,Samples/VD Pulse Smoke Strings 51 59.wav
+Smoke Strings,51,51,51,71,80,Samples/VD Smoke Strings 51 78.wav
+Smoke Strings,51,51,51,81,88,Samples/VD Pulse Smoke Strings 51 78.wav
+Smoke Strings,51,51,51,89,96,Samples/VD Smoke Strings 51 94.wav
+Smoke Strings,51,51,51,97,103,Samples/VD Pulse Smoke Strings 51 94.wav
+Smoke Strings,51,51,51,104,110,Samples/VD Smoke Strings 51 108.wav
+Smoke Strings,51,51,51,111,117,Samples/VD Pulse Smoke Strings 51 108.wav
+Smoke Strings,51,51,51,118,125,Samples/VD Smoke Strings 51 123.wav
+Smoke Strings,51,51,51,126,127,Samples/VD Pulse Smoke Strings 51 123.wav
+Smoke Strings,52,52,52,1,38,Samples/VD Smoke Strings 52 36.wav
+Smoke Strings,52,52,52,39,49,Samples/VD Pulse Smoke Strings 52 36.wav
+Smoke Strings,52,52,52,50,61,Samples/VD Smoke Strings 52 59.wav
+Smoke Strings,52,52,52,62,70,Samples/VD Pulse Smoke Strings 52 59.wav
+Smoke Strings,52,52,52,71,80,Samples/VD Smoke Strings 52 78.wav
+Smoke Strings,52,52,52,81,88,Samples/VD Pulse Smoke Strings 52 78.wav
+Smoke Strings,52,52,52,89,96,Samples/VD Smoke Strings 52 94.wav
+Smoke Strings,52,52,52,97,103,Samples/VD Pulse Smoke Strings 52 94.wav
+Smoke Strings,52,52,52,104,110,Samples/VD Smoke Strings 52 108.wav
+Smoke Strings,52,52,52,111,117,Samples/VD Pulse Smoke Strings 52 108.wav
+Smoke Strings,52,52,52,118,125,Samples/VD Smoke Strings 52 123.wav
+Smoke Strings,52,52,52,126,127,Samples/VD Pulse Smoke Strings 52 123.wav
+Smoke Strings,53,53,53,1,38,Samples/VD Smoke Strings 53 36.wav
+Smoke Strings,53,53,53,39,49,Samples/VD Pulse Smoke Strings 53 36.wav
+Smoke Strings,53,53,53,50,61,Samples/VD Smoke Strings 53 59.wav
+Smoke Strings,53,53,53,62,70,Samples/VD Pulse Smoke Strings 53 59.wav
+Smoke Strings,53,53,53,71,80,Samples/VD Smoke Strings 53 78.wav
+Smoke Strings,53,53,53,81,88,Samples/VD Pulse Smoke Strings 53 78.wav
+Smoke Strings,53,53,53,89,96,Samples/VD Smoke Strings 53 94.wav
+Smoke Strings,53,53,53,97,103,Samples/VD Pulse Smoke Strings 53 94.wav
+Smoke Strings,53,53,53,104,110,Samples/VD Smoke Strings 53 108.wav
+Smoke Strings,53,53,53,111,117,Samples/VD Pulse Smoke Strings 53 108.wav
+Smoke Strings,53,53,53,118,125,Samples/VD Smoke Strings 53 123.wav
+Smoke Strings,53,53,53,126,127,Samples/VD Pulse Smoke Strings 53 123.wav
+Smoke Strings,54,54,54,1,38,Samples/VD Smoke Strings 54 36.wav
+Smoke Strings,54,54,54,39,49,Samples/VD Pulse Smoke Strings 54 36.wav
+Smoke Strings,54,54,54,50,61,Samples/VD Smoke Strings 54 59.wav
+Smoke Strings,54,54,54,62,70,Samples/VD Pulse Smoke Strings 54 59.wav
+Smoke Strings,54,54,54,71,80,Samples/VD Smoke Strings 54 78.wav
+Smoke Strings,54,54,54,81,88,Samples/VD Pulse Smoke Strings 54 78.wav
+Smoke Strings,54,54,54,89,96,Samples/VD Smoke Strings 54 94.wav
+Smoke Strings,54,54,54,97,103,Samples/VD Pulse Smoke Strings 54 94.wav
+Smoke Strings,54,54,54,104,110,Samples/VD Smoke Strings 54 108.wav
+Smoke Strings,54,54,54,111,117,Samples/VD Pulse Smoke Strings 54 108.wav
+Smoke Strings,54,54,54,118,125,Samples/VD Smoke Strings 54 123.wav
+Smoke Strings,54,54,54,126,127,Samples/VD Pulse Smoke Strings 54 123.wav
+Smoke Strings,55,55,55,1,38,Samples/VD Smoke Strings 55 36.wav
+Smoke Strings,55,55,55,39,49,Samples/VD Pulse Smoke Strings 55 36.wav
+Smoke Strings,55,55,55,50,61,Samples/VD Smoke Strings 55 59.wav
+Smoke Strings,55,55,55,62,70,Samples/VD Pulse Smoke Strings 55 59.wav
+Smoke Strings,55,55,55,71,80,Samples/VD Smoke Strings 55 78.wav
+Smoke Strings,55,55,55,81,88,Samples/VD Pulse Smoke Strings 55 78.wav
+Smoke Strings,55,55,55,89,96,Samples/VD Smoke Strings 55 94.wav
+Smoke Strings,55,55,55,97,103,Samples/VD Pulse Smoke Strings 55 94.wav
+Smoke Strings,55,55,55,104,110,Samples/VD Smoke Strings 55 108.wav
+Smoke Strings,55,55,55,111,117,Samples/VD Pulse Smoke Strings 55 108.wav
+Smoke Strings,55,55,55,118,125,Samples/VD Smoke Strings 55 123.wav
+Smoke Strings,55,55,55,126,127,Samples/VD Pulse Smoke Strings 55 123.wav
+Smoke Strings,56,56,56,1,38,Samples/VD Smoke Strings 56 36.wav
+Smoke Strings,56,56,56,39,49,Samples/VD Pulse Smoke Strings 56 36.wav
+Smoke Strings,56,56,56,50,61,Samples/VD Smoke Strings 56 59.wav
+Smoke Strings,56,56,56,62,70,Samples/VD Pulse Smoke Strings 56 59.wav
+Smoke Strings,56,56,56,71,80,Samples/VD Smoke Strings 56 78.wav
+Smoke Strings,56,56,56,81,88,Samples/VD Pulse Smoke Strings 56 78.wav
+Smoke Strings,56,56,56,89,96,Samples/VD Smoke Strings 56 94.wav
+Smoke Strings,56,56,56,97,103,Samples/VD Pulse Smoke Strings 56 94.wav
+Smoke Strings,56,56,56,104,110,Samples/VD Smoke Strings 56 108.wav
+Smoke Strings,56,56,56,111,117,Samples/VD Pulse Smoke Strings 56 108.wav
+Smoke Strings,56,56,56,118,125,Samples/VD Smoke Strings 56 123.wav
+Smoke Strings,56,56,56,126,127,Samples/VD Pulse Smoke Strings 56 123.wav
+Smoke Strings,57,57,57,1,38,Samples/VD Smoke Strings 57 36.wav
+Smoke Strings,57,57,57,39,49,Samples/VD Pulse Smoke Strings 57 36.wav
+Smoke Strings,57,57,57,50,61,Samples/VD Smoke Strings 57 59.wav
+Smoke Strings,57,57,57,62,70,Samples/VD Pulse Smoke Strings 57 59.wav
+Smoke Strings,57,57,57,71,80,Samples/VD Smoke Strings 57 78.wav
+Smoke Strings,57,57,57,81,88,Samples/VD Pulse Smoke Strings 57 78.wav
+Smoke Strings,57,57,57,89,96,Samples/VD Smoke Strings 57 94.wav
+Smoke Strings,57,57,57,97,103,Samples/VD Pulse Smoke Strings 57 94.wav
+Smoke Strings,57,57,57,104,110,Samples/VD Smoke Strings 57 108.wav
+Smoke Strings,57,57,57,111,117,Samples/VD Pulse Smoke Strings 57 108.wav
+Smoke Strings,57,57,57,118,125,Samples/VD Smoke Strings 57 123.wav
+Smoke Strings,57,57,57,126,127,Samples/VD Pulse Smoke Strings 57 123.wav
+Smoke Strings,58,58,58,1,38,Samples/VD Smoke Strings 58 36.wav
+Smoke Strings,58,58,58,39,49,Samples/VD Pulse Smoke Strings 58 36.wav
+Smoke Strings,58,58,58,50,61,Samples/VD Smoke Strings 58 59.wav
+Smoke Strings,58,58,58,62,70,Samples/VD Pulse Smoke Strings 58 59.wav
+Smoke Strings,58,58,58,71,80,Samples/VD Smoke Strings 58 78.wav
+Smoke Strings,58,58,58,81,88,Samples/VD Pulse Smoke Strings 58 78.wav
+Smoke Strings,58,58,58,89,96,Samples/VD Smoke Strings 58 94.wav
+Smoke Strings,58,58,58,97,103,Samples/VD Pulse Smoke Strings 58 94.wav
+Smoke Strings,58,58,58,104,110,Samples/VD Smoke Strings 58 108.wav
+Smoke Strings,58,58,58,111,117,Samples/VD Pulse Smoke Strings 58 108.wav
+Smoke Strings,58,58,58,118,125,Samples/VD Smoke Strings 58 123.wav
+Smoke Strings,58,58,58,126,127,Samples/VD Pulse Smoke Strings 58 123.wav
+Smoke Strings,59,59,59,1,38,Samples/VD Smoke Strings 59 36.wav
+Smoke Strings,59,59,59,39,49,Samples/VD Pulse Smoke Strings 59 36.wav
+Smoke Strings,59,59,59,50,61,Samples/VD Smoke Strings 59 59.wav
+Smoke Strings,59,59,59,62,70,Samples/VD Pulse Smoke Strings 59 59.wav
+Smoke Strings,59,59,59,71,80,Samples/VD Smoke Strings 59 78.wav
+Smoke Strings,59,59,59,81,88,Samples/VD Pulse Smoke Strings 59 78.wav
+Smoke Strings,59,59,59,89,96,Samples/VD Smoke Strings 59 94.wav
+Smoke Strings,59,59,59,97,103,Samples/VD Pulse Smoke Strings 59 94.wav
+Smoke Strings,59,59,59,104,110,Samples/VD Smoke Strings 59 108.wav
+Smoke Strings,59,59,59,111,117,Samples/VD Pulse Smoke Strings 59 108.wav
+Smoke Strings,59,59,59,118,125,Samples/VD Smoke Strings 59 123.wav
+Smoke Strings,59,59,59,126,127,Samples/VD Pulse Smoke Strings 59 123.wav
+Smoke Strings,60,60,60,1,38,Samples/VD Smoke Strings 60 36.wav
+Smoke Strings,60,60,60,39,49,Samples/VD Pulse Smoke Strings 60 36.wav
+Smoke Strings,60,60,60,50,61,Samples/VD Smoke Strings 60 59.wav
+Smoke Strings,60,60,60,62,70,Samples/VD Pulse Smoke Strings 60 59.wav
+Smoke Strings,60,60,60,71,80,Samples/VD Smoke Strings 60 78.wav
+Smoke Strings,60,60,60,81,88,Samples/VD Pulse Smoke Strings 60 78.wav
+Smoke Strings,60,60,60,89,96,Samples/VD Smoke Strings 60 94.wav
+Smoke Strings,60,60,60,97,103,Samples/VD Pulse Smoke Strings 60 94.wav
+Smoke Strings,60,60,60,104,110,Samples/VD Smoke Strings 60 108.wav
+Smoke Strings,60,60,60,111,117,Samples/VD Pulse Smoke Strings 60 108.wav
+Smoke Strings,60,60,60,118,125,Samples/VD Smoke Strings 60 123.wav
+Smoke Strings,60,60,60,126,127,Samples/VD Pulse Smoke Strings 60 123.wav
+Smoke Strings,61,61,61,1,38,Samples/VD Smoke Strings 61 36.wav
+Smoke Strings,61,61,61,39,49,Samples/VD Pulse Smoke Strings 61 36.wav
+Smoke Strings,61,61,61,50,61,Samples/VD Smoke Strings 61 59.wav
+Smoke Strings,61,61,61,62,70,Samples/VD Pulse Smoke Strings 61 59.wav
+Smoke Strings,61,61,61,71,80,Samples/VD Smoke Strings 61 78.wav
+Smoke Strings,61,61,61,81,88,Samples/VD Pulse Smoke Strings 61 78.wav
+Smoke Strings,61,61,61,89,96,Samples/VD Smoke Strings 61 94.wav
+Smoke Strings,61,61,61,97,103,Samples/VD Pulse Smoke Strings 61 94.wav
+Smoke Strings,61,61,61,104,110,Samples/VD Smoke Strings 61 108.wav
+Smoke Strings,61,61,61,111,117,Samples/VD Pulse Smoke Strings 61 108.wav
+Smoke Strings,61,61,61,118,125,Samples/VD Smoke Strings 61 123.wav
+Smoke Strings,61,61,61,126,127,Samples/VD Pulse Smoke Strings 61 123.wav
+Smoke Strings,62,62,62,1,38,Samples/VD Smoke Strings 62 36.wav
+Smoke Strings,62,62,62,39,49,Samples/VD Pulse Smoke Strings 62 36.wav
+Smoke Strings,62,62,62,50,61,Samples/VD Smoke Strings 62 59.wav
+Smoke Strings,62,62,62,62,70,Samples/VD Pulse Smoke Strings 62 59.wav
+Smoke Strings,62,62,62,71,80,Samples/VD Smoke Strings 62 78.wav
+Smoke Strings,62,62,62,81,88,Samples/VD Pulse Smoke Strings 62 78.wav
+Smoke Strings,62,62,62,89,96,Samples/VD Smoke Strings 62 94.wav
+Smoke Strings,62,62,62,97,103,Samples/VD Pulse Smoke Strings 62 94.wav
+Smoke Strings,62,62,62,104,110,Samples/VD Smoke Strings 62 108.wav
+Smoke Strings,62,62,62,111,117,Samples/VD Pulse Smoke Strings 62 108.wav
+Smoke Strings,62,62,62,118,125,Samples/VD Smoke Strings 62 123.wav
+Smoke Strings,62,62,62,126,127,Samples/VD Pulse Smoke Strings 62 123.wav
+Smoke Strings,63,63,63,1,38,Samples/VD Smoke Strings 63 36.wav
+Smoke Strings,63,63,63,39,49,Samples/VD Pulse Smoke Strings 63 36.wav
+Smoke Strings,63,63,63,50,61,Samples/VD Smoke Strings 63 59.wav
+Smoke Strings,63,63,63,62,70,Samples/VD Pulse Smoke Strings 63 59.wav
+Smoke Strings,63,63,63,71,80,Samples/VD Smoke Strings 63 78.wav
+Smoke Strings,63,63,63,81,88,Samples/VD Pulse Smoke Strings 63 78.wav
+Smoke Strings,63,63,63,89,96,Samples/VD Smoke Strings 63 94.wav
+Smoke Strings,63,63,63,97,103,Samples/VD Pulse Smoke Strings 63 94.wav
+Smoke Strings,63,63,63,104,110,Samples/VD Smoke Strings 63 108.wav
+Smoke Strings,63,63,63,111,117,Samples/VD Pulse Smoke Strings 63 108.wav
+Smoke Strings,63,63,63,118,125,Samples/VD Smoke Strings 63 123.wav
+Smoke Strings,63,63,63,126,127,Samples/VD Pulse Smoke Strings 63 123.wav
+Smoke Strings,64,64,64,1,38,Samples/VD Smoke Strings 64 36.wav
+Smoke Strings,64,64,64,39,49,Samples/VD Pulse Smoke Strings 64 36.wav
+Smoke Strings,64,64,64,50,61,Samples/VD Smoke Strings 64 59.wav
+Smoke Strings,64,64,64,62,70,Samples/VD Pulse Smoke Strings 64 59.wav
+Smoke Strings,64,64,64,71,80,Samples/VD Smoke Strings 64 78.wav
+Smoke Strings,64,64,64,81,88,Samples/VD Pulse Smoke Strings 64 78.wav
+Smoke Strings,64,64,64,89,96,Samples/VD Smoke Strings 64 94.wav
+Smoke Strings,64,64,64,97,103,Samples/VD Pulse Smoke Strings 64 94.wav
+Smoke Strings,64,64,64,104,110,Samples/VD Smoke Strings 64 108.wav
+Smoke Strings,64,64,64,111,117,Samples/VD Pulse Smoke Strings 64 108.wav
+Smoke Strings,64,64,64,118,125,Samples/VD Smoke Strings 64 123.wav
+Smoke Strings,64,64,64,126,127,Samples/VD Pulse Smoke Strings 64 123.wav
+Smoke Strings,65,65,65,1,38,Samples/VD Smoke Strings 65 36.wav
+Smoke Strings,65,65,65,39,49,Samples/VD Pulse Smoke Strings 65 36.wav
+Smoke Strings,65,65,65,50,61,Samples/VD Smoke Strings 65 59.wav
+Smoke Strings,65,65,65,62,70,Samples/VD Pulse Smoke Strings 65 59.wav
+Smoke Strings,65,65,65,71,80,Samples/VD Smoke Strings 65 78.wav
+Smoke Strings,65,65,65,81,88,Samples/VD Pulse Smoke Strings 65 78.wav
+Smoke Strings,65,65,65,89,96,Samples/VD Smoke Strings 65 94.wav
+Smoke Strings,65,65,65,97,103,Samples/VD Pulse Smoke Strings 65 94.wav
+Smoke Strings,65,65,65,104,110,Samples/VD Smoke Strings 65 108.wav
+Smoke Strings,65,65,65,111,117,Samples/VD Pulse Smoke Strings 65 108.wav
+Smoke Strings,65,65,65,118,125,Samples/VD Smoke Strings 65 123.wav
+Smoke Strings,65,65,65,126,127,Samples/VD Pulse Smoke Strings 65 123.wav
+Smoke Strings,66,66,66,1,38,Samples/VD Smoke Strings 66 36.wav
+Smoke Strings,66,66,66,39,49,Samples/VD Pulse Smoke Strings 66 36.wav
+Smoke Strings,66,66,66,50,61,Samples/VD Smoke Strings 66 59.wav
+Smoke Strings,66,66,66,62,70,Samples/VD Pulse Smoke Strings 66 59.wav
+Smoke Strings,66,66,66,71,80,Samples/VD Smoke Strings 66 78.wav
+Smoke Strings,66,66,66,81,88,Samples/VD Pulse Smoke Strings 66 78.wav
+Smoke Strings,66,66,66,89,96,Samples/VD Smoke Strings 66 94.wav
+Smoke Strings,66,66,66,97,103,Samples/VD Pulse Smoke Strings 66 94.wav
+Smoke Strings,66,66,66,104,110,Samples/VD Smoke Strings 66 108.wav
+Smoke Strings,66,66,66,111,117,Samples/VD Pulse Smoke Strings 66 108.wav
+Smoke Strings,66,66,66,118,125,Samples/VD Smoke Strings 66 123.wav
+Smoke Strings,66,66,66,126,127,Samples/VD Pulse Smoke Strings 66 123.wav
+Smoke Strings,67,67,67,1,38,Samples/VD Smoke Strings 67 36.wav
+Smoke Strings,67,67,67,39,49,Samples/VD Pulse Smoke Strings 67 36.wav
+Smoke Strings,67,67,67,50,61,Samples/VD Smoke Strings 67 59.wav
+Smoke Strings,67,67,67,62,70,Samples/VD Pulse Smoke Strings 67 59.wav
+Smoke Strings,67,67,67,71,80,Samples/VD Smoke Strings 67 78.wav
+Smoke Strings,67,67,67,81,88,Samples/VD Pulse Smoke Strings 67 78.wav
+Smoke Strings,67,67,67,89,96,Samples/VD Smoke Strings 67 94.wav
+Smoke Strings,67,67,67,97,103,Samples/VD Pulse Smoke Strings 67 94.wav
+Smoke Strings,67,67,67,104,110,Samples/VD Smoke Strings 67 108.wav
+Smoke Strings,67,67,67,111,117,Samples/VD Pulse Smoke Strings 67 108.wav
+Smoke Strings,67,67,67,118,125,Samples/VD Smoke Strings 67 123.wav
+Smoke Strings,67,67,67,126,127,Samples/VD Pulse Smoke Strings 67 123.wav
+Smoke Strings,68,68,68,1,38,Samples/VD Smoke Strings 68 36.wav
+Smoke Strings,68,68,68,39,49,Samples/VD Pulse Smoke Strings 68 36.wav
+Smoke Strings,68,68,68,50,61,Samples/VD Smoke Strings 68 59.wav
+Smoke Strings,68,68,68,62,70,Samples/VD Pulse Smoke Strings 68 59.wav
+Smoke Strings,68,68,68,71,80,Samples/VD Smoke Strings 68 78.wav
+Smoke Strings,68,68,68,81,88,Samples/VD Pulse Smoke Strings 68 78.wav
+Smoke Strings,68,68,68,89,96,Samples/VD Smoke Strings 68 94.wav
+Smoke Strings,68,68,68,97,103,Samples/VD Pulse Smoke Strings 68 94.wav
+Smoke Strings,68,68,68,104,110,Samples/VD Smoke Strings 68 108.wav
+Smoke Strings,68,68,68,111,117,Samples/VD Pulse Smoke Strings 68 108.wav
+Smoke Strings,68,68,68,118,125,Samples/VD Smoke Strings 68 123.wav
+Smoke Strings,68,68,68,126,127,Samples/VD Pulse Smoke Strings 68 123.wav
+Smoke Strings,69,69,69,1,38,Samples/VD Smoke Strings 69 36.wav
+Smoke Strings,69,69,69,39,49,Samples/VD Pulse Smoke Strings 69 36.wav
+Smoke Strings,69,69,69,50,61,Samples/VD Smoke Strings 69 59.wav
+Smoke Strings,69,69,69,62,70,Samples/VD Pulse Smoke Strings 69 59.wav
+Smoke Strings,69,69,69,71,80,Samples/VD Smoke Strings 69 78.wav
+Smoke Strings,69,69,69,81,88,Samples/VD Pulse Smoke Strings 69 78.wav
+Smoke Strings,69,69,69,89,96,Samples/VD Smoke Strings 69 94.wav
+Smoke Strings,69,69,69,97,103,Samples/VD Pulse Smoke Strings 69 94.wav
+Smoke Strings,69,69,69,104,110,Samples/VD Smoke Strings 69 108.wav
+Smoke Strings,69,69,69,111,117,Samples/VD Pulse Smoke Strings 69 108.wav
+Smoke Strings,69,69,69,118,125,Samples/VD Smoke Strings 69 123.wav
+Smoke Strings,69,69,69,126,127,Samples/VD Pulse Smoke Strings 69 123.wav
+Smoke Strings,70,70,70,1,38,Samples/VD Smoke Strings 70 36.wav
+Smoke Strings,70,70,70,39,49,Samples/VD Pulse Smoke Strings 70 36.wav
+Smoke Strings,70,70,70,50,61,Samples/VD Smoke Strings 70 59.wav
+Smoke Strings,70,70,70,62,70,Samples/VD Pulse Smoke Strings 70 59.wav
+Smoke Strings,70,70,70,71,80,Samples/VD Smoke Strings 70 78.wav
+Smoke Strings,70,70,70,81,88,Samples/VD Pulse Smoke Strings 70 78.wav
+Smoke Strings,70,70,70,89,96,Samples/VD Smoke Strings 70 94.wav
+Smoke Strings,70,70,70,97,103,Samples/VD Pulse Smoke Strings 70 94.wav
+Smoke Strings,70,70,70,104,110,Samples/VD Smoke Strings 70 108.wav
+Smoke Strings,70,70,70,111,117,Samples/VD Pulse Smoke Strings 70 108.wav
+Smoke Strings,70,70,70,118,125,Samples/VD Smoke Strings 70 123.wav
+Smoke Strings,70,70,70,126,127,Samples/VD Pulse Smoke Strings 70 123.wav
+Smoke Strings,71,71,71,1,38,Samples/VD Smoke Strings 71 36.wav
+Smoke Strings,71,71,71,39,49,Samples/VD Pulse Smoke Strings 71 36.wav
+Smoke Strings,71,71,71,50,61,Samples/VD Smoke Strings 71 59.wav
+Smoke Strings,71,71,71,62,70,Samples/VD Pulse Smoke Strings 71 59.wav
+Smoke Strings,71,71,71,71,80,Samples/VD Smoke Strings 71 78.wav
+Smoke Strings,71,71,71,81,88,Samples/VD Pulse Smoke Strings 71 78.wav
+Smoke Strings,71,71,71,89,96,Samples/VD Smoke Strings 71 94.wav
+Smoke Strings,71,71,71,97,103,Samples/VD Pulse Smoke Strings 71 94.wav
+Smoke Strings,71,71,71,104,110,Samples/VD Smoke Strings 71 108.wav
+Smoke Strings,71,71,71,111,117,Samples/VD Pulse Smoke Strings 71 108.wav
+Smoke Strings,71,71,71,118,125,Samples/VD Smoke Strings 71 123.wav
+Smoke Strings,71,71,71,126,127,Samples/VD Pulse Smoke Strings 71 123.wav
+Smoke Strings,72,72,72,1,38,Samples/VD Smoke Strings 72 36.wav
+Smoke Strings,72,72,72,39,49,Samples/VD Pulse Smoke Strings 72 36.wav
+Smoke Strings,72,72,72,50,61,Samples/VD Smoke Strings 72 59.wav
+Smoke Strings,72,72,72,62,70,Samples/VD Pulse Smoke Strings 72 59.wav
+Smoke Strings,72,72,72,71,80,Samples/VD Smoke Strings 72 78.wav
+Smoke Strings,72,72,72,81,88,Samples/VD Pulse Smoke Strings 72 78.wav
+Smoke Strings,72,72,72,89,96,Samples/VD Smoke Strings 72 94.wav
+Smoke Strings,72,72,72,97,103,Samples/VD Pulse Smoke Strings 72 94.wav
+Smoke Strings,72,72,72,104,110,Samples/VD Smoke Strings 72 108.wav
+Smoke Strings,72,72,72,111,117,Samples/VD Pulse Smoke Strings 72 108.wav
+Smoke Strings,72,72,72,118,125,Samples/VD Smoke Strings 72 123.wav
+Smoke Strings,72,72,72,126,127,Samples/VD Pulse Smoke Strings 72 123.wav
+Smoke Strings,73,73,73,1,38,Samples/VD Smoke Strings 73 36.wav
+Smoke Strings,73,73,73,39,49,Samples/VD Pulse Smoke Strings 73 36.wav
+Smoke Strings,73,73,73,50,61,Samples/VD Smoke Strings 73 59.wav
+Smoke Strings,73,73,73,62,70,Samples/VD Pulse Smoke Strings 73 59.wav
+Smoke Strings,73,73,73,71,80,Samples/VD Smoke Strings 73 78.wav
+Smoke Strings,73,73,73,81,88,Samples/VD Pulse Smoke Strings 73 78.wav
+Smoke Strings,73,73,73,89,96,Samples/VD Smoke Strings 73 94.wav
+Smoke Strings,73,73,73,97,103,Samples/VD Pulse Smoke Strings 73 94.wav
+Smoke Strings,73,73,73,104,110,Samples/VD Smoke Strings 73 108.wav
+Smoke Strings,73,73,73,111,117,Samples/VD Pulse Smoke Strings 73 108.wav
+Smoke Strings,73,73,73,118,125,Samples/VD Smoke Strings 73 123.wav
+Smoke Strings,73,73,73,126,127,Samples/VD Pulse Smoke Strings 73 123.wav
+Smoke Strings,74,74,74,1,38,Samples/VD Smoke Strings 74 36.wav
+Smoke Strings,74,74,74,39,49,Samples/VD Pulse Smoke Strings 74 36.wav
+Smoke Strings,74,74,74,50,61,Samples/VD Smoke Strings 74 59.wav
+Smoke Strings,74,74,74,62,70,Samples/VD Pulse Smoke Strings 74 59.wav
+Smoke Strings,74,74,74,71,80,Samples/VD Smoke Strings 74 78.wav
+Smoke Strings,74,74,74,81,88,Samples/VD Pulse Smoke Strings 74 78.wav
+Smoke Strings,74,74,74,89,96,Samples/VD Smoke Strings 74 94.wav
+Smoke Strings,74,74,74,97,103,Samples/VD Pulse Smoke Strings 74 94.wav
+Smoke Strings,74,74,74,104,110,Samples/VD Smoke Strings 74 108.wav
+Smoke Strings,74,74,74,111,117,Samples/VD Pulse Smoke Strings 74 108.wav
+Smoke Strings,74,74,74,118,125,Samples/VD Smoke Strings 74 123.wav
+Smoke Strings,74,74,74,126,127,Samples/VD Pulse Smoke Strings 74 123.wav
+Smoke Strings,75,75,75,1,38,Samples/VD Smoke Strings 75 36.wav
+Smoke Strings,75,75,75,39,49,Samples/VD Pulse Smoke Strings 75 36.wav
+Smoke Strings,75,75,75,50,61,Samples/VD Smoke Strings 75 59.wav
+Smoke Strings,75,75,75,62,70,Samples/VD Pulse Smoke Strings 75 59.wav
+Smoke Strings,75,75,75,71,80,Samples/VD Smoke Strings 75 78.wav
+Smoke Strings,75,75,75,81,88,Samples/VD Pulse Smoke Strings 75 78.wav
+Smoke Strings,75,75,75,89,96,Samples/VD Smoke Strings 75 94.wav
+Smoke Strings,75,75,75,97,103,Samples/VD Pulse Smoke Strings 75 94.wav
+Smoke Strings,75,75,75,104,110,Samples/VD Smoke Strings 75 108.wav
+Smoke Strings,75,75,75,111,117,Samples/VD Pulse Smoke Strings 75 108.wav
+Smoke Strings,75,75,75,118,125,Samples/VD Smoke Strings 75 123.wav
+Smoke Strings,75,75,75,126,127,Samples/VD Pulse Smoke Strings 75 123.wav
+Smoke Strings,76,76,76,1,38,Samples/VD Smoke Strings 76 36.wav
+Smoke Strings,76,76,76,39,49,Samples/VD Pulse Smoke Strings 76 36.wav
+Smoke Strings,76,76,76,50,61,Samples/VD Smoke Strings 76 59.wav
+Smoke Strings,76,76,76,62,70,Samples/VD Pulse Smoke Strings 76 59.wav
+Smoke Strings,76,76,76,71,80,Samples/VD Smoke Strings 76 78.wav
+Smoke Strings,76,76,76,81,88,Samples/VD Pulse Smoke Strings 76 78.wav
+Smoke Strings,76,76,76,89,96,Samples/VD Smoke Strings 76 94.wav
+Smoke Strings,76,76,76,97,103,Samples/VD Pulse Smoke Strings 76 94.wav
+Smoke Strings,76,76,76,104,110,Samples/VD Smoke Strings 76 108.wav
+Smoke Strings,76,76,76,111,117,Samples/VD Pulse Smoke Strings 76 108.wav
+Smoke Strings,76,76,76,118,125,Samples/VD Smoke Strings 76 123.wav
+Smoke Strings,76,76,76,126,127,Samples/VD Pulse Smoke Strings 76 123.wav
+Smoke Strings,77,77,77,1,38,Samples/VD Smoke Strings 77 36.wav
+Smoke Strings,77,77,77,39,49,Samples/VD Pulse Smoke Strings 77 36.wav
+Smoke Strings,77,77,77,50,61,Samples/VD Smoke Strings 77 59.wav
+Smoke Strings,77,77,77,62,70,Samples/VD Pulse Smoke Strings 77 59.wav
+Smoke Strings,77,77,77,71,80,Samples/VD Smoke Strings 77 78.wav
+Smoke Strings,77,77,77,81,88,Samples/VD Pulse Smoke Strings 77 78.wav
+Smoke Strings,77,77,77,89,96,Samples/VD Smoke Strings 77 94.wav
+Smoke Strings,77,77,77,97,103,Samples/VD Pulse Smoke Strings 77 94.wav
+Smoke Strings,77,77,77,104,110,Samples/VD Smoke Strings 77 108.wav
+Smoke Strings,77,77,77,111,117,Samples/VD Pulse Smoke Strings 77 108.wav
+Smoke Strings,77,77,77,118,125,Samples/VD Smoke Strings 77 123.wav
+Smoke Strings,77,77,77,126,127,Samples/VD Pulse Smoke Strings 77 123.wav
+Smoke Strings,78,78,78,1,38,Samples/VD Smoke Strings 78 36.wav
+Smoke Strings,78,78,78,39,49,Samples/VD Pulse Smoke Strings 78 36.wav
+Smoke Strings,78,78,78,50,61,Samples/VD Smoke Strings 78 59.wav
+Smoke Strings,78,78,78,62,70,Samples/VD Pulse Smoke Strings 78 59.wav
+Smoke Strings,78,78,78,71,80,Samples/VD Smoke Strings 78 78.wav
+Smoke Strings,78,78,78,81,88,Samples/VD Pulse Smoke Strings 78 78.wav
+Smoke Strings,78,78,78,89,96,Samples/VD Smoke Strings 78 94.wav
+Smoke Strings,78,78,78,97,103,Samples/VD Pulse Smoke Strings 78 94.wav
+Smoke Strings,78,78,78,104,110,Samples/VD Smoke Strings 78 108.wav
+Smoke Strings,78,78,78,111,117,Samples/VD Pulse Smoke Strings 78 108.wav
+Smoke Strings,78,78,78,118,125,Samples/VD Smoke Strings 78 123.wav
+Smoke Strings,78,78,78,126,127,Samples/VD Pulse Smoke Strings 78 123.wav
+Smoke Strings,79,79,79,1,38,Samples/VD Smoke Strings 79 36.wav
+Smoke Strings,79,79,79,39,49,Samples/VD Pulse Smoke Strings 79 36.wav
+Smoke Strings,79,79,79,50,61,Samples/VD Smoke Strings 79 59.wav
+Smoke Strings,79,79,79,62,70,Samples/VD Pulse Smoke Strings 79 59.wav
+Smoke Strings,79,79,79,71,80,Samples/VD Smoke Strings 79 78.wav
+Smoke Strings,79,79,79,81,88,Samples/VD Pulse Smoke Strings 79 78.wav
+Smoke Strings,79,79,79,89,96,Samples/VD Smoke Strings 79 94.wav
+Smoke Strings,79,79,79,97,103,Samples/VD Pulse Smoke Strings 79 94.wav
+Smoke Strings,79,79,79,104,110,Samples/VD Smoke Strings 79 108.wav
+Smoke Strings,79,79,79,111,117,Samples/VD Pulse Smoke Strings 79 108.wav
+Smoke Strings,79,79,79,118,125,Samples/VD Smoke Strings 79 123.wav
+Smoke Strings,79,79,79,126,127,Samples/VD Pulse Smoke Strings 79 123.wav
+Burning Air,60,60,60,1,65,Samples/VD Burning Air 60 55.wav
+Burning Air,60,60,60,66,85,Samples/VD Burning Air 60 76.wav
+Burning Air,60,60,60,86,105,Samples/VD Burning Air 60 94.wav
+Burning Air,60,60,60,106,127,Samples/VD Burning Air 60 117.wav
+Ghost Engine,28,28,28,1,79,Samples/VD Ghost Engine 28 66.wav
+Ghost Engine,28,28,28,80,105,Samples/VD Ghost Engine 28 93.wav
+Ghost Engine,28,28,28,106,127,Samples/VD Ghost Engine 28 117.wav
+Ghost Engine,35,35,35,1,79,Samples/VD Ghost Engine 35 66.wav
+Ghost Engine,35,35,35,80,105,Samples/VD Ghost Engine 35 93.wav
+Ghost Engine,35,35,35,106,127,Samples/VD Ghost Engine 35 117.wav
+Ghost Engine,40,40,40,1,79,Samples/VD Ghost Engine 40 66.wav
+Ghost Engine,40,40,40,80,105,Samples/VD Ghost Engine 40 93.wav
+Ghost Engine,40,40,40,106,127,Samples/VD Ghost Engine 40 117.wav
+Floodplain,24,24,24,1,53,Samples/VD Floodplain 24 41.wav
+Floodplain,24,24,24,54,79,Samples/VD Floodplain 24 66.wav
+Floodplain,24,24,24,80,105,Samples/VD Floodplain 24 93.wav
+Floodplain,24,24,24,106,127,Samples/VD Floodplain 24 117.wav
+Floodplain,26,26,26,1,53,Samples/VD Floodplain 26 41.wav
+Floodplain,26,26,26,54,79,Samples/VD Floodplain 26 66.wav
+Floodplain,26,26,26,80,105,Samples/VD Floodplain 26 93.wav
+Floodplain,26,26,26,106,127,Samples/VD Floodplain 26 117.wav
+Floodplain,28,28,28,1,53,Samples/VD Floodplain 28 41.wav
+Floodplain,28,28,28,54,79,Samples/VD Floodplain 28 66.wav
+Floodplain,28,28,28,80,105,Samples/VD Floodplain 28 93.wav
+Floodplain,28,28,28,106,127,Samples/VD Floodplain 28 117.wav
+Floodplain,29,29,29,1,53,Samples/VD Floodplain 29 41.wav
+Floodplain,29,29,29,54,79,Samples/VD Floodplain 29 66.wav
+Floodplain,29,29,29,80,105,Samples/VD Floodplain 29 93.wav
+Floodplain,29,29,29,106,127,Samples/VD Floodplain 29 117.wav
+Floodplain,33,33,33,1,53,Samples/VD Floodplain 33 41.wav
+Floodplain,33,33,33,54,79,Samples/VD Floodplain 33 66.wav
+Floodplain,33,33,33,80,105,Samples/VD Floodplain 33 93.wav
+Floodplain,33,33,33,106,127,Samples/VD Floodplain 33 117.wav
+Floodplain,35,35,35,1,53,Samples/VD Floodplain 35 41.wav
+Floodplain,35,35,35,54,79,Samples/VD Floodplain 35 66.wav
+Floodplain,35,35,35,80,105,Samples/VD Floodplain 35 93.wav
+Floodplain,35,35,35,106,127,Samples/VD Floodplain 35 117.wav
+Heat Bloom,60,60,60,1,65,Samples/VD Heat Bloom 60 55.wav
+Heat Bloom,60,60,60,66,85,Samples/VD Heat Bloom 60 76.wav
+Heat Bloom,60,60,60,86,105,Samples/VD Heat Bloom 60 94.wav
+Heat Bloom,60,60,60,106,127,Samples/VD Heat Bloom 60 117.wav
+Static Surge,58,58,58,1,63,Samples/VD Static Surge 58 52.wav
+Static Surge,58,58,58,64,85,Samples/VD Static Surge 58 74.wav
+Static Surge,58,58,58,86,109,Samples/VD Static Surge 58 97.wav
+Static Surge,58,58,58,110,127,Samples/VD Static Surge 58 122.wav
+Static Surge,60,60,60,1,63,Samples/VD Static Surge 60 52.wav
+Static Surge,60,60,60,64,85,Samples/VD Static Surge 60 74.wav
+Static Surge,60,60,60,86,109,Samples/VD Static Surge 60 97.wav
+Static Surge,60,60,60,110,127,Samples/VD Static Surge 60 122.wav
+Ruin,40,40,40,1,127,Samples/VD Ruin 40 112.wav
+Flyby,60,60,60,1,127,Samples/VD Flyby 60.wav
+Flyby,61,61,61,1,127,Samples/VD Flyby 61.wav
+Flyby,62,62,62,1,127,Samples/VD Flyby 62.wav
+Flyby,63,63,63,1,127,Samples/VD Flyby 63.wav
+Halation,57,57,57,1,35,Samples/VD Halation 57 28.wav
+Halation,57,57,57,36,49,Samples/VD Halation 57 42.wav
+Halation,57,57,57,50,63,Samples/VD Halation 57 56.wav
+Halation,57,57,57,64,77,Samples/VD Halation 57 70.wav
+Halation,57,57,57,78,91,Samples/VD Halation 57 84.wav
+Halation,57,57,57,92,105,Samples/VD Halation 57 98.wav
+Halation,57,57,57,106,118,Samples/VD Halation 57 112.wav
+Halation,57,57,57,119,127,Samples/VD Halation 57 124.wav
+Halation,58,58,58,1,35,Samples/VD Halation 58 28.wav
+Halation,58,58,58,36,49,Samples/VD Halation 58 42.wav
+Halation,58,58,58,50,63,Samples/VD Halation 58 56.wav
+Halation,58,58,58,64,77,Samples/VD Halation 58 70.wav
+Halation,58,58,58,78,91,Samples/VD Halation 58 84.wav
+Halation,58,58,58,92,105,Samples/VD Halation 58 98.wav
+Halation,58,58,58,106,118,Samples/VD Halation 58 112.wav
+Halation,58,58,58,119,127,Samples/VD Halation 58 124.wav
+Halation,59,59,59,1,35,Samples/VD Halation 59 28.wav
+Halation,59,59,59,36,49,Samples/VD Halation 59 42.wav
+Halation,59,59,59,50,63,Samples/VD Halation 59 56.wav
+Halation,59,59,59,64,77,Samples/VD Halation 59 70.wav
+Halation,59,59,59,78,91,Samples/VD Halation 59 84.wav
+Halation,59,59,59,92,105,Samples/VD Halation 59 98.wav
+Halation,59,59,59,106,118,Samples/VD Halation 59 112.wav
+Halation,59,59,59,119,127,Samples/VD Halation 59 124.wav
+Halation,60,60,60,1,35,Samples/VD Halation 60 28.wav
+Halation,60,60,60,36,49,Samples/VD Halation 60 42.wav
+Halation,60,60,60,50,63,Samples/VD Halation 60 56.wav
+Halation,60,60,60,64,77,Samples/VD Halation 60 70.wav
+Halation,60,60,60,78,91,Samples/VD Halation 60 84.wav
+Halation,60,60,60,92,105,Samples/VD Halation 60 98.wav
+Halation,60,60,60,106,118,Samples/VD Halation 60 112.wav
+Halation,60,60,60,119,127,Samples/VD Halation 60 124.wav
+Halation,61,61,61,1,35,Samples/VD Halation 61 28.wav
+Halation,61,61,61,36,49,Samples/VD Halation 61 42.wav
+Halation,61,61,61,50,63,Samples/VD Halation 61 56.wav
+Halation,61,61,61,64,77,Samples/VD Halation 61 70.wav
+Halation,61,61,61,78,91,Samples/VD Halation 61 84.wav
+Halation,61,61,61,92,105,Samples/VD Halation 61 98.wav
+Halation,61,61,61,106,118,Samples/VD Halation 61 112.wav
+Halation,61,61,61,119,127,Samples/VD Halation 61 124.wav
+Halation,62,62,62,1,35,Samples/VD Halation 62 28.wav
+Halation,62,62,62,36,49,Samples/VD Halation 62 42.wav
+Halation,62,62,62,50,63,Samples/VD Halation 62 56.wav
+Halation,62,62,62,64,77,Samples/VD Halation 62 70.wav
+Halation,62,62,62,78,91,Samples/VD Halation 62 84.wav
+Halation,62,62,62,92,105,Samples/VD Halation 62 98.wav
+Halation,62,62,62,106,118,Samples/VD Halation 62 112.wav
+Halation,62,62,62,119,127,Samples/VD Halation 62 124.wav
+Halation,63,63,63,1,35,Samples/VD Halation 63 28.wav
+Halation,63,63,63,36,49,Samples/VD Halation 63 42.wav
+Halation,63,63,63,50,63,Samples/VD Halation 63 56.wav
+Halation,63,63,63,64,77,Samples/VD Halation 63 70.wav
+Halation,63,63,63,78,91,Samples/VD Halation 63 84.wav
+Halation,63,63,63,92,105,Samples/VD Halation 63 98.wav
+Halation,63,63,63,106,118,Samples/VD Halation 63 112.wav
+Halation,63,63,63,119,127,Samples/VD Halation 63 124.wav
+Halation,64,64,64,1,35,Samples/VD Halation 64 28.wav
+Halation,64,64,64,36,49,Samples/VD Halation 64 42.wav
+Halation,64,64,64,50,63,Samples/VD Halation 64 56.wav
+Halation,64,64,64,64,77,Samples/VD Halation 64 70.wav
+Halation,64,64,64,78,91,Samples/VD Halation 64 84.wav
+Halation,64,64,64,92,105,Samples/VD Halation 64 98.wav
+Halation,64,64,64,106,118,Samples/VD Halation 64 112.wav
+Halation,64,64,64,119,127,Samples/VD Halation 64 124.wav
+Halation,65,65,65,1,35,Samples/VD Halation 65 28.wav
+Halation,65,65,65,36,49,Samples/VD Halation 65 42.wav
+Halation,65,65,65,50,63,Samples/VD Halation 65 56.wav
+Halation,65,65,65,64,77,Samples/VD Halation 65 70.wav
+Halation,65,65,65,78,91,Samples/VD Halation 65 84.wav
+Halation,65,65,65,92,105,Samples/VD Halation 65 98.wav
+Halation,65,65,65,106,118,Samples/VD Halation 65 112.wav
+Halation,65,65,65,119,127,Samples/VD Halation 65 124.wav
+Halation,66,66,66,1,35,Samples/VD Halation 66 28.wav
+Halation,66,66,66,36,49,Samples/VD Halation 66 42.wav
+Halation,66,66,66,50,63,Samples/VD Halation 66 56.wav
+Halation,66,66,66,64,77,Samples/VD Halation 66 70.wav
+Halation,66,66,66,78,91,Samples/VD Halation 66 84.wav
+Halation,66,66,66,92,105,Samples/VD Halation 66 98.wav
+Halation,66,66,66,106,118,Samples/VD Halation 66 112.wav
+Halation,66,66,66,119,127,Samples/VD Halation 66 124.wav
+Halation,67,67,67,1,35,Samples/VD Halation 67 28.wav
+Halation,67,67,67,36,49,Samples/VD Halation 67 42.wav
+Halation,67,67,67,50,63,Samples/VD Halation 67 56.wav
+Halation,67,67,67,64,77,Samples/VD Halation 67 70.wav
+Halation,67,67,67,78,91,Samples/VD Halation 67 84.wav
+Halation,67,67,67,92,105,Samples/VD Halation 67 98.wav
+Halation,67,67,67,106,118,Samples/VD Halation 67 112.wav
+Halation,67,67,67,119,127,Samples/VD Halation 67 124.wav
+Halation,68,68,68,1,35,Samples/VD Halation 68 28.wav
+Halation,68,68,68,36,49,Samples/VD Halation 68 42.wav
+Halation,68,68,68,50,63,Samples/VD Halation 68 56.wav
+Halation,68,68,68,64,77,Samples/VD Halation 68 70.wav
+Halation,68,68,68,78,91,Samples/VD Halation 68 84.wav
+Halation,68,68,68,92,105,Samples/VD Halation 68 98.wav
+Halation,68,68,68,106,118,Samples/VD Halation 68 112.wav
+Halation,68,68,68,119,127,Samples/VD Halation 68 124.wav
+Halation,69,69,69,1,35,Samples/VD Halation 69 28.wav
+Halation,69,69,69,36,49,Samples/VD Halation 69 42.wav
+Halation,69,69,69,50,63,Samples/VD Halation 69 56.wav
+Halation,69,69,69,64,77,Samples/VD Halation 69 70.wav
+Halation,69,69,69,78,91,Samples/VD Halation 69 84.wav
+Halation,69,69,69,92,105,Samples/VD Halation 69 98.wav
+Halation,69,69,69,106,118,Samples/VD Halation 69 112.wav
+Halation,69,69,69,119,127,Samples/VD Halation 69 124.wav
+Halation,70,70,70,1,35,Samples/VD Halation 70 28.wav
+Halation,70,70,70,36,49,Samples/VD Halation 70 42.wav
+Halation,70,70,70,50,63,Samples/VD Halation 70 56.wav
+Halation,70,70,70,64,77,Samples/VD Halation 70 70.wav
+Halation,70,70,70,78,91,Samples/VD Halation 70 84.wav
+Halation,70,70,70,92,105,Samples/VD Halation 70 98.wav
+Halation,70,70,70,106,118,Samples/VD Halation 70 112.wav
+Halation,70,70,70,119,127,Samples/VD Halation 70 124.wav
+Halation,71,71,71,1,35,Samples/VD Halation 71 28.wav
+Halation,71,71,71,36,49,Samples/VD Halation 71 42.wav
+Halation,71,71,71,50,63,Samples/VD Halation 71 56.wav
+Halation,71,71,71,64,77,Samples/VD Halation 71 70.wav
+Halation,71,71,71,78,91,Samples/VD Halation 71 84.wav
+Halation,71,71,71,92,105,Samples/VD Halation 71 98.wav
+Halation,71,71,71,106,118,Samples/VD Halation 71 112.wav
+Halation,71,71,71,119,127,Samples/VD Halation 71 124.wav
+Halation,72,72,72,1,35,Samples/VD Halation 72 28.wav
+Halation,72,72,72,36,49,Samples/VD Halation 72 42.wav
+Halation,72,72,72,50,63,Samples/VD Halation 72 56.wav
+Halation,72,72,72,64,77,Samples/VD Halation 72 70.wav
+Halation,72,72,72,78,91,Samples/VD Halation 72 84.wav
+Halation,72,72,72,92,105,Samples/VD Halation 72 98.wav
+Halation,72,72,72,106,118,Samples/VD Halation 72 112.wav
+Halation,72,72,72,119,127,Samples/VD Halation 72 124.wav
+Halation,73,73,73,1,35,Samples/VD Halation 73 28.wav
+Halation,73,73,73,36,49,Samples/VD Halation 73 42.wav
+Halation,73,73,73,50,63,Samples/VD Halation 73 56.wav
+Halation,73,73,73,64,77,Samples/VD Halation 73 70.wav
+Halation,73,73,73,78,91,Samples/VD Halation 73 84.wav
+Halation,73,73,73,92,105,Samples/VD Halation 73 98.wav
+Halation,73,73,73,106,118,Samples/VD Halation 73 112.wav
+Halation,73,73,73,119,127,Samples/VD Halation 73 124.wav
+Halation,74,74,74,1,35,Samples/VD Halation 74 28.wav
+Halation,74,74,74,36,49,Samples/VD Halation 74 42.wav
+Halation,74,74,74,50,63,Samples/VD Halation 74 56.wav
+Halation,74,74,74,64,77,Samples/VD Halation 74 70.wav
+Halation,74,74,74,78,91,Samples/VD Halation 74 84.wav
+Halation,74,74,74,92,105,Samples/VD Halation 74 98.wav
+Halation,74,74,74,106,118,Samples/VD Halation 74 112.wav
+Halation,74,74,74,119,127,Samples/VD Halation 74 124.wav
+Halation,75,75,75,1,35,Samples/VD Halation 75 28.wav
+Halation,75,75,75,36,49,Samples/VD Halation 75 42.wav
+Halation,75,75,75,50,63,Samples/VD Halation 75 56.wav
+Halation,75,75,75,64,77,Samples/VD Halation 75 70.wav
+Halation,75,75,75,78,91,Samples/VD Halation 75 84.wav
+Halation,75,75,75,92,105,Samples/VD Halation 75 98.wav
+Halation,75,75,75,106,118,Samples/VD Halation 75 112.wav
+Halation,75,75,75,119,127,Samples/VD Halation 75 124.wav
+Halation,76,76,76,1,35,Samples/VD Halation 76 28.wav
+Halation,76,76,76,36,49,Samples/VD Halation 76 42.wav
+Halation,76,76,76,50,63,Samples/VD Halation 76 56.wav
+Halation,76,76,76,64,77,Samples/VD Halation 76 70.wav
+Halation,76,76,76,78,91,Samples/VD Halation 76 84.wav
+Halation,76,76,76,92,105,Samples/VD Halation 76 98.wav
+Halation,76,76,76,106,118,Samples/VD Halation 76 112.wav
+Halation,76,76,76,119,127,Samples/VD Halation 76 124.wav
+Halation,77,77,77,1,35,Samples/VD Halation 77 28.wav
+Halation,77,77,77,36,49,Samples/VD Halation 77 42.wav
+Halation,77,77,77,50,63,Samples/VD Halation 77 56.wav
+Halation,77,77,77,64,77,Samples/VD Halation 77 70.wav
+Halation,77,77,77,78,91,Samples/VD Halation 77 84.wav
+Halation,77,77,77,92,105,Samples/VD Halation 77 98.wav
+Halation,77,77,77,106,118,Samples/VD Halation 77 112.wav
+Halation,77,77,77,119,127,Samples/VD Halation 77 124.wav
+Halation,78,78,78,1,35,Samples/VD Halation 78 28.wav
+Halation,78,78,78,36,49,Samples/VD Halation 78 42.wav
+Halation,78,78,78,50,63,Samples/VD Halation 78 56.wav
+Halation,78,78,78,64,77,Samples/VD Halation 78 70.wav
+Halation,78,78,78,78,91,Samples/VD Halation 78 84.wav
+Halation,78,78,78,92,105,Samples/VD Halation 78 98.wav
+Halation,78,78,78,106,118,Samples/VD Halation 78 112.wav
+Halation,78,78,78,119,127,Samples/VD Halation 78 124.wav
+Halation,79,79,79,1,35,Samples/VD Halation 79 28.wav
+Halation,79,79,79,36,49,Samples/VD Halation 79 42.wav
+Halation,79,79,79,50,63,Samples/VD Halation 79 56.wav
+Halation,79,79,79,64,77,Samples/VD Halation 79 70.wav
+Halation,79,79,79,78,91,Samples/VD Halation 79 84.wav
+Halation,79,79,79,92,105,Samples/VD Halation 79 98.wav
+Halation,79,79,79,106,118,Samples/VD Halation 79 112.wav
+Halation,79,79,79,119,127,Samples/VD Halation 79 124.wav
+Halation,80,80,80,1,35,Samples/VD Halation 80 28.wav
+Halation,80,80,80,36,49,Samples/VD Halation 80 42.wav
+Halation,80,80,80,50,63,Samples/VD Halation 80 56.wav
+Halation,80,80,80,64,77,Samples/VD Halation 80 70.wav
+Halation,80,80,80,78,91,Samples/VD Halation 80 84.wav
+Halation,80,80,80,92,105,Samples/VD Halation 80 98.wav
+Halation,80,80,80,106,118,Samples/VD Halation 80 112.wav
+Halation,80,80,80,119,127,Samples/VD Halation 80 124.wav
+Halation,81,81,81,1,35,Samples/VD Halation 81 28.wav
+Halation,81,81,81,36,49,Samples/VD Halation 81 42.wav
+Halation,81,81,81,50,63,Samples/VD Halation 81 56.wav
+Halation,81,81,81,64,77,Samples/VD Halation 81 70.wav
+Halation,81,81,81,78,91,Samples/VD Halation 81 84.wav
+Halation,81,81,81,92,105,Samples/VD Halation 81 98.wav
+Halation,81,81,81,106,118,Samples/VD Halation 81 112.wav
+Halation,81,81,81,119,127,Samples/VD Halation 81 124.wav
+Fracture,60,60,60,1,58,Samples/VD Fracture 60 44.wav
+Fracture,60,60,60,59,85,Samples/VD Fracture 60 73.wav
+Fracture,60,60,60,86,108,Samples/VD Fracture 60 98.wav
+Fracture,60,60,60,109,127,Samples/VD Fracture 60 119.wav
+Fracture,61,61,61,1,58,Samples/VD Fracture 61 44.wav
+Fracture,61,61,61,59,85,Samples/VD Fracture 61 73.wav
+Fracture,61,61,61,86,108,Samples/VD Fracture 61 98.wav
+Fracture,61,61,61,109,127,Samples/VD Fracture 61 119.wav
+Fracture,62,62,62,1,58,Samples/VD Fracture 62 44.wav
+Fracture,62,62,62,59,85,Samples/VD Fracture 62 73.wav
+Fracture,62,62,62,86,108,Samples/VD Fracture 62 98.wav
+Fracture,62,62,62,109,127,Samples/VD Fracture 62 119.wav
+Fracture,63,63,63,1,58,Samples/VD Fracture 63 44.wav
+Fracture,63,63,63,59,85,Samples/VD Fracture 63 73.wav
+Fracture,63,63,63,86,108,Samples/VD Fracture 63 98.wav
+Fracture,63,63,63,109,127,Samples/VD Fracture 63 119.wav
+Fracture,64,64,64,1,58,Samples/VD Fracture 64 44.wav
+Fracture,64,64,64,59,85,Samples/VD Fracture 64 73.wav
+Fracture,64,64,64,86,108,Samples/VD Fracture 64 98.wav
+Fracture,64,64,64,109,127,Samples/VD Fracture 64 119.wav
+Fracture,65,65,65,1,58,Samples/VD Fracture 65 44.wav
+Fracture,65,65,65,59,85,Samples/VD Fracture 65 73.wav
+Fracture,65,65,65,86,108,Samples/VD Fracture 65 98.wav
+Fracture,65,65,65,109,127,Samples/VD Fracture 65 119.wav
+Fracture,66,66,66,1,58,Samples/VD Fracture 66 44.wav
+Fracture,66,66,66,59,85,Samples/VD Fracture 66 73.wav
+Fracture,66,66,66,86,108,Samples/VD Fracture 66 98.wav
+Fracture,66,66,66,109,127,Samples/VD Fracture 66 119.wav
+Fracture,67,67,67,1,58,Samples/VD Fracture 67 44.wav
+Fracture,67,67,67,59,85,Samples/VD Fracture 67 73.wav
+Fracture,67,67,67,86,108,Samples/VD Fracture 67 98.wav
+Fracture,67,67,67,109,127,Samples/VD Fracture 67 119.wav
+Fracture,68,68,68,1,58,Samples/VD Fracture 68 44.wav
+Fracture,68,68,68,59,85,Samples/VD Fracture 68 73.wav
+Fracture,68,68,68,86,108,Samples/VD Fracture 68 98.wav
+Fracture,68,68,68,109,127,Samples/VD Fracture 68 119.wav
+Whiteout,60,60,60,1,58,Samples/VD Whiteout 60 44.wav
+Whiteout,60,60,60,59,85,Samples/VD Whiteout 60 73.wav
+Whiteout,60,60,60,86,108,Samples/VD Whiteout 60 98.wav
+Whiteout,60,60,60,109,127,Samples/VD Whiteout 60 119.wav
+Whiteout,61,61,61,1,58,Samples/VD Whiteout 61 44.wav
+Whiteout,61,61,61,59,85,Samples/VD Whiteout 61 73.wav
+Whiteout,61,61,61,86,108,Samples/VD Whiteout 61 98.wav
+Whiteout,61,61,61,109,127,Samples/VD Whiteout 61 119.wav
+Whiteout,62,62,62,1,58,Samples/VD Whiteout 62 44.wav
+Whiteout,62,62,62,59,85,Samples/VD Whiteout 62 73.wav
+Whiteout,62,62,62,86,108,Samples/VD Whiteout 62 98.wav
+Whiteout,62,62,62,109,127,Samples/VD Whiteout 62 119.wav

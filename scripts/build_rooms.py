@@ -3,7 +3,7 @@
 # requires-python = ">=3.10"
 # dependencies = ["numpy", "scipy", "soundfile"]
 # ///
-"""Synthesize four stereo convolution impulses locally without reading any audio."""
+"""Synthesize stereo convolution impulses locally without reading any audio."""
 
 import argparse
 from pathlib import Path
@@ -12,6 +12,7 @@ from tempfile import TemporaryDirectory
 import numpy as np
 import soundfile as sf
 
+from _industrial_dsp import room_impulse
 from _instruments import RATE, decay, impulse, noise, times
 
 
@@ -95,6 +96,8 @@ def build(target):
         "PM Vowel Reflections": vowel_reflections(),
         "NY Cathedral": hall(rng, False),
         "NY String Hall": hall(rng, True),
+        "VD Choir Vault": room_impulse(5.35, 0.042, 240, 7800),
+        "VD Steel Room": room_impulse(1.12, 0.012, 707, 11500),
     }
     with TemporaryDirectory(dir=target.parent) as tmp:
         folder = Path(tmp) / "Rooms"

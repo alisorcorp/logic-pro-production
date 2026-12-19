@@ -10,6 +10,7 @@ Compare the previous arrangement and the edit by **part**. Look for changed pitc
 | --- | --- | --- |
 | A sketch to show the shape | Its characteristic intervals, rests and rhythmic emphasis | Try a shorter ending or vary the return. Save the original audition. |
 | Locked notes and timing, dynamics left open | Every pitch, attack, release, gap, overlap and rearticulation | Shape velocity, dynamics and expression. Check velocity switching. |
+| A hook on a velocity-switched one-shot | Exact velocities, note positions, releases, channel and phase against the kick | Use track gain for level. Change the supporting harmony or density. |
 | An edited drum part to carry forward | The actual events and the samples they trigger | Change the bass envelope or supporting parts around the hits. |
 
 Distinguish temporary audition mutes and solos from deliberate mix decisions. Preserve the source. A fresh version can restore the full arrangement when the user wants the other parts adapted. If an old tune survives at a later return, check whether the new phrase belongs there. Preserve distinct answers and endings.
@@ -36,6 +37,17 @@ uv run scripts/check_phrase.py "Edit.mid" "Revision.mid" --track "Deep Step"
 - The named track must be unique in each file. Without a span, the tool compares the whole part. With a span, every intersecting note counts, including notes sustained across either edge. The end is exclusive. Give the pickup some space. Each `--at` uses the same window length. Omit `--at` for an in-place correction.
 - Pitch, onset, release, channel, attack velocity and local tempo are checked, even across different PPQs. Use `--ignore-velocity` only when dynamics are free. Use `--ignore-channel` only when the exporter remapped the same part. Missing and unexpected notes use positions relative to the selected start. Exit 1 reports a difference. Exit 2 indicates unusable input, including ambiguous overlapping notes on the same key and channel.
 - This compares musical positions and the tempo **within** each window. Check elapsed file times, controller curves, bends, keyswitches, sustain pedal, starting state and audio separately. An earlier tempo change can move a passage in seconds. A MIDI match cannot prove the right sample played.
+
+### Carry a velocity-switched hook
+
+A player edited two adjacent eight-bar regions on [Halation](industrial.md#velocity-can-change-the-rhythm). At 132 BPM in 4/4, bars 41–56 span quarters `[160,224)`. The same statement at bars 105–120 starts at quarter 416. Copy both regions together. Add 256 quarters to **each endpoint** (245,760 ticks at 960 PPQ). Preserve the overlaps, gaps and exact velocity values. Remove the earlier tune where it would double the new one.
+
+```sh
+uv run scripts/check_phrase.py "Approved.mid" "All Parts.mid" \
+  --track Halation --span 160 224 --at 160 --at 416
+```
+
+Both statements in this case contained 32 attacks. One three-beat note selected a **four-beat** take. The patch plays through its recorded duration, release and stereo echo. Shortening the trigger, normalizing velocities or cutting the print at the region boundary can all give misleading results. Check the current [zone map](logic-checks.md#logic-sampler) and solo each entrance through the next downbeat. Listen for the old answer in printed effects. When the user has made further edits in place, compare against the most recent saved or exported performance before reusing any cached MIDI.
 
 ## Let the arrangement respond
 

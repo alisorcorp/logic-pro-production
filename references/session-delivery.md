@@ -25,6 +25,24 @@ python3 scripts/check_bounce.py "Revised.wav" --compare "Approved.wav" --start 3
 
 A sample match can be expected when reusing the same audio at unity. Different live performances, dither or a master processor with memory can leave a residual. Compare the unchanged MIDI and listen to the join as well. Rebuild any listening excerpts, track maps and mastered files affected by the edit.
 
+### Clear a section without erasing the room
+
+Distinguish a section called **Return** from an effects return. “Turn off the women” calls for a reversible track mute. “No choir in Return” applies to all choir layers in that interval, including the muted part if it is later enabled. Start with the player's latest document. Preserve their faders, region deletions, controller edits and existing aux mutes.
+
+1. Define the requested span as a half-open interval. In one 4/4 project at 132 BPM, bars 89–96 covered quarters `[352,384)`, from 2:40 to just before 2:54.54545…. Read the boundaries from the project when tempo or origin varies.
+2. Inspect both neighbors. Two notes assigned to bar 97 actually began 202 and 58 ticks early at 960 PPQ. Moving the whole region would shift every later note. Trim just the pickups to the downbeat, retain their absolute releases, and rebase any region-relative events. Chase the last needed CC7 value onto the downbeat **before** the first note. Preserve the later curve. Check outgoing one-shots, held notes and pedal.
+3. Solo each printed effect. Rebuild the wet path from the surviving sources with preroll. A shared room can still contain the old choir when its dry channel is muted. Preserve instrumental ambience. For a strict exclusion, check the isolated vocal contribution or the difference against a matching instrumental print. Silence on the entire shared aux would also remove wanted instruments. Check hidden media beyond trimmed edges, including the preceding region in the audio project.
+4. Keep a muted part editable in Logic. If the combined MIDI must play like the mix, leave its named lane free of notes, controls, bends and program changes. Preserve the optional performance separately in a clearly labeled part file. Check playback when importing the combined file without Logic's mute settings.
+
+Use the [phrase checker](../scripts/check_phrase.py) to test a deliberately empty MIDI passage and a whole muted lane.
+
+```sh
+uv run scripts/check_phrase.py "All Parts.mid" --track "Olympus Men" --expect-empty --span 352 384
+uv run scripts/check_phrase.py "All Parts.mid" --track "Olympus Women" --expect-empty
+```
+
+A note crossing either edge counts. A release exactly at the start and an attack exactly at the end are outside the span. Other non-meta messages in the span also fail this strict check. A missing track is an input error. The tool checks explicit MIDI events. Verify inherited controller state, instrument tails and wet audio by listening from before the section and again at the following entry.
+
 ## Making the arrangement readable
 
 Give musical families related colors and use an accent for a part the user may want to mute or audition. Keep track names informative without relying on color. Use section markers and region labels that distinguish repeated passages and alternate endings.
@@ -42,6 +60,8 @@ On reload, inspect visible track names and markers. A generated session can disp
 5. Check the package for missing files, scratch paths and unused references. Verify that external libraries still load or document the dependency. When delivering reusable parts, pair MIDI files with their patches, keep the Sampler bank with its audio, and include the origin of any printed returns. A track map can list the role, first bar, key range, bend range and patch path.
 
 ### Check a large print
+
+When the grid falls between samples, round each absolute position once. At 132 BPM and 48 kHz a quarter lasts 21,818.18… frames. Repeatedly adding 21,818 would put the end of 132 bars of 4/4 **96 frames early**. The correct end is 11,520,000 frames at a zero origin. Render test impulses near the start and end to check Logic's boundary rounding. Use the actual frame positions for trims and joins.
 
 For one 88-bar, 4/4 session at 75 BPM, the end boundary was the start of bar 89. At 48 kHz this gave `88 × 4 × 60 / 75 × 48000 = 13,516,800` frames without a lead-in. Check the actual file header against the intended range. A ruler label or saved project length alone can mislead. Use the real tempo map when it varies.
 

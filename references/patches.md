@@ -1,6 +1,6 @@
-# Orchestral patches
+# Sampler instruments, rooms and presets
 
-Build **28 Logic Sampler instruments** and [four stereo impulses](#four-convolution-impulses) locally. The default sounds use synthesis alone. The optional hybrid qanun uses locally supplied zither samples. The [eight Pocket Strings presets](#pocket-strings) need the installed Audio Unit. [Tokyo Scoring Strings](#tokyo-scoring-strings-free), [Conflux](#conflux-and-soft-keys), [Olympus](#olympus-micro-choir) and [Abbey Road](mastering.md) are settings for installed plug-ins.
+Build **57 Logic Sampler instruments** and [six stereo impulses](#convolution-impulses) locally. The default sounds use synthesis alone. The optional hybrid qanun uses locally supplied zither samples. The [eight Pocket Strings presets](#pocket-strings) need the installed Audio Unit. [Tokyo Scoring Strings](#tokyo-scoring-strings-free), [Conflux](#conflux-and-soft-keys), [Olympus](#olympus-micro-choir) and [Abbey Road](mastering.md) are settings for installed plug-ins.
 
 ## Try two sounds
 
@@ -17,23 +17,24 @@ In Logic, create two stereo software instrument tracks with **Sampler**. Load th
 
 ```sh
 uv run scripts/build_instruments.py --list
-bank="$HOME/Music/Orchestra and Atmospheres"
+bank="$HOME/Music/Logic Sampler Collection"
 uv run scripts/build_instruments.py "$bank" --collection all
 uv run scripts/check_zones.py "$bank/Audition.mid" "$bank/Sampler Zones.csv" --media-root "$bank"
 ```
 
-With Python 3.10+ instead of `uv`, use an environment with `numpy scipy soundfile mido` installed and replace `uv run` with `python3`. Choose one collection or repeat `--only` with exact names from `--list`. The original orchestra remains the default.
+With Python 3.10+ instead of `uv`, use an environment with `numpy scipy soundfile mido` installed and replace `uv run` with `python3`. Choose one collection, repeat `--only` with exact names from `--list`, or try [`--demo` for a short groove](industrial.md#play-the-instruments). The original orchestra remains the default.
 
 | Collection | Instruments | WAV files | Zones | Approximate size |
 | --- | ---: | ---: | ---: | ---: |
 | `orchestra` (PM) | 21 | 429 | 429 | 397 MiB |
 | `atmospheres` (NY) | 7 | 102 | 195 | 180 MiB |
-| `all` | 28 | 531 | 624 | 577 MiB |
+| [`industrial` (VD)](industrial.md#play-the-instruments) | 29 | 2,044 | 2,044 | 1,164 MiB |
+| `all` | 57 | 2,575 | 2,668 | 1,739 MiB |
 
 The builder works outside Logic. It never opens a project or replaces an existing destination.
 
 - Keep the `.exs` files and `Samples` together. The built maps contain **absolute sample paths**. Build in the final location. For a different Mac, rebuild there or collect the sampler audio in Logic and verify the collected copy. The `.exs.in` files in this repository are templates.
-- `Audition.mid` plays one note per zone, bank by bank. Import its named regions onto the corresponding instrument tracks. The MIDI does not load the patches. Later tracks begin later on the timeline. With both collections the check should report 624 unique zones, zero gaps and zero overlaps. The long one-shots get time to ring out. The complete diagnostic lasts about 28 minutes at its own tempo. For a quick audition, build a subset. Test the saved Logic instruments too.
+- `Audition.mid` plays one note per zone, bank by bank. Import its named regions onto the corresponding instrument tracks. The MIDI does not load the patches. Later tracks begin later on the timeline. With all three collections the check should report 2,668 unique zones, zero gaps and zero overlaps. The complete diagnostic takes about 126 minutes at 120 BPM because it leaves space between takes. For a quick audition, build a subset. Set your own **VD** groove to 132 BPM to line up its internal pulses. Test the saved Logic instruments too.
 - Use MIDI numbers to avoid octave naming differences. The sounds are one-shots with their own endings. Some velocities select a different attack, duration or consonant. Use the fader to change level while keeping the same take. Prefer the original root keys for natural timing. Moving away from a root in Sampler can change the length.
 
 ### Check the actual triggers
@@ -44,7 +45,17 @@ On a Mac with Swift and the macOS SDK, use [check_sampler.swift](../scripts/chec
 xcrun swift -O scripts/check_sampler.swift "$bank" --edges
 ```
 
-For each zone the script loads the instrument, plays the root key and compares up to the first three seconds of stereo audio with the expected WAV. The default uses the middle velocity. `--edges` also checks both velocity boundaries, giving 1,859 distinct test triggers for the full collection. An incorrect take can play at the right pitch. A waveform correlation below 0.98 flags that trigger for inspection. Exit 1 reports a mismatch. Exit 2 indicates an incomplete check, such as a missing file or silent trigger.
+The checker loads each instrument in a separate process and resets the sampler before each trigger. In a shared test process some bass notes went silent after another instrument loaded. The same notes played correctly on a cold load. Test the complete stack in the intended host as well.
+
+For each zone the checker plays the root key and compares up to the first three seconds of stereo audio with the expected WAV. The default uses the middle velocity. `--edges` also checks both velocity boundaries, giving 7,897 distinct test triggers for the full collection. An incorrect take can play at the right pitch. A waveform correlation below 0.98 flags that trigger for inspection. Exit 1 reports a mismatch. Exit 2 indicates an incomplete check, such as a missing file or silent trigger.
+
+For repeated checks on large banks, compile once in a fresh temporary directory. This avoids compiling Swift again for each instrument.
+
+```sh
+work=$(mktemp -d) &&
+  xcrun swiftc -O scripts/check_sampler.swift -o "$work/check_sampler" &&
+  "$work/check_sampler" "$bank" --edges
+```
 
 This check ignores overall gain. Similar attacks can pass even when tails differ. Verify gain, transposed keys, note-offs, full tails and the actual MIDI in Logic after saving and reopening. Use [the zone checker](logic-checks.md#logic-sampler) for MIDI coverage.
 
@@ -101,10 +112,23 @@ uv run scripts/build_instruments.py "$HOME/Music/Hybrid Qanun" \
 
 Keep the room quiet during pitch checks. The octave pair and fifth can be louder than the fundamental late in a pluck. Compare the first stable part of the note and its tail separately. For changes to the synthesis, see [the NY voices](../scripts/_atmospheres.py) and [take settings](../assets/atmospheres/recipes.json).
 
-## Four convolution impulses
+### Industrial synthwave
+
+See [the VD playing guide](industrial.md#play-the-instruments) for the 29 instruments, exact note ranges and [velocity choices](industrial.md#velocity-can-change-the-rhythm). The [take recipes](../assets/industrial/recipes.json) select layers in the [synthesis code](../scripts/_industrial.py). A pulse and a steady hold share the same underlying oscillators. Some pulses were applied to a 24-bit render. Keep that conversion when matching the original.
+
+For comparisons that depend on exact sample bytes, record the Python and library versions. This build reproduced all 2,044 industrial WAVs byte for byte on the original Apple silicon Mac. Another set of library versions changed individual 24-bit samples by up to two counts. Check your own results when moving machines.
 
 ```sh
-uv run scripts/build_rooms.py "$HOME/Music/Orchestral Rooms"
+uv run --python 3.13 --with numpy==2.2.6 --with scipy==1.16.3 --with soundfile==0.13.1 \
+  scripts/build_instruments.py "$HOME/Music/Industrial Reference" --collection industrial
+```
+
+In one offline AVAudioUnitSampler test, a single ungrouped map went silent from zone **257** onward. Loading only the upper range brought the same WAV back. Putting the upper and lower keys in two groups within the same instrument restored the missing triggers. Funeral Brass, Siren Array and Smoke Strings use this layout. If the upper range drops out, test zones around the boundary and the last velocity on the highest note. Check Logic separately before diagnosing a host limit or changing pitch.
+
+## Convolution impulses
+
+```sh
+uv run scripts/build_rooms.py "$HOME/Music/Logic Rooms"
 ```
 
 Load a generated stereo WAV in a convolution reverb such as Space Designer on an aux. Start fully wet on that aux with the send low. Keep the stereo channels separate. The files already contain the reflection timing. Disable added predelay and automatic level changes for the first comparison. These are 48 kHz float impulse responses. They contain no musical performance, send automation or tempo delays.
@@ -115,6 +139,10 @@ Load a generated stereo WAV in a convolution reverb such as Space Designer on an
 | PM Vowel Reflections | 0.92 s | Four diffuse clusters per side. Feed just the held vowels through a 330–4,300 Hz filter. Start around 21 dB below the choir, then automate the send into the gaps. |
 | NY String Hall | 6.7 s | Long bows first, less bass and short contact. Filter around 163–7,640 Hz. Let the return grow as the arrangement empties. |
 | NY Cathedral | 6.7 s | The shorter decay for keys, plucks, voices and hand percussion. Try 147–8,150 Hz. Send very little kick and no sub. |
+| VD Choir Vault | 5.35 s | Long room for low choir or synth chords. Predelay 42 ms, diffuse band 240 Hz–7.8 kHz. |
+| VD Steel Room | 1.12 s | Short metal and snare reflections. Predelay 12 ms, diffuse band 707 Hz–11.5 kHz. |
+
+The two VD impulses include the reflection timing. The original sends mixed in 22% of the opposite channel before convolution and ducked around the kick. Set those separately.
 
 The two NY files have equal durations and different decays. For the long version the diffuse bands start 17 ms later and each decay time is multiplied by 1.27. For a closer match to the printed returns, mix a little of the opposite channel into each filtered send before convolution. The string, cathedral, orchestral and vowel sends used about 29%, 22%, 20% and 38% respectively, replacing that fraction of the direct channel. Recheck mono. The original pluck also had quiet, filtered taps around 0.60, 1.20 and 2.40 seconds at 75 BPM.
 

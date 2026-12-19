@@ -3,7 +3,7 @@
 # requires-python = ">=3.10"
 # dependencies = ["mido"]
 # ///
-"""Compare a locked MIDI part with one or more placements, without opening Logic."""
+"""Check a locked phrase or a deliberately empty MIDI passage without opening Logic."""
 
 import argparse
 from collections import Counter
@@ -43,11 +43,13 @@ def read_part(path, name):
                     raise ValueError(
                         f"{path}: invalid or conflicting tempo at quarter {q}"
                     )
-    notes, held = [], {}
+    notes, held, other = [], {}, []
     tick = 0
     for msg in tracks[0]:
         tick += msg.time
         if msg.type not in {"note_on", "note_off"}:
+            if not msg.is_meta:
+                other.append((Fraction(tick, ppq), msg))
             continue
         key = (msg.channel, msg.note)
         where = f"{path}: tick {tick}, channel {msg.channel + 1}, key {msg.note}"
@@ -77,7 +79,7 @@ def read_part(path, name):
         raise ValueError(
             f"{path}: missing note-off on channel {channel + 1}, key {pitch}"
         )
-    return notes, sorted(tempos.items())
+    return notes, sorted(tempos.items()), other
 
 
 def section(notes, start, width, args):
@@ -123,8 +125,14 @@ def describe(note):
 
 
 def check(args):
-    original, tempo_a = read_part(args.source, args.track)
-    edited, tempo_b = read_part(args.revision, args.track)
+    if args.expect_empty:
+        if args.revision or args.at or args.ignore_velocity or args.ignore_channel:
+            raise ValueError(
+                "Use --expect-empty with one file, --track and optionally --span"
+            )
+    elif args.revision is None:
+        raise ValueError("Provide a revision to compare or use --expect-empty")
+    original, tempo_a, events = read_part(args.source, args.track)
     if args.span:
         left, right = args.span
         width = right - left
@@ -135,6 +143,25 @@ def check(args):
             raise ValueError("--at requires --span so extra notes can be detected")
         left, width = Fraction(0), None
     expected = section(original, left, width, args)
+    if args.expect_empty:
+        # An incoming note ending exactly at the left edge is already released.
+        # Include controller writes, bends and program changes on a muted lane.
+        messages = [
+            (at, msg)
+            for at, msg in events
+            if width is None or left <= at < left + width
+        ]
+        print(
+            f"{args.track!r} from quarter {left}: {sum(expected.values())} intersecting notes, "
+            f"{len(messages)} other non-meta events"
+        )
+        for note in sorted(expected)[:5]:
+            print("  " + describe(note))
+        for at, msg in messages[:5]:
+            print(f"  quarter {at - left}: {msg}")
+        print("Check pedal state, one-shot tails and returns in audio separately.")
+        return int(bool(expected or messages))
+    edited, tempo_b, _ = read_part(args.revision, args.track)
     if not expected:
         raise ValueError("No source notes in this selection")
     first = min(Fraction(0), min(n.start for n in expected))
@@ -159,7 +186,12 @@ def check(args):
             failed = True
             print("  Tempo differs within the selection or a held note")
     if not failed:
-        print("Match on pitches, starts, releases and local tempo.")
+        fields = ["pitches", "starts", "releases"]
+        if not args.ignore_velocity:
+            fields.append("velocities")
+        if not args.ignore_channel:
+            fields.append("channels")
+        print("Match on " + ", ".join(fields) + " and local tempo.")
     return int(failed)
 
 
@@ -173,9 +205,14 @@ def position(text):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", type=Path, help="Approved MIDI export")
-    parser.add_argument("revision", type=Path, help="Revised MIDI export")
+    parser.add_argument("revision", type=Path, nargs="?", help="Revised MIDI export")
     parser.add_argument(
-        "--track", required=True, help="Unique MIDI track name in both files"
+        "--expect-empty",
+        action="store_true",
+        help="Require no intersecting notes or other non-meta events in one file",
+    )
+    parser.add_argument(
+        "--track", required=True, help="Unique MIDI track name in each file"
     )
     parser.add_argument(
         "--span",

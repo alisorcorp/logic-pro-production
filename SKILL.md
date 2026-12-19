@@ -1,6 +1,6 @@
 ---
 name: logic-pro-production
-description: Build, recreate, revise or troubleshoot music in Logic Pro. Use for editable arrangements, instrumental remakes, locked MIDI edits, orchestral legato and choir, Sampler patches, Kontakt, Massive X, missing notes, cut releases, aligned stems, native bounces and mastering. Standalone lyrics, ABC transcription and music prompts are outside this workflow.
+description: Build, recreate, revise or troubleshoot music in Logic Pro. Use for editable arrangements, instrumental remakes, locked MIDI edits, industrial synthwave and darksynth, orchestral legato and choir, Sampler patches, Kontakt, Massive X, missing notes, cut releases, aligned stems, native bounces and mastering. Standalone lyrics, ABC transcription and music prompts are outside this workflow.
 ---
 
 # Logic Pro production
@@ -25,10 +25,11 @@ When the user rules out sampling the song, use it for analysis only. Rebuild eve
 - Give independently editable parts their own named tracks. Keep requested notes, bends and automation editable. Name regions by role and section. Mark section starts. Identify printed effects returns. Use the same names, order and colors for corresponding parts in companion projects.
 - Verify the actual instrument and library load. Test the lowest, highest, quietest and overlapping notes. Resolve octave labels with MIDI numbers before considering transposition. Use [Sampler and plug-in checks](references/logic-checks.md#matching-a-recording) for velocity switches, pitch bends, preset names or recall problems.
 - For string handoffs, repeated bow attacks, a swell that dips, choir tuning or a thin flute, use [Orchestration by ear](references/orchestration.md). Try phrasing and voice leading before adding a slide. The [patch guide](references/patches.md) covers the Sampler and impulse builders, Pocket Strings, Tokyo Scoring Strings Free, Olympus and Conflux.
+- For darksynth, industrial bass, a thin lead, a second hook, snare pickups or washes at a drop, use [Industrial synthwave](references/industrial.md). Check whether velocity selects pulse phase or duration before editing dynamics. Keep rhythmic one-shots on their intended grid.
 - Let musical tails overlap boundaries unless the arrangement calls for a choke. Listen through joins with cycle off and solo the outgoing part if the next attack masks a cut. Check cymbals, pads, delays and the final chord individually.
 - Use [the symptom guide](references/logic-checks.md#diagnosing-a-session) to find the responsible track before touching the stereo bus. Choose the tempo, key, sounds, dynamics and vocal treatment for this song. Keep other projects’ samples and patches separate unless the user asks to reuse them.
 
-For a targeted revision, trace doubles, automated controllers, printed reflections and companion audio. Preserve the approved take outside the repair. For Stereo Out settings, level-matched A/B clips or encoded peaks, follow [Mastering and playback checks](references/mastering.md).
+For a targeted revision, trace doubles, automated controllers, printed reflections and companion audio. Preserve the approved take outside the repair. When [clearing a section](references/session-delivery.md#clear-a-section-without-erasing-the-room), check pickups from the next section and the playback state of the combined MIDI export. For Stereo Out settings, level-matched A/B clips or encoded peaks, follow [Mastering and playback checks](references/mastering.md).
 
 ## Verify and hand off
 

@@ -146,6 +146,50 @@ class EditTest(ToolTest):
         (self.root / "B.mid").write_bytes(b"MThd")
         self.compare(code=2)
 
+    def test_strict_empty_track_and_section_boundaries(self):
+        def empty(*args, code=0):
+            return self.tool(
+                "check_phrase.py",
+                "B.mid",
+                "--track",
+                "Bows",
+                "--expect-empty",
+                *args,
+                code=code,
+            )
+
+        span = ("--span", "1", "2")
+        self.write("B.mid", [])
+        self.assertIn("0 intersecting", empty())
+        self.write("B.mid", [(0, 50, 100), (480, 50, 0), (960, 55, 90), (1000, 55, 0)])
+        self.assertIn("0 intersecting", empty(*span))
+        self.write("B.mid", [(0, 50, 100), (481, 50, 0), (959, 55, 90), (1000, 55, 0)])
+        result = empty(*span, code=1)
+        self.assertIn("2 intersecting", result)
+        self.assertIn("key 50 on -1 off 1/480", result)
+        self.assertIn("key 55 on 479/480", result)
+        self.write("B.mid", [])
+        path = self.root / "B.mid"
+        midi = mido.MidiFile(path)
+        midi.tracks[1].insert(
+            1, mido.Message("control_change", control=7, value=50, time=480)
+        )
+        midi.save(path)
+        self.assertIn("control=7", empty(*span, code=1))
+        self.assertIn("0 other", empty("--span", "0", "1"))
+        empty("--at", "4", code=2)
+        self.compare("--expect-empty", code=2)
+        self.write("B.mid", [], copies=0)
+        empty(code=2)
+
+    def test_changed_articulation_fails_with_identical_timing(self):
+        self.write("A.mid", phrase(velocity=70))
+        self.write("B.mid", phrase(velocity=84))
+        output = self.compare(code=1)
+        self.assertIn("velocity 70", output)
+        self.assertIn("velocity 84", output)
+        self.assertIn("Match", self.compare("--ignore-velocity"))
+
     def test_bad_windows(self):
         self.write("B.mid", phrase())
         for args in (

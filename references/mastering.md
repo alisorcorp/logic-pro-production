@@ -59,6 +59,8 @@ A later check of the delivered 48 kHz, 24-bit file with the settings above gave 
 
 A second, quieter arrangement used the same TG preset with **+3.8 dB** into the same **−1.1 dB** ceiling. Its master measured **−18.5 LUFS**, **7.3 LU** of range and **−2.2 dBTP**. The decoded AAC and MP3 measured about −2.0 and −2.2 dBTP. A higher input gain can still yield a quieter result on different source material. There was no reason to drive the last crescendo up to the ceiling.
 
+On a denser industrial mix, the same TG preset fed a limiter with +8.7 dB input, −2.0 dB ceiling and 25 ms lookahead. The WAV measured −9.1 LUFS integrated and −1.9 dBTP. The decoded 320 kbps MP3 reached −1.2 dBTP. Apple AudioToolbox AAC at 192 and 256 kbps stayed below zero in that test, while a separate FFmpeg AAC encode at 192 kbps crossed zero. Record the encoder, bitrate and decoder. Test the **actual delivery file** and fix a failing derivative at its own encoding stage before changing an approved lossless master.
+
 These measurements describe particular bounces and encoder runs. Choose gain and headroom by listening and testing the intended format. A streaming loudness target is a separate decision.
 
 Deliver the processed version under a distinct name. Identify which version is clean, which has master processing, any lead-in or trim, and whether the live and audio-only sessions use the same chain.

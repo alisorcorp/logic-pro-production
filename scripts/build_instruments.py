@@ -19,6 +19,8 @@ try:
     import soundfile as sf
     import _instruments as synth
     import _atmospheres as textures
+    import _industrial as industrial
+    import _industrial_example as example
 except ImportError as exc:
     raise SystemExit(
         f"{exc}. Use a Python environment with mido, numpy, scipy and soundfile."
@@ -28,11 +30,13 @@ ASSETS = Path(__file__).resolve().parents[1] / "assets"
 SOURCES = (
     ("PM", ASSETS / "sampler", synth.VOICES),
     ("NY", ASSETS / "atmospheres", textures.VOICES),
+    ("VD", ASSETS / "industrial", industrial.VOICES),
 )
 COLLECTIONS = {
     "orchestra": sorted(synth.VOICES),
     "atmospheres": sorted(textures.VOICES),
-    "all": sorted(set(synth.VOICES) | set(textures.VOICES)),
+    "industrial": sorted(industrial.VOICES),
+    "all": sorted(name for _, _, voices in SOURCES for name in voices),
 }
 PLACEHOLDER = b"@SAMPLES@".ljust(256, b"\0")
 
@@ -60,6 +64,8 @@ def write_bank(folder, name, rows, recipes, sample_path, zither_dir):
         settings = recipes[path.stem]
         if name in textures.VOICES:
             x = textures.render(name, root, settings, zither_dir)
+        elif name in industrial.VOICES:
+            x = industrial.render(name, root, **settings)
         else:
             x = synth.render(name, root, **settings)
         # In these templates the sample frame count is 68 bytes past its header name.
@@ -106,7 +112,7 @@ def audition(banks, target):
                     "note_off", channel=channel, note=note, velocity=0, time=120
                 )
             )
-            if name in textures.VOICES:
+            if name in textures.VOICES or name in industrial.VOICES:
                 # Let each slow one-shot ring out before the next velocity test.
                 frames = sf.info(target.parent / row["File"]).frames
                 beats = math.ceil(frames / (synth.RATE / 2))  # 120 BPM
@@ -124,9 +130,11 @@ def audition(banks, target):
     midi.save(target)
 
 
-def build(target, selected=None, zither_dir=None):
+def build(target, selected=None, zither_dir=None, demo=False):
     if selected is None:
-        selected = COLLECTIONS["orchestra"]
+        selected = list(example.TRIMS) if demo else COLLECTIONS["orchestra"]
+    if demo and set(selected) != set(example.TRIMS):
+        raise ValueError("The demo requires its nine instruments")
     if not selected or set(selected) - set(COLLECTIONS["all"]):
         raise ValueError("Choose at least one instrument from --list")
     target = target.expanduser()
@@ -179,6 +187,8 @@ def build(target, selected=None, zither_dir=None):
                 write_bank(folder, name, rows, recipes, sample_path, zither_dir)
                 writer.writerows(rows)
         audition(banks, folder / "Audition.mid")
+        if demo:
+            example.write(folder, banks)
         if target.exists() or target.is_symlink():
             raise ValueError(f"Destination now exists: {target}")
         folder.rename(target)
@@ -197,6 +207,11 @@ def main():
         help="Build an entire collection. Default: orchestra.",
     )
     selection.add_argument(
+        "--demo",
+        action="store_true",
+        help="Build nine industrial sounds and a short example in WAV and MIDI.",
+    )
+    selection.add_argument(
         "--only",
         action="append",
         metavar="NAME",
@@ -212,17 +227,16 @@ def main():
         help="Optional local Alchemy Zither sample folder. Otherwise synthesize every string.",
     )
     args = parser.parse_args()
-    selected = (
-        args.only
-        or COLLECTIONS[args.collection or ("all" if args.list else "orchestra")]
-    )
+    selected = (list(example.TRIMS) if args.demo else args.only) or COLLECTIONS[
+        args.collection or ("all" if args.list else "orchestra")
+    ]
     if args.list:
         print("\n".join(selected))
         return
     if args.destination is None:
         parser.error("Choose a new destination folder or use --list.")
     try:
-        build(args.destination, selected, args.zither_dir)
+        build(args.destination, selected, args.zither_dir, demo=args.demo)
     except (ValueError, OSError, csv.Error, sf.LibsndfileError) as exc:
         parser.error(str(exc))
 

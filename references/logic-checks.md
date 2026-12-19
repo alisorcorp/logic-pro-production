@@ -39,6 +39,8 @@ When velocity selects a take, vowel, pitch envelope or articulation, use the fad
 
 ### Massive X and other Audio Units
 
+For the [Cinder and Inferno edits](industrial.md#massive-x-and-parallel-effects), the base file was labeled Init while the instrument identified Agonic Drone. Verify the starting sound and parameter names. Enable unison and let the AU process audio before reading the voice-count control. A generic parameter tree can lag the AU. Save, load in a new instance, read back the values and compare the same MIDI test.
+
 Check the instrument loads and makes sound from a cold start. Match bend range in the patch and MIDI, then test the first note, quick retriggers, held notes, overlaps and phrase boundaries. Save a named setting when portability matters. Audition the same short phrase before and after a fresh load.
 
 **When several patches show one name**, distinguish the track header, Logic's preset menu and the name inside the synth. In a tested Massive X setup, loading A, then B, then B again made the Audio Unit report the previous name on the first load of B. Logic's Save As corrected the menu until reopening. This can happen with distinct sounds intact.
